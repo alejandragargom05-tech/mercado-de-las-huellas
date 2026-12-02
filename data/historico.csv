@@ -33878,3 +33878,884 @@ fecha_hora,tienda,categoria,subcategoria,especie,producto,cantidad,unidad,precio
 2026-12-02T03:21:54-05:00,AM Mascotas,transporte,guacal,perro,Guacal para Viajes # 6 - Sin ruedas,1,unidad,689286,,689286,https://ammascotas.com/products/guacal-6-grande-perros-am-mascotas
 2026-12-02T03:21:54-05:00,La Casa del Granjero,transporte,morral,ambos,Morral Spring,1,unidad,272878,,272878,https://lacasadelgranjero.com/products/morral-spring
 2026-12-02T03:21:54-05:00,AM Mascotas,transporte,reja,gato,"Guacal 2 en 1, Reja y Puerta",1,unidad,145255,,145255,https://ammascotas.com/products/guacal-bano-2-en-1-para-gato
+2026-12-02T13:02:12-05:00,Animals Veterinaria,arena,arena,gato,Arena Scoopable Royal Cat Bolsa Amarilla Bebe 10 kg,10,kg,53805,63300,5380.5,https://www.animalsveterinaria.com/arena-scoopable-royal-cat-bolsa-am/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,arena,arena,gato,Cats Pride Natural Arena 20 lb,9.07,kg,72250,85000,7964.2,https://www.animalsveterinaria.com/arena-cats-pride-natural/p
+2026-12-02T13:02:12-05:00,Ceba,arena,arena,gato,Arena Hámster Y Pequeños Roedores,,,5700,,,https://www.ceba.com.co/products/arena-hamster-y-pequenos-roedores
+2026-12-02T13:02:12-05:00,Puppis,arena,arena,gato,Arena sanitaria de bentonita natural para gato Puppis 4 kg,4,kg,22900,22900,5725,https://www.puppis.com.co/arena-sanitaria-de-bentonita-natural-para-gato-puppis/p
+2026-12-02T13:02:12-05:00,Puppis,arena,arena,gato,Arena sanitaria de bentonita natural para gato Puppis 7 kg,7,kg,38900,38900,5557.14,https://www.puppis.com.co/arena-sanitaria-de-bentonita-natural-para-gato-puppis/p
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Grande Clean con Tapa para Gato - Azul rey,1,unidad,56282.25,75043,56282.25,https://ammascotas.com/products/arenera-grande-clean-con-tapa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Grande Clean con Tapa para Gato - Fucsia,1,unidad,56282.25,75043,56282.25,https://ammascotas.com/products/arenera-grande-clean-con-tapa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Grande Clean con Tapa para Gato - Lila,1,unidad,56282.25,75043,56282.25,https://ammascotas.com/products/arenera-grande-clean-con-tapa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Grande Clean con Tapa para Gato - Rojo,1,unidad,56282.25,75043,56282.25,https://ammascotas.com/products/arenera-grande-clean-con-tapa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Grande Clean con Tapa para Gato - Turquesa,1,unidad,56282.25,75043,56282.25,https://ammascotas.com/products/arenera-grande-clean-con-tapa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Grande Oval - Azul grisáceo,1,unidad,56282.25,75043,56282.25,https://ammascotas.com/products/arenera-grande-oval-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Grande Oval - Curuba,1,unidad,56282.25,75043,56282.25,https://ammascotas.com/products/arenera-grande-oval-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Grande Oval - Verde Oliva,1,unidad,56282.25,75043,56282.25,https://ammascotas.com/products/arenera-grande-oval-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Grande con Tapa para Gato - Hembra,1,unidad,49135.5,65514,49135.5,https://ammascotas.com/products/arenera-grande-con-tapa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Grande con Tapa para Gato - Macho,1,unidad,49135.5,65514,49135.5,https://ammascotas.com/products/arenera-grande-con-tapa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Grande para Gato - Hembra,1,unidad,40782.75,54377,40782.75,https://ammascotas.com/products/arenera-grande-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Grande para Gato - Macho,1,unidad,40782.75,54377,40782.75,https://ammascotas.com/products/arenera-grande-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Mediana para Gato - Hembra,1,unidad,19162.5,25550,19162.5,https://ammascotas.com/products/arenera-mediana-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera Mediana para Gato - Macho,1,unidad,19162.5,25550,19162.5,https://ammascotas.com/products/arenera-mediana-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Arenera para Gatos,1,unidad,16656,22208,16656,https://ammascotas.com/products/arena-para-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Baño Arenera Box - Grande / Azul grisáceo,1,unidad,166680,222240,166680,https://ammascotas.com/products/bano-arenera-box-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Baño Arenera Box - Grande / Hueso,1,unidad,166680,222240,166680,https://ammascotas.com/products/bano-arenera-box-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Tapa Arenera Grande,1,unidad,9489,12652,9489,https://ammascotas.com/products/tapa-arenera-grande-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,arenera,gato,Tapa Arenera Nueva Clean,1,unidad,16360.5,21814,16360.5,https://ammascotas.com/products/tapa-arenera-clean-para-gato
+2026-12-02T13:02:12-05:00,Animals Veterinaria,arena,arenera,gato,Arenera Con Cajonera Y Compartimento Para Filtro - Pr24A Unidad,1,unidad,185440,231800,185440,https://www.animalsveterinaria.com/belleza-e-higiene-gato-arenera-con-cajonera-y-compartimento-para-filtro-/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,arena,arenera,gato,Filtro Repuesto Arenera Unidad,1,unidad,23205,27300,23205,https://www.animalsveterinaria.com/accesorios-filtro-repuesto-arenera/p
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,pala,gato,Pala Arenera Cara de Gato - Hembra,1,unidad,4005,5340,4005,https://ammascotas.com/products/pala-cara-de-gato-arenera
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,pala,gato,Pala Arenera Cara de Gato - Macho,1,unidad,4005,5340,4005,https://ammascotas.com/products/pala-cara-de-gato-arenera
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,pala,gato,Pala Arenera Elegant Gato - Hembra,1,unidad,3432.75,4577,3432.75,https://ammascotas.com/products/pala-elegant-gato-arenera
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,pala,gato,Pala Arenera Elegant Gato - Macho,1,unidad,3432.75,4577,3432.75,https://ammascotas.com/products/pala-elegant-gato-arenera
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,pala,gato,Pala Recogedora Arenera - Hembra,1,unidad,4005,5340,4005,https://ammascotas.com/products/recogedora-arenera-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,arena,pala,gato,Pala Recogedora Arenera - Macho,1,unidad,4005,5340,4005,https://ammascotas.com/products/recogedora-arenera-gatos
+2026-12-02T13:02:12-05:00,Puppis,arena,pala,gato,Pala para arena de mango largo Go Fresh para gato AFP Único,1,unidad,6900,6900,6900,https://www.puppis.com.co/pala-para-arena-de-mango-largo-go-fresh-para-gato-afp/p
+2026-12-02T13:02:12-05:00,Puppis,arena,pala,gato,Pala para arena ergonómica Go Fresh para gato AFP Único,1,unidad,9900,9900,9900,https://www.puppis.com.co/pala-para-arena-ergonomica-go-fresh-para-gato-afp/p
+2026-12-02T13:02:12-05:00,Puppis,arena,tapete atrapa arena,gato,Tapete atrapa arena Messy Paws Buster para gato AFP M,1,unidad,94900,94900,94900,https://www.puppis.com.co/tapete-atrapa-arena-messy-paws-buster-para-gato-afp/p
+2026-12-02T13:02:12-05:00,Puppis,arena,tapete atrapa arena,gato,Tapete atrapa arena de doble capa Go Fresh para gato AFP M,1,unidad,33900,33900,33900,https://www.puppis.com.co/tapete-atrapa-arena-de-doble-capa-go-fresh-para-gato-afp/p
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Acolchada Luxury - Grande / Azul,1,unidad,121597.5,162130,121597.5,https://ammascotas.com/products/cama-acolchada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Acolchada Luxury - Grande / Vino Tinto,1,unidad,121597.5,162130,121597.5,https://ammascotas.com/products/cama-acolchada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Acolchada Luxury - Grande / cafe,1,unidad,121597.5,162130,121597.5,https://ammascotas.com/products/cama-acolchada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Acolchada Luxury - Mediano / Azul,1,unidad,80775.75,107701,80775.75,https://ammascotas.com/products/cama-acolchada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Acolchada Luxury - Mediano / Vino Tinto,1,unidad,80775.75,107701,80775.75,https://ammascotas.com/products/cama-acolchada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Acolchada Luxury - Mediano / cafe,1,unidad,80775.75,107701,80775.75,https://ammascotas.com/products/cama-acolchada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Acolchada Luxury - Súper / Azul,1,unidad,165025.5,220034,165025.5,https://ammascotas.com/products/cama-acolchada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Acolchada Luxury - Súper / Vino Tinto,1,unidad,165025.5,220034,165025.5,https://ammascotas.com/products/cama-acolchada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Acolchada Luxury - Súper / cafe,1,unidad,165025.5,220034,165025.5,https://ammascotas.com/products/cama-acolchada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Balto - Azul rey,1,unidad,68373,91164,68373,https://ammascotas.com/products/cama-balto-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Balto - Fucsia,1,unidad,68373,91164,68373,https://ammascotas.com/products/cama-balto-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Balto - Lila,1,unidad,68373,91164,68373,https://ammascotas.com/products/cama-balto-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Balto - Rojo,1,unidad,68373,91164,68373,https://ammascotas.com/products/cama-balto-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Balto - Turquesa,1,unidad,68373,91164,68373,https://ammascotas.com/products/cama-balto-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Estampada Luxury - Grande / Constelaciones,1,unidad,121597.5,162130,121597.5,https://ammascotas.com/products/cama-estampada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Estampada Luxury - Grande / Mandalas,1,unidad,121597.5,162130,121597.5,https://ammascotas.com/products/cama-estampada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Estampada Luxury - Grande / Planetas,1,unidad,121597.5,162130,121597.5,https://ammascotas.com/products/cama-estampada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Estampada Luxury - Mediano / Constelaciones,1,unidad,80775.75,107701,80775.75,https://ammascotas.com/products/cama-estampada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Estampada Luxury - Mediano / Mandalas,1,unidad,80775.75,107701,80775.75,https://ammascotas.com/products/cama-estampada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Estampada Luxury - Mediano / Planetas,1,unidad,80775.75,107701,80775.75,https://ammascotas.com/products/cama-estampada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Estampada Luxury - Súper / Constelaciones,1,unidad,165025.5,220034,165025.5,https://ammascotas.com/products/cama-estampada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Estampada Luxury - Súper / Mandalas,1,unidad,165025.5,220034,165025.5,https://ammascotas.com/products/cama-estampada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Estampada Luxury - Súper / Planetas,1,unidad,165025.5,220034,165025.5,https://ammascotas.com/products/cama-estampada-luxury-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Huevo - Azul,1,unidad,97278,129704,97278,https://ammascotas.com/products/cama-huevo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Huevo - Lila,1,unidad,97278,129704,97278,https://ammascotas.com/products/cama-huevo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Huevo - Rosa chicle,1,unidad,97278,129704,97278,https://ammascotas.com/products/cama-huevo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,ambos,Cama Huevo - Verde limón,1,unidad,97278,129704,97278,https://ammascotas.com/products/cama-huevo-para-gato
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama donut para perros y gatos | Antiestrés - Grande 90 cm / Gris,1,unidad,304900,,304900,https://guamba.com/products/cama-donut-para-perros-y-gatos-antiestres
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama donut para perros y gatos | Antiestrés - Grande 90 cm / Rosa,1,unidad,304900,,304900,https://guamba.com/products/cama-donut-para-perros-y-gatos-antiestres
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama donut para perros y gatos | Antiestrés - Mediana 75 cm / Gris,1,unidad,199900,,199900,https://guamba.com/products/cama-donut-para-perros-y-gatos-antiestres
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama donut para perros y gatos | Antiestrés - Mediana 75 cm / Rosa,1,unidad,199900,,199900,https://guamba.com/products/cama-donut-para-perros-y-gatos-antiestres
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama donut para perros y gatos | Antiestrés - Pequeña 60 cm / Azul,1,unidad,158900,,158900,https://guamba.com/products/cama-donut-para-perros-y-gatos-antiestres
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama donut para perros y gatos | Antiestrés - Pequeña 60 cm / Gris,1,unidad,158900,,158900,https://guamba.com/products/cama-donut-para-perros-y-gatos-antiestres
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama donut para perros y gatos | Antiestrés - Pequeña 60 cm / Mora,1,unidad,158900,,158900,https://guamba.com/products/cama-donut-para-perros-y-gatos-antiestres
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama donut para perros y gatos | Antiestrés - Pequeña 60 cm / Rosa,1,unidad,158900,,158900,https://guamba.com/products/cama-donut-para-perros-y-gatos-antiestres
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll Funny para perros y gatos - Mediana / Azul,1,unidad,149900,,149900,https://guamba.com/products/cama-portatil-travel-roll-funny-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll Funny para perros y gatos - Mediana / Rosa,1,unidad,149900,,149900,https://guamba.com/products/cama-portatil-travel-roll-funny-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll Funny para perros y gatos - Mini / Azul,1,unidad,127900,,127900,https://guamba.com/products/cama-portatil-travel-roll-funny-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll Funny para perros y gatos - Mini / Rosa,1,unidad,127900,,127900,https://guamba.com/products/cama-portatil-travel-roll-funny-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll lona para perros y gatos - Grande / Beige-Gris,1,unidad,242900,,242900,https://guamba.com/products/cama-portatil-travel-roll-lona-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll lona para perros y gatos - Grande / Indigo,1,unidad,242900,,242900,https://guamba.com/products/cama-portatil-travel-roll-lona-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll lona para perros y gatos - Mediano / Beige-Gris,1,unidad,199900,,199900,https://guamba.com/products/cama-portatil-travel-roll-lona-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll lona para perros y gatos - Mediano / Indigo,1,unidad,199900,,199900,https://guamba.com/products/cama-portatil-travel-roll-lona-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll remolino para perros y gatos - Grande / Frenchy beige,1,unidad,212900,,212900,https://guamba.com/products/colchoneta-travel-roll
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll remolino para perros y gatos - Grande / Pecky beige,1,unidad,212900,,212900,https://guamba.com/products/colchoneta-travel-roll
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll remolino para perros y gatos - Grande / Yogui,1,unidad,212900,,212900,https://guamba.com/products/colchoneta-travel-roll
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll remolino para perros y gatos - Mediano / Frenchy beige,1,unidad,149900,,149900,https://guamba.com/products/colchoneta-travel-roll
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll remolino para perros y gatos - Mediano / Frenchy gris,1,unidad,149900,,149900,https://guamba.com/products/colchoneta-travel-roll
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll remolino para perros y gatos - Mediano / Pecky gris,1,unidad,149900,,149900,https://guamba.com/products/colchoneta-travel-roll
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll remolino para perros y gatos - Mediano / Yogui,1,unidad,149900,,149900,https://guamba.com/products/colchoneta-travel-roll
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Cama portátil Travel Roll remolino para perros y gatos - Mini edición especial / Yogui,1,unidad,127900,,127900,https://guamba.com/products/colchoneta-travel-roll
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Funda cama mascota paris - Extragrande 95x120cm / Azul,1,unidad,209900,,209900,https://guamba.com/products/funda-cama-mascota-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Funda cama mascota paris - Extragrande 95x120cm / Gris,1,unidad,209900,,209900,https://guamba.com/products/funda-cama-mascota-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Funda cama mascota paris - Extragrande 95x120cm / Rosa,1,unidad,209900,,209900,https://guamba.com/products/funda-cama-mascota-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Funda cama mascota paris - Extragrande 95x120cm / Taupe,1,unidad,209900,,209900,https://guamba.com/products/funda-cama-mascota-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Funda cama mascota paris - Grande 75x90cm / Azul,1,unidad,199900,,199900,https://guamba.com/products/funda-cama-mascota-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Funda cama mascota paris - Grande 75x90cm / Gris,1,unidad,199900,,199900,https://guamba.com/products/funda-cama-mascota-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Funda cama mascota paris - Grande 75x90cm / Rosa,1,unidad,199900,,199900,https://guamba.com/products/funda-cama-mascota-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,ambos,Funda cama mascota paris - Grande 75x90cm / Taupe,1,unidad,199900,,199900,https://guamba.com/products/funda-cama-mascota-paris
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,gato,Base Cama,1,unidad,29778.75,39705,29778.75,https://ammascotas.com/products/base-cama-kasa-gatos-gym
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cama,gato,Kasa Cama,1,unidad,96782.25,129043,96782.25,https://ammascotas.com/products/kasa-cama-modulo-para-gato
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,gato,Cama Mochi para gato - Pequeña 50cm x 50cm / Flamingo,1,unidad,137900,,137900,https://guamba.com/products/cama-para-gato-mochi
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,gato,Cama Mochi para gato - Pequeña 50cm x 50cm / Mora,1,unidad,137900,,137900,https://guamba.com/products/cama-para-gato-mochi
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,gato,Cama para gatos Funny pequeña y acolchada - Azul / Pequeña 45 cm,1,unidad,99900,,99900,https://guamba.com/products/camas-funny-para-gato
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,gato,Cama para gatos Funny pequeña y acolchada - Rosa / Pequeña 45 cm,1,unidad,99900,,99900,https://guamba.com/products/camas-funny-para-gato
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,gato,Camas París para gato - Pequeña 45cm / Azul,1,unidad,96900,,96900,https://guamba.com/products/cama-para-gato-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,gato,Camas París para gato - Pequeña 45cm / Taupe,1,unidad,96900,,96900,https://guamba.com/products/cama-para-gato-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Extragrande 95X120cm / Gris,1,unidad,424900,,424900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Extragrande 95X120cm / Indigo,1,unidad,424900,,424900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Extragrande 95X120cm / Mocka,1,unidad,424900,,424900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Extragrande 95X120cm / Rosa,1,unidad,424900,,424900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Grande 75X90cm / Gris,1,unidad,384900,,384900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Grande 75X90cm / Indigo,1,unidad,384900,,384900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Grande 75X90cm / Mocka,1,unidad,384900,,384900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Grande 75X90cm / Rosa,1,unidad,384900,,384900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Mediana 60X70cm / Gris,1,unidad,212900,,212900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Mediana 60X70cm / Indigo,1,unidad,212900,,212900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Mediana 60X70cm / Mocka,1,unidad,212900,,212900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Mediana 60X70cm / Rosa,1,unidad,212900,,212900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Pequeña 50x50cm / Indigo,1,unidad,174900,,174900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Cama Fresh para perro - Pequeña 50x50cm / Rosa,1,unidad,174900,,174900,https://guamba.com/products/cama-para-perro-fresh
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Extragrande 95X120cm / Azul",1,unidad,409900,,409900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Extragrande 95X120cm / Gris",1,unidad,409900,,409900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Extragrande 95X120cm / Rosa",1,unidad,409900,,409900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Extragrande 95X120cm / Taupe",1,unidad,409900,,409900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Grande 75X90cm / Azul",1,unidad,359900,,359900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Grande 75X90cm / Gris",1,unidad,359900,,359900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Grande 75X90cm / Rosa",1,unidad,359900,,359900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Grande 75X90cm / Taupe",1,unidad,359900,,359900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Mediana 60X70cm / Gris",1,unidad,196900,,196900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Pequeña 50X50cm / Azul",1,unidad,169900,,169900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Pequeña 50X50cm / Gris",1,unidad,169900,,169900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Pequeña 50X50cm / Rosa",1,unidad,169900,,169900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,"Cama París para perro suave, acolchada y lavable - Pequeña 50X50cm / Taupe",1,unidad,169900,,169900,https://guamba.com/products/cama-para-perro-paris
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas estampadas para mascota - Mediana / Frenchy gris,1,unidad,199900,,199900,https://guamba.com/products/camas-estampadas-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas estampadas para mascota - Mediana / Pecky beige,1,unidad,199900,,199900,https://guamba.com/products/camas-estampadas-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas estampadas para mascota - Mediana / Yogui,1,unidad,199900,,199900,https://guamba.com/products/camas-estampadas-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas estampadas para mascota - Pequeña / Frenchy beige,1,unidad,174900,,174900,https://guamba.com/products/camas-estampadas-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas estampadas para mascota - Pequeña / Frenchy gris,1,unidad,174900,,174900,https://guamba.com/products/camas-estampadas-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas para perros funny - Extra grande / Azul,1,unidad,454900,,454900,https://guamba.com/products/camas-funny-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas para perros funny - Extra grande / Rosa,1,unidad,454900,,454900,https://guamba.com/products/camas-funny-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas para perros funny - Grande / Azul,1,unidad,399900,,399900,https://guamba.com/products/camas-funny-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas para perros funny - Grande / Rosa,1,unidad,399900,,399900,https://guamba.com/products/camas-funny-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas para perros funny - Mediana / Azul,1,unidad,219900,,219900,https://guamba.com/products/camas-funny-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas para perros funny - Mediana / Rosa,1,unidad,219900,,219900,https://guamba.com/products/camas-funny-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas para perros funny - Pequeña / Azul,1,unidad,189900,,189900,https://guamba.com/products/camas-funny-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Camas para perros funny - Pequeña / Rosa,1,unidad,189900,,189900,https://guamba.com/products/camas-funny-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Relleno Cama para perro - Cama Extragrande x3,1,unidad,79900,,79900,https://guamba.com/products/relleno-cama
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Relleno Cama para perro - Cama Extragrande x4,1,unidad,89900,,89900,https://guamba.com/products/relleno-cama
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,cama,perro,Relleno Cama para perro - Cama Grande x4,1,unidad,89900,,89900,https://guamba.com/products/relleno-cama
+2026-12-02T13:02:12-05:00,Puppis,camas,cama,perro,Juguete de TPR y espuma con forma de dona para perro Pawise Único,1,unidad,24900,24900,24900,https://www.puppis.com.co/juguete-de-tpr-y-espuma-con-forma-de-dona-para-perro-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,camas,casa,gato,Casa plegable 3 en 1 Play-N-Rest para gato Pawise 40 x 40 x 40 cm,1,unidad,114900,114900,114900,https://www.puppis.com.co/casa-plegable-3-en-1-play-n-rest-para-gato-pawise/p
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cojín,ambos,Cama Trebol (Incluye Almohada Nube) - Grande,1,unidad,125940.75,167921,125940.75,https://ammascotas.com/products/cama-trebol-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,cojín,ambos,Cama Trebol (Incluye Almohada Nube) - Mediano,1,unidad,99884.25,133179,99884.25,https://ammascotas.com/products/cama-trebol-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,ambos,Colchon Delux - Grande / Azul,1,unidad,78170.25,104227,78170.25,https://ammascotas.com/products/colchon-deluxe-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,ambos,Colchon Delux - Grande / Negro,1,unidad,78170.25,104227,78170.25,https://ammascotas.com/products/colchon-deluxe-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,ambos,Colchon Delux - Grande / Rojo,1,unidad,78170.25,104227,78170.25,https://ammascotas.com/products/colchon-deluxe-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,ambos,Colchon Delux - Mediano / Azul,1,unidad,58193.25,77591,58193.25,https://ammascotas.com/products/colchon-deluxe-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,ambos,Colchon Delux - Mediano / Negro,1,unidad,58193.25,77591,58193.25,https://ammascotas.com/products/colchon-deluxe-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,ambos,Colchon Delux - Mediano / Rojo,1,unidad,58193.25,77591,58193.25,https://ammascotas.com/products/colchon-deluxe-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,ambos,Colchon Delux - Súper / Azul,1,unidad,106157.25,141543,106157.25,https://ammascotas.com/products/colchon-deluxe-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,ambos,Colchon Delux - Súper / Negro,1,unidad,106157.25,141543,106157.25,https://ammascotas.com/products/colchon-deluxe-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,ambos,Colchon Delux - Súper / Rojo,1,unidad,106157.25,141543,106157.25,https://ammascotas.com/products/colchon-deluxe-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,colchoneta,ambos,Teepe para perros y gatos Funny con colchón - Azul / Mediano 60 X 70 cm,1,unidad,279900,,279900,https://guamba.com/products/teepee-funny-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,colchoneta,ambos,Teepe para perros y gatos Funny con colchón - Azul / Pequeño 40 X 50 cm,1,unidad,259900,,259900,https://guamba.com/products/teepee-funny-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,colchoneta,ambos,Teepe para perros y gatos Funny con colchón - Rosa / Mediano 60 X 70 cm,1,unidad,279900,,279900,https://guamba.com/products/teepee-funny-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,colchoneta,ambos,Teepe para perros y gatos Funny con colchón - Rosa / Pequeño 40 X 50 cm,1,unidad,259900,,259900,https://guamba.com/products/teepee-funny-para-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,colchoneta,gato,Colchoneta acolchada para gato Guamba - Mediana 60cm x 60cm,1,unidad,74900,,74900,https://guamba.com/products/colchoneta-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,perro,Cama Plástica Super con Colchoneta - Dorado / Azul,1,unidad,74250,99000,74250,https://ammascotas.com/products/cama-plastica-super-con-colchoneta-para-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,perro,Cama Plástica Super con Colchoneta - Dorado / Cafe,1,unidad,74250,99000,74250,https://ammascotas.com/products/cama-plastica-super-con-colchoneta-para-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,perro,Cama Plástica Super con Colchoneta - Dorado / Negro,1,unidad,74250,99000,74250,https://ammascotas.com/products/cama-plastica-super-con-colchoneta-para-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,perro,Cama Plástica Super con Colchoneta - Gris / Azul,1,unidad,74250,99000,74250,https://ammascotas.com/products/cama-plastica-super-con-colchoneta-para-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,perro,Cama Plástica Super con Colchoneta - Gris / Cafe,1,unidad,74250,99000,74250,https://ammascotas.com/products/cama-plastica-super-con-colchoneta-para-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,colchoneta,perro,Cama Plástica Super con Colchoneta - Gris / Negro,1,unidad,74250,99000,74250,https://ammascotas.com/products/cama-plastica-super-con-colchoneta-para-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,manta,perro,Cobija - Azul,1,unidad,26056.5,34742,26056.5,https://ammascotas.com/products/cobija-perros-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,manta,perro,Cobija - Negro,1,unidad,26056.5,34742,26056.5,https://ammascotas.com/products/cobija-perros-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,camas,manta,perro,Cobija - Rojo,1,unidad,26056.5,34742,26056.5,https://ammascotas.com/products/cobija-perros-mascotas
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Choco-Beige / 1 Puesto,1,unidad,79900,,79900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Choco-Beige / 2 Puestos,1,unidad,112900,,112900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Choco-Beige / 3 Puestos,1,unidad,146900,,146900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Choco-Beige / 4 Puestos,1,unidad,180900,,180900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Choco-Beige / SOFA CAMA 3 Puestos,1,unidad,146900,,146900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Gris-Azul / 1 Puesto,1,unidad,79900,,79900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Gris-Azul / 2 Puestos,1,unidad,112900,,112900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Gris-Azul / 3 Puestos,1,unidad,146900,,146900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Gris-Azul / SOFA CAMA 3 Puestos,1,unidad,146900,,146900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Negro-Gris / 1 Puesto,1,unidad,79900,,79900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Negro-Gris / 2 Puestos,1,unidad,112900,,112900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Negro-Gris / 3 Puestos,1,unidad,146900,,146900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Forro protector para sofá Acolchado - Negro-Gris / SOFA CAMA 3 Puestos,1,unidad,146900,,146900,https://guamba.com/products/forro-acolchado-para-sofa
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá Trap 1 puesto - Azul,1,unidad,118930,169900,118930,https://guamba.com/products/forro-protector-para-sofa-elastico-trap
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá Trap 1 puesto - Beige,1,unidad,118930,169900,118930,https://guamba.com/products/forro-protector-para-sofa-elastico-trap
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá Trap 1 puesto - Gris claro,1,unidad,118930,169900,118930,https://guamba.com/products/forro-protector-para-sofa-elastico-trap
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá Trap 1 puesto - Gris oscuro,1,unidad,118930,169900,118930,https://guamba.com/products/forro-protector-para-sofa-elastico-trap
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá Trap 1 puesto - Marfil,1,unidad,118930,169900,118930,https://guamba.com/products/forro-protector-para-sofa-elastico-trap
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá cama Trap 1 puesto - Sofá cama 1 puesto / Negro,1,unidad,118930,169900,118930,https://guamba.com/products/funda-elastica-para-sofa-trap-3-puestos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá cama Trap 3 puestos - Sofá cama 3 puestos / Azul,1,unidad,188930,269900,188930,https://guamba.com/products/funda-elastica-para-sofa-cama-trap-3-puestos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá cama Trap 3 puestos - Sofá cama 3 puestos / Beige,1,unidad,188930,269900,188930,https://guamba.com/products/funda-elastica-para-sofa-cama-trap-3-puestos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá cama Trap 3 puestos - Sofá cama 3 puestos / Gris claro,1,unidad,188930,269900,188930,https://guamba.com/products/funda-elastica-para-sofa-cama-trap-3-puestos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá cama Trap 3 puestos - Sofá cama 3 puestos / Negro,1,unidad,188930,269900,188930,https://guamba.com/products/funda-elastica-para-sofa-cama-trap-3-puestos
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá en L Trap - Brazo derecho / Gris oscuro,1,unidad,370930,529900,370930,https://guamba.com/products/funda-elastica-para-sofa-en-l-trap-brazo-derecho
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá en L Trap - Brazo izquierdo / Beige,1,unidad,370930,529900,370930,https://guamba.com/products/funda-elastica-para-sofa-en-l-trap-brazo-derecho
+2026-12-02T13:02:12-05:00,Guamba Pets,camas,sofá,ambos,Funda elástica para sofá en L Trap - Brazo izquierdo / Gris oscuro,1,unidad,370930,529900,370930,https://guamba.com/products/funda-elastica-para-sofa-en-l-trap-brazo-derecho
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,ambos,Bebedero Colibri,1,unidad,13890,18520,13890,https://ammascotas.com/products/bebedero-colibri
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,ambos,Bebedero Corto Español - x1,1,unidad,1470.75,1961,1470.75,https://ammascotas.com/products/bebedero-corto-espanol
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,ambos,Bebedero Corto Español - x50,1,unidad,62373.75,83165,62373.75,https://ammascotas.com/products/bebedero-corto-espanol
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,ambos,Bebedero Largo Español - x1,1,unidad,1716,2288,1716,https://ammascotas.com/products/bebedero-largo-espanol
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,ambos,Bebedero Largo Español - x50,1,unidad,72769.5,97026,72769.5,https://ammascotas.com/products/bebedero-largo-espanol
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,ambos,Comedero Bebedero Multiple,1,unidad,4539,6052,4539,https://ammascotas.com/products/comedero-bebedero-multiple-aves
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,ambos,Dispensador de Alimento y Agua (Comedero y bebedero) - Azul grisáceo,1,unidad,54766.5,73022,54766.5,https://ammascotas.com/products/dosificador-doble-uso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,ambos,Dispensador de Alimento y Agua (Comedero y bebedero) - Curuba,1,unidad,54766.5,73022,54766.5,https://ammascotas.com/products/dosificador-doble-uso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,ambos,Dispensador de Alimento y Agua (Comedero y bebedero) - Rosa chicle,1,unidad,54766.5,73022,54766.5,https://ammascotas.com/products/dosificador-doble-uso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,ambos,Dispensador de Alimento y Agua (Comedero y bebedero) - Verde oliva,1,unidad,54766.5,73022,54766.5,https://ammascotas.com/products/dosificador-doble-uso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,ambos,Dispensador de Alimento y Agua (Comedero y bebedero) - Violeta,1,unidad,54766.5,73022,54766.5,https://ammascotas.com/products/dosificador-doble-uso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Bebedero Comedero Colapsable - Azul rey,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/bebedero-comedero-colapsable-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Bebedero Comedero Colapsable - Fucsia,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/bebedero-comedero-colapsable-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Bebedero Comedero Colapsable - Lila,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/bebedero-comedero-colapsable-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Bebedero Comedero Colapsable - Rojo,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/bebedero-comedero-colapsable-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Bebedero Comedero Colapsable - Turquesa,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/bebedero-comedero-colapsable-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Bebedero Dosificador Portatil Agua - Azul grisáceo,1,unidad,7438.5,9918,7438.5,https://ammascotas.com/products/bebedero-dosificador-portatil-agua-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Bebedero Dosificador Portatil Agua - Rosa chicle,1,unidad,7438.5,9918,7438.5,https://ammascotas.com/products/bebedero-dosificador-portatil-agua-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Bebedero Dosificador Portatil Agua - Violeta,1,unidad,7438.5,9918,7438.5,https://ammascotas.com/products/bebedero-dosificador-portatil-agua-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Dispensador de Agua Botella - Azul rey,1,unidad,16379.25,21839,16379.25,https://ammascotas.com/products/dispensador-agua-botella-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Dispensador de Agua Botella - Fucsia,1,unidad,16379.25,21839,16379.25,https://ammascotas.com/products/dispensador-agua-botella-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Dispensador de Agua Botella - Lila,1,unidad,16379.25,21839,16379.25,https://ammascotas.com/products/dispensador-agua-botella-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Dispensador de Agua Botella - Rojo,1,unidad,16379.25,21839,16379.25,https://ammascotas.com/products/dispensador-agua-botella-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Dispensador de Agua Botella - Turquesa,1,unidad,16379.25,21839,16379.25,https://ammascotas.com/products/dispensador-agua-botella-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Dispensador de Agua Botellon - Azul grisáceo,1,unidad,27513.75,36685,27513.75,https://ammascotas.com/products/dispensador-agua-botellon-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Dispensador de Agua Botellon - Curuba,1,unidad,27513.75,36685,27513.75,https://ammascotas.com/products/dispensador-agua-botellon-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Dispensador de Agua Botellon - Rosa chicle,1,unidad,27513.75,36685,27513.75,https://ammascotas.com/products/dispensador-agua-botellon-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Dispensador de Agua Botellon - Verde oliva,1,unidad,27513.75,36685,27513.75,https://ammascotas.com/products/dispensador-agua-botellon-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,bebedero,perro,Dispensador de Agua Botellon - Violeta,1,unidad,27513.75,36685,27513.75,https://ammascotas.com/products/dispensador-agua-botellon-perros
+2026-12-02T13:02:12-05:00,Puppis,comederos,bebedero,perro,Botella de Agua Pawise para Mascotas Único,1,unidad,32900,32900,32900,https://www.puppis.com.co/botella-de-agua-para-mascotas/p
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,ambos,Comedero Doble Cristal,1,unidad,1997.25,2663,1997.25,https://ammascotas.com/products/comedero-doble-cristal-aves-x12
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,ambos,Comedero Doble Pez - Hembra,1,unidad,4740,6320,4740,https://ammascotas.com/products/comedero-pez-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,ambos,Comedero Doble Pez - Macho,1,unidad,4740,6320,4740,https://ammascotas.com/products/comedero-pez-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,ambos,Comedero Doble Plástico,1,unidad,2088,2784,2088,https://ammascotas.com/products/comedero-doble-plastico-aves-x12
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,ambos,Comedero Doble Raton - Hembra,1,unidad,4740,6320,4740,https://ammascotas.com/products/comedero-raton-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,ambos,Comedero Doble Raton - Macho,1,unidad,4740,6320,4740,https://ammascotas.com/products/comedero-raton-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Antideslizante - Grande / Hembra,1,unidad,7583.25,10111,7583.25,https://ammascotas.com/products/comedero-doble-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Antideslizante - Grande / Macho,1,unidad,7583.25,10111,7583.25,https://ammascotas.com/products/comedero-doble-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Antideslizante - Mediano / Hembra,1,unidad,6635.25,8847,6635.25,https://ammascotas.com/products/comedero-doble-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Antideslizante - Mediano / Macho,1,unidad,6635.25,8847,6635.25,https://ammascotas.com/products/comedero-doble-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Antideslizante - Pequeño / Hembra,1,unidad,3318.75,4425,3318.75,https://ammascotas.com/products/comedero-doble-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Antideslizante - Pequeño / Macho,1,unidad,3318.75,4425,3318.75,https://ammascotas.com/products/comedero-doble-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Bicolor - Grande / Hembra,1,unidad,26800.5,35734,26800.5,https://ammascotas.com/products/comedero-doble-bicolor-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Bicolor - Grande / Macho,1,unidad,26800.5,35734,26800.5,https://ammascotas.com/products/comedero-doble-bicolor-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Bicolor - Mediano / Hembra,1,unidad,20846.25,27795,20846.25,https://ammascotas.com/products/comedero-doble-bicolor-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Bicolor - Mediano / Macho,1,unidad,20846.25,27795,20846.25,https://ammascotas.com/products/comedero-doble-bicolor-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Bicolor - Pequeño / Hembra,1,unidad,18321,24428,18321,https://ammascotas.com/products/comedero-doble-bicolor-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Bicolor - Pequeño / Macho,1,unidad,18321,24428,18321,https://ammascotas.com/products/comedero-doble-bicolor-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Hueso - Grande / Hembra,1,unidad,5687.25,7583,5687.25,https://ammascotas.com/products/comedero-doble-hueso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Hueso - Grande / Macho,1,unidad,5687.25,7583,5687.25,https://ammascotas.com/products/comedero-doble-hueso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Hueso - Pequeño / Hembra,1,unidad,3081.75,4109,3081.75,https://ammascotas.com/products/comedero-doble-hueso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Doble Hueso - Pequeño / Macho,1,unidad,3081.75,4109,3081.75,https://ammascotas.com/products/comedero-doble-hueso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Espacial Doble - Grande / Hembra,1,unidad,8294.25,11059,8294.25,https://ammascotas.com/products/comedero-espacial-doble-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Espacial Doble - Grande / Macho,1,unidad,8294.25,11059,8294.25,https://ammascotas.com/products/comedero-espacial-doble-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Espacial Doble - Mediano / Hembra,1,unidad,5451,7268,5451,https://ammascotas.com/products/comedero-espacial-doble-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Espacial Doble - Mediano / Macho,1,unidad,5451,7268,5451,https://ammascotas.com/products/comedero-espacial-doble-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Espacial Doble - Pequeño / Hembra,1,unidad,4029.75,5373,4029.75,https://ammascotas.com/products/comedero-espacial-doble-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,comedero doble,perro,Comedero Espacial Doble - Pequeño / Macho,1,unidad,4029.75,5373,4029.75,https://ammascotas.com/products/comedero-espacial-doble-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,contenedor,ambos,Dispensador de Alimento (Comedero) - Azul grisáceo,1,unidad,23823,31764,23823,https://ammascotas.com/products/dispensador-alimento-automatico-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,contenedor,ambos,Dispensador de Alimento (Comedero) - Curuba,1,unidad,23823,31764,23823,https://ammascotas.com/products/dispensador-alimento-automatico-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,contenedor,ambos,Dispensador de Alimento (Comedero) - Rosa chicle,1,unidad,23823,31764,23823,https://ammascotas.com/products/dispensador-alimento-automatico-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,contenedor,ambos,Dispensador de Alimento (Comedero) - Verde oliva,1,unidad,23823,31764,23823,https://ammascotas.com/products/dispensador-alimento-automatico-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,contenedor,ambos,Dispensador de Alimento (Comedero) - Violeta,1,unidad,23823,31764,23823,https://ammascotas.com/products/dispensador-alimento-automatico-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,contenedor,gato,Barril Cascabel x 3 Unidades,1,unidad,6253.5,8338,6253.5,https://ammascotas.com/products/barril-cascabel-x3-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,contenedor,perro,Contenedor de Alimento y Dosificador - Lila,1,unidad,17737.5,23650,17737.5,https://ammascotas.com/products/contenedor-alimento-dosificador-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,contenedor,perro,Contenedor de Alimento y Dosificador - Turquesa,1,unidad,17737.5,23650,17737.5,https://ammascotas.com/products/contenedor-alimento-dosificador-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,fuente,ambos,Fuente Automatica - Metalica con Antideslizante,1,unidad,114388.5,152518,114388.5,https://ammascotas.com/products/fuente-automatica-metalica-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,fuente,ambos,Fuente de Agua para Mascotas - Pet Fountain,1,unidad,89877,119836,89877,https://ammascotas.com/products/pet-fountain-fuente-agua-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Cama Economica (OBSEQUIO comedero) - Grande / Gris,1,unidad,69484.5,92646,69484.5,https://ammascotas.com/products/cama-economica-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Cama Economica (OBSEQUIO comedero) - Grande / beige,1,unidad,69484.5,92646,69484.5,https://ammascotas.com/products/cama-economica-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Cama Economica (OBSEQUIO comedero) - Mediano / Gris,1,unidad,62535.75,83381,62535.75,https://ammascotas.com/products/cama-economica-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Cama Economica (OBSEQUIO comedero) - Mediano / beige,1,unidad,62535.75,83381,62535.75,https://ammascotas.com/products/cama-economica-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Cama Economica (OBSEQUIO comedero) - Pequeño / Gris,1,unidad,46902,62536,46902,https://ammascotas.com/products/cama-economica-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Cama Economica (OBSEQUIO comedero) - Pequeño / beige,1,unidad,46902,62536,46902,https://ammascotas.com/products/cama-economica-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Corazón - Azul grisáceo,1,unidad,3791.25,5055,3791.25,https://ammascotas.com/products/comedero-corazon-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Corazón - Curuba,1,unidad,3791.25,5055,3791.25,https://ammascotas.com/products/comedero-corazon-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Corazón - Rosa chicle,1,unidad,3791.25,5055,3791.25,https://ammascotas.com/products/comedero-corazon-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Corazón - Verde oliva,1,unidad,3791.25,5055,3791.25,https://ammascotas.com/products/comedero-corazon-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Corazón - Violeta,1,unidad,3791.25,5055,3791.25,https://ammascotas.com/products/comedero-corazon-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Grande con Paral,1,unidad,1543.5,2058,1543.5,https://ammascotas.com/products/comedero-grande-paral-aves-x12
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Media Luna con Paral,1,unidad,999,1332,999,https://ammascotas.com/products/comedero-media-luna-con-paral-x12
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Mini - Azul grisáceo / Hembra,1,unidad,2607,3476,2607,https://ammascotas.com/products/comedero-mini-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Mini - Azul grisáceo / Macho,1,unidad,2607,3476,2607,https://ammascotas.com/products/comedero-mini-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Mini - Curuba / Hembra,1,unidad,2607,3476,2607,https://ammascotas.com/products/comedero-mini-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Mini - Curuba / Macho,1,unidad,2607,3476,2607,https://ammascotas.com/products/comedero-mini-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Mini - Rosa chicle / Hembra,1,unidad,2607,3476,2607,https://ammascotas.com/products/comedero-mini-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Mini - Rosa chicle / Macho,1,unidad,2607,3476,2607,https://ammascotas.com/products/comedero-mini-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Mini - Verde oliva / Hembra,1,unidad,2607,3476,2607,https://ammascotas.com/products/comedero-mini-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Mini - Verde oliva / Macho,1,unidad,2607,3476,2607,https://ammascotas.com/products/comedero-mini-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Mini - Violeta / Hembra,1,unidad,2607,3476,2607,https://ammascotas.com/products/comedero-mini-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Mini - Violeta / Macho,1,unidad,2607,3476,2607,https://ammascotas.com/products/comedero-mini-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Triple Cristal,1,unidad,1997.25,2663,1997.25,https://ammascotas.com/products/comedero-triple-cristal-aves-x12
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,ambos,Comedero Triple Plástico,1,unidad,2124,2832,2124,https://ammascotas.com/products/comedero-triple-plastico-aves-x12
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,gato,Comedero Gato - Hembra,1,unidad,4029,5372,4029,https://ammascotas.com/products/comedero-gato-felino
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,gato,Comedero Gato - Macho,1,unidad,4029,5372,4029,https://ammascotas.com/products/comedero-gato-felino
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,gato,Comedero Gato con Plato Metálico - Azul grisáceo,1,unidad,10122,13496,10122,https://ammascotas.com/products/comedero-gato-plato-aluminio
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,gato,Comedero Gato con Plato Metálico - Beige,1,unidad,10122,13496,10122,https://ammascotas.com/products/comedero-gato-plato-aluminio
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,gato,Comedero Gato con Plato Metálico - Negro,1,unidad,10122,13496,10122,https://ammascotas.com/products/comedero-gato-plato-aluminio
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,gato,Comedero Gato con Plato Metálico - Rosa chicle,1,unidad,10122,13496,10122,https://ammascotas.com/products/comedero-gato-plato-aluminio
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,gato,Comedero Mediano Figuras con Plato Metalico - Azul grisáceo,1,unidad,12852,17136,12852,https://ammascotas.com/products/comedero-figuras-plato-aluminio
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,gato,Comedero Mediano Figuras con Plato Metalico - Curuba,1,unidad,12852,17136,12852,https://ammascotas.com/products/comedero-figuras-plato-aluminio
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,gato,Comedero Mediano Figuras con Plato Metalico - Rosa chicle,1,unidad,12852,17136,12852,https://ammascotas.com/products/comedero-figuras-plato-aluminio
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,gato,Comedero Mediano Figuras con Plato Metalico - Verde oliva,1,unidad,12852,17136,12852,https://ammascotas.com/products/comedero-figuras-plato-aluminio
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,gato,Comedero Mediano Figuras con Plato Metalico - Violeta,1,unidad,12852,17136,12852,https://ammascotas.com/products/comedero-figuras-plato-aluminio
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Aluminio Antideslizante,1,unidad,7263,9684,7263,https://ammascotas.com/products/comedero-aluminio-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Aluminio Antideslizante - Grande,1,unidad,14525.25,19367,14525.25,https://ammascotas.com/products/comedero-aluminio-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Aluminio Antideslizante - Mediano,1,unidad,12709.5,16946,12709.5,https://ammascotas.com/products/comedero-aluminio-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Aluminio Antideslizante - Pequeño,1,unidad,9078.75,12105,9078.75,https://ammascotas.com/products/comedero-aluminio-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Aluminio Antideslizante - Súper,1,unidad,18156.75,24209,18156.75,https://ammascotas.com/products/comedero-aluminio-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Aluminio Antideslizante - XL,1,unidad,21788.25,29051,21788.25,https://ammascotas.com/products/comedero-aluminio-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Americano Redondo - Grande / Hembra,1,unidad,6399,8532,6399,https://ammascotas.com/products/comedero-redondo-americano-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Americano Redondo - Grande / Macho,1,unidad,6399,8532,6399,https://ammascotas.com/products/comedero-redondo-americano-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Americano Redondo - Mediano / Hembra,1,unidad,4503,6004,4503,https://ammascotas.com/products/comedero-redondo-americano-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Americano Redondo - Mediano / Macho,1,unidad,4503,6004,4503,https://ammascotas.com/products/comedero-redondo-americano-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Americano Redondo - Pequeño / Hembra,1,unidad,3081.75,4109,3081.75,https://ammascotas.com/products/comedero-redondo-americano-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Americano Redondo - Pequeño / Macho,1,unidad,3081.75,4109,3081.75,https://ammascotas.com/products/comedero-redondo-americano-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Anti-Derrame - Azul grisáceo,1,unidad,16379.25,21839,16379.25,https://ammascotas.com/products/comedero-anti-derrame-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Anti-Derrame - Verde oliva,1,unidad,16379.25,21839,16379.25,https://ammascotas.com/products/comedero-anti-derrame-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Anti-Derrame - Violeta,1,unidad,16379.25,21839,16379.25,https://ammascotas.com/products/comedero-anti-derrame-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antihormigas - Grande / Azul grisáceo,1,unidad,5925.75,7901,5925.75,https://ammascotas.com/products/comedero-anti-hormigas-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antihormigas - Grande / Curuba,1,unidad,5925.75,7901,5925.75,https://ammascotas.com/products/comedero-anti-hormigas-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antihormigas - Grande / Rosa chicle,1,unidad,5925.75,7901,5925.75,https://ammascotas.com/products/comedero-anti-hormigas-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antihormigas - Grande / Verde oliva,1,unidad,5925.75,7901,5925.75,https://ammascotas.com/products/comedero-anti-hormigas-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antihormigas - Grande / Violeta,1,unidad,5925.75,7901,5925.75,https://ammascotas.com/products/comedero-anti-hormigas-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antihormigas - Pequeño / Azul grisáceo,1,unidad,4739.25,6319,4739.25,https://ammascotas.com/products/comedero-anti-hormigas-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antihormigas - Pequeño / Curuba,1,unidad,4739.25,6319,4739.25,https://ammascotas.com/products/comedero-anti-hormigas-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antihormigas - Pequeño / Rosa chicle,1,unidad,4739.25,6319,4739.25,https://ammascotas.com/products/comedero-anti-hormigas-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antihormigas - Pequeño / Verde oliva,1,unidad,4739.25,6319,4739.25,https://ammascotas.com/products/comedero-anti-hormigas-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antihormigas - Pequeño / Violeta,1,unidad,4739.25,6319,4739.25,https://ammascotas.com/products/comedero-anti-hormigas-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Grande / Azul grisáceo,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Grande / Curuba,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Grande / Rosa chicle,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Grande / Verde oliva,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Grande / Violeta,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Mediano / Azul grisáceo,1,unidad,12210,16280,12210,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Mediano / Curuba,1,unidad,12210,16280,12210,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Mediano / Rosa chicle,1,unidad,12210,16280,12210,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Mediano / Verde oliva,1,unidad,12210,16280,12210,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Mediano / Violeta,1,unidad,12210,16280,12210,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Pequeño / Azul grisáceo,1,unidad,9677.25,12903,9677.25,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Pequeño / Curuba,1,unidad,9677.25,12903,9677.25,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Pequeño / Rosa chicle,1,unidad,9677.25,12903,9677.25,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Pequeño / Verde oliva,1,unidad,9677.25,12903,9677.25,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo - Pequeño / Violeta,1,unidad,9677.25,12903,9677.25,https://ammascotas.com/products/comedero-anti-reflujo-slow-feed-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Grande / Azul grisáceo,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Grande / Curuba,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Grande / Rosa chicle,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Grande / Verde oliva,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Grande / Violeta,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Mediano / Azul grisáceo,1,unidad,12210,16280,12210,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Mediano / Curuba,1,unidad,12210,16280,12210,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Mediano / Rosa chicle,1,unidad,12210,16280,12210,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Mediano / Verde oliva,1,unidad,12210,16280,12210,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Mediano / Violeta,1,unidad,12210,16280,12210,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Pequeño / Azul grisáceo,1,unidad,9677.25,12903,9677.25,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Pequeño / Curuba,1,unidad,9677.25,12903,9677.25,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Pequeño / Rosa chicle,1,unidad,9677.25,12903,9677.25,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Pequeño / Verde oliva,1,unidad,9677.25,12903,9677.25,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Antireflujo Huesos - Pequeño / Violeta,1,unidad,9677.25,12903,9677.25,https://ammascotas.com/products/comedero-antireflujo-huesos-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Bicolor - Grande / Hembra,1,unidad,14889.75,19853,14889.75,https://ammascotas.com/products/comedero-bicolor-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Bicolor - Grande / Macho,1,unidad,14889.75,19853,14889.75,https://ammascotas.com/products/comedero-bicolor-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Bicolor - Mediano / Hembra,1,unidad,11910.75,15881,11910.75,https://ammascotas.com/products/comedero-bicolor-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Bicolor - Mediano / Macho,1,unidad,11910.75,15881,11910.75,https://ammascotas.com/products/comedero-bicolor-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Bicolor - Pequeño / Hembra,1,unidad,8933.25,11911,8933.25,https://ammascotas.com/products/comedero-bicolor-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Bicolor - Pequeño / Macho,1,unidad,8933.25,11911,8933.25,https://ammascotas.com/products/comedero-bicolor-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Espacial - Grande / Hembra,1,unidad,6399,8532,6399,https://ammascotas.com/products/comedero-espacial-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Espacial - Grande / Macho,1,unidad,6399,8532,6399,https://ammascotas.com/products/comedero-espacial-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Espacial - Mediano / Hembra,1,unidad,5214.75,6953,5214.75,https://ammascotas.com/products/comedero-espacial-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Espacial - Mediano / Macho,1,unidad,5214.75,6953,5214.75,https://ammascotas.com/products/comedero-espacial-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Espacial - Pequeño / Hembra,1,unidad,3791.25,5055,3791.25,https://ammascotas.com/products/comedero-espacial-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Espacial - Pequeño / Macho,1,unidad,3791.25,5055,3791.25,https://ammascotas.com/products/comedero-espacial-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Corazones / Azul Grisáceo,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Corazones / Curuba,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Corazones / Rosa Chicle,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Corazones / Verde Oliva,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Corazones / Violeta,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Huellas / Azul Grisáceo,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Huellas / Curuba,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Huellas / Rosa Chicle,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Huellas / Verde Oliva,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Huellas / Violeta,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Huesos / Azul Grisáceo,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Huesos / Curuba,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Huesos / Rosa Chicle,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Huesos / Verde Oliva,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Grande / Huesos / Violeta,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Corazones / Azul Grisáceo,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Corazones / Curuba,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Corazones / Rosa Chicle,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Corazones / Verde Oliva,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Corazones / Violeta,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Huellas / Azul Grisáceo,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Huellas / Curuba,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Huellas / Rosa Chicle,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Huellas / Verde Oliva,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Huellas / Violeta,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Huesos / Azul Grisáceo,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Huesos / Curuba,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Huesos / Rosa Chicle,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Huesos / Verde Oliva,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Figuras Antideslizante - Mediano / Huesos / Violeta,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/comedero-figuras-antideslizante-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Grande Pesado - Hembra,1,unidad,9006,12008,9006,https://ammascotas.com/products/comedero-grande-pesado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Grande Pesado - Macho,1,unidad,9006,12008,9006,https://ammascotas.com/products/comedero-grande-pesado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Huella - Grande / Hembra,1,unidad,5925.75,7901,5925.75,https://ammascotas.com/products/comedero-huella-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Huella - Grande / Macho,1,unidad,5925.75,7901,5925.75,https://ammascotas.com/products/comedero-huella-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Huella - Pequeño / Mediano / Hembra,1,unidad,4739.25,6319,4739.25,https://ammascotas.com/products/comedero-huella-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Huella - Pequeño / Mediano / Macho,1,unidad,4739.25,6319,4739.25,https://ammascotas.com/products/comedero-huella-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Hueso - Grande / Hembra,1,unidad,7347,9796,7347,https://ammascotas.com/products/comedero-hueso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Hueso - Grande / Macho,1,unidad,7347,9796,7347,https://ammascotas.com/products/comedero-hueso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Hueso - Pequeño / Hembra,1,unidad,4029.75,5373,4029.75,https://ammascotas.com/products/comedero-hueso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Hueso - Pequeño / Macho,1,unidad,4029.75,5373,4029.75,https://ammascotas.com/products/comedero-hueso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Hueso Mediano - Crema,1,unidad,29779.5,39706,29779.5,https://ammascotas.com/products/comedero-hueso-mediano-doble-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Hueso Mediano - Negro,1,unidad,29779.5,39706,29779.5,https://ammascotas.com/products/comedero-hueso-mediano-doble-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Super - Hembra,1,unidad,9006,12008,9006,https://ammascotas.com/products/comedero-super-americano-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Super - Macho,1,unidad,9006,12008,9006,https://ammascotas.com/products/comedero-super-americano-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Trebol - Grande / Hembra,1,unidad,13941.75,18589,13941.75,https://ammascotas.com/products/comedero-trebol-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Trebol - Grande / Macho,1,unidad,13941.75,18589,13941.75,https://ammascotas.com/products/comedero-trebol-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Trebol - Mediano / Hembra,1,unidad,9162,12216,9162,https://ammascotas.com/products/comedero-trebol-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Trebol - Mediano / Macho,1,unidad,9162,12216,9162,https://ammascotas.com/products/comedero-trebol-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Trebol - Pequeño / Hembra,1,unidad,6969,9292,6969,https://ammascotas.com/products/comedero-trebol-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero Trebol - Pequeño / Macho,1,unidad,6969,9292,6969,https://ammascotas.com/products/comedero-trebol-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero XL Pesado - Hembra,1,unidad,12797.25,17063,12797.25,https://ammascotas.com/products/comedero-grande-xl-pesado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedero XL Pesado - Macho,1,unidad,12797.25,17063,12797.25,https://ammascotas.com/products/comedero-grande-xl-pesado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedor Grande - Plato Aluminio,1,unidad,60984,81312,60984,https://ammascotas.com/products/plato-aluminio-grande-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedor Hueso Mediano - Plato Aluminio - Crema,1,unidad,37900.5,50534,37900.5,https://ammascotas.com/products/plato-aluminio-hueso-mediano-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedor Hueso Mediano - Plato Aluminio - Negro,1,unidad,37900.5,50534,37900.5,https://ammascotas.com/products/plato-aluminio-hueso-mediano-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedor Mediano - Plato Aluminio,1,unidad,53328,71104,53328,https://ammascotas.com/products/plato-aluminio-mediano-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedor Plato Aluminio - Grande,1,unidad,45225,60300,45225,https://ammascotas.com/products/comedor-plato-aluminio
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedor Plato Aluminio - Hueso Mediano,1,unidad,28425,37900,28425,https://ammascotas.com/products/comedor-plato-aluminio
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Comedor Plato Aluminio - Mediano,1,unidad,39975,53300,39975,https://ammascotas.com/products/comedor-plato-aluminio
+2026-12-02T13:02:12-05:00,AM Mascotas,comederos,plato,perro,Juguete Super Bowl,1,unidad,16728,22304,16728,https://ammascotas.com/products/super-bowl-juguete-perros
+2026-12-02T13:02:12-05:00,Puppis,comederos,plato,perro,Comedero Para Perro Ferplast Bowl Supernova 200 ml,1,unidad,18900,18900,18900,https://www.puppis.com.co/comedero-para-perro-ferplast-bowl-supernova/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,gato,MIRRINGO X 15 KL,15,kg,137000,137000,9133.33,https://www.animalsveterinaria.com/conmig008-mirringo-x-15-kl-mirringo/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,gato,Proplan Cat Adult C&R 7.5 kg,7.5,kg,395200,395200,52693.33,https://www.animalsveterinaria.com/nutricion-avanzada-gato-proplan-cat-adult-c-r/p
+2026-12-02T13:02:12-05:00,Ceba,concentrado,,gato,Br For Cat Vet Kidney Function - 1.5 Kg,1.5,kg,96900,,64600,https://www.ceba.com.co/products/br-for-cat-vet-kidney-function
+2026-12-02T13:02:12-05:00,Ceba,concentrado,,gato,Comida Para Gato Cat Chow Esterilizado - 8 Kg,8,kg,118200,,14775,https://www.ceba.com.co/products/cat-chow-esterilizado
+2026-12-02T13:02:12-05:00,Petcol,concentrado,,gato,ALIMENTO PARA GATO ROYAL CANIN STERILISED 7+ (SENIOR) - 1.5 Kg,1.5,kg,109300,,72866.67,https://petcol.co/products/rc-fhn-sterilised-7-1-5-kg
+2026-12-02T13:02:12-05:00,Puppis,concentrado,,gato,Alimento Para Gato Royal Canin Feline Care Nutrition Hairball Care 2 kg,2,kg,156500,156500,78250,https://www.puppis.com.co/alimento-para-gato-royal-canin-fcn-hairball-care/p
+2026-12-02T13:02:12-05:00,Puppis,concentrado,,gato,Alimento Para Gato Royal Canin Feline Care Nutrition Hairball Care 400 g,0.4,kg,32500,32500,81250,https://www.puppis.com.co/alimento-para-gato-royal-canin-fcn-hairball-care/p
+2026-12-02T13:02:12-05:00,Puppis,concentrado,,gato,Alimento Para Gato Royal Canin Feline Health Nutrition Kitten Sterilised 2 kg,2,kg,156000,156000,78000,https://www.puppis.com.co/alimento-para-gato-royal-canin-fhn-kitten-sterilised/p
+2026-12-02T13:02:12-05:00,Supermascotas,concentrado,,gato,Alimento Royal Canin Fbn Maine Coon Kitten 4 Kg,4,kg,319600,,79900,https://supermascotas.com.co/products/alimento-royal-canin-fbn-maine-coon-kitten-4-kg
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,perro,Br For Dog Vet Sensitive 2 kg,2,kg,106200,106200,53100,https://www.animalsveterinaria.com/br-for-dog-vet-sensitive/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,perro,Br For Dog Vet Sensitive 4 kg,4,kg,202300,202300,50575,https://www.animalsveterinaria.com/br-for-dog-vet-sensitive/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,perro,Br For Dog Vet Sensitive 500 gr,0.5,kg,28000,28000,56000,https://www.animalsveterinaria.com/br-for-dog-vet-sensitive/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,perro,Diamond Care Sensitive Skin Formula Dogs 1 kg,1,kg,40800,40800,40800,https://www.animalsveterinaria.com/dietas-prescritas-diamond-naturals-diamond-care-sensitive-skin-formula-dogs/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,perro,Diamond Care Sensitive Skin Formula Dogs 25 lb,11.34,kg,387400,387400,34162.83,https://www.animalsveterinaria.com/dietas-prescritas-diamond-naturals-diamond-care-sensitive-skin-formula-dogs/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,perro,Diamond Care Sensitive Stomach Formula Dogs 1 kg,1,kg,45900,45900,45900,https://www.animalsveterinaria.com/dietas-prescritas-diamond-naturals-diamond-care-sensitive-stomach-formula-dogs/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,perro,Diamond Care Weigth Management Formula Dogs 25 lb,11.34,kg,403200,403200,35556.15,https://www.animalsveterinaria.com/dietas-prescritas-diamond-naturals-diamond-care-weigth-management-formula-dogs/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,perro,Hill's Science Diet alimento para perro adulto piel y estómago sensibles 15.5 lb,7.03,kg,294900,294900,41944.72,https://www.animalsveterinaria.com/nutricion-avanzada-perro-canine-sensitive-stomach-skin/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,perro,Hill's Science Diet perro cachorro raza pequeña 12.5 lb,5.67,kg,270300,270300,47672.76,https://www.animalsveterinaria.com/nutricion-avanzada-perro-canine-puppy-small-bites/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,perro,Hill's Science Diet perro cachorro raza pequeña 4.5 lb,2.04,kg,110600,110600,54184.72,https://www.animalsveterinaria.com/nutricion-avanzada-perro-canine-puppy-small-bites/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,concentrado,,perro,Royal Canin Canine Anallergenic 3kg Unidad,3,kg,263000,263000,87666.67,https://www.animalsveterinaria.com/alimento-perro-royal-canin-anallergenic-canine/p
+2026-12-02T13:02:12-05:00,Ceba,concentrado,,perro,Comida Para Perro Br For Dog Adulto Raza Mediana - 10 Kg,10,kg,288400,,28840,https://www.ceba.com.co/products/br-perro-adulto-raza-mediana
+2026-12-02T13:02:12-05:00,Ceba,concentrado,,perro,Comida Para Perro Dog Chow Cachorro Raza Mediana Grande - 17 kg,17,kg,184900,,10876.47,https://www.ceba.com.co/products/dog-chow-cachorro-life-raza-mediana-grande
+2026-12-02T13:02:12-05:00,Ceba,concentrado,,perro,Comida Para Perro Nutrecan Adultos Razas Medianas y Grandes - 25 kg,25,kg,266000,,10640,https://www.ceba.com.co/products/nutrecan-razas-medianas-y-grandes
+2026-12-02T13:02:12-05:00,Ceba,concentrado,,perro,Comida Para Perro Royal Canin Dachshund Puppy 1.13 Kg,1.13,kg,83200,,73628.32,https://www.ceba.com.co/products/royal-canin-dachshund-puppy-1-13kg
+2026-12-02T13:02:12-05:00,Petcol,concentrado,,perro,ALIMENTO PARA PERRO NUTRA NUGGETS LITE/SENIOR - 15 Kg,15,kg,271500,,18100,https://petcol.co/products/nutra-nuggets-lite-senior-para-perros
+2026-12-02T13:02:12-05:00,Petcol,concentrado,,perro,ALIMENTO PARA PERRO NUTRA NUGGETS LITE/SENIOR - 3 Kg,3,kg,73300,,24433.33,https://petcol.co/products/nutra-nuggets-lite-senior-para-perros
+2026-12-02T13:02:12-05:00,Puppis,concentrado,,perro,Alimento Para Perro Royal Canin Breed Health Nutrition Pug Adulto 3 kg,3,kg,171000,171000,57000,https://www.puppis.com.co/alimento-para-perro-royal-canin-bhn-pug-adulto/p
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,cepillo,ambos,Cepillo Recolector de Pelo,1,unidad,7819.5,10426,7819.5,https://ammascotas.com/products/cepillo-recolector-de-pelo-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,cepillo,gato,Guante Cepillo Gato,1,unidad,11167.5,14890,11167.5,https://ammascotas.com/products/guante-cepillo-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,cepillo,perro,Cepillo Alambre - Grande,1,unidad,9345.75,12461,9345.75,https://ammascotas.com/products/cepillo-alambre-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,cepillo,perro,Cepillo Alambre - Mediano,1,unidad,7247.25,9663,7247.25,https://ammascotas.com/products/cepillo-alambre-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,cepillo,perro,Cepillo Alambre - Pequeño,1,unidad,6103.5,8138,6103.5,https://ammascotas.com/products/cepillo-alambre-perros-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,cepillo,perro,Cepillo Plastico,1,unidad,4386.75,5849,4386.75,https://ammascotas.com/products/cepillo-plastico-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,cepillo,perro,Cepillo Plastico Hueso,1,unidad,4386,5848,4386,https://ammascotas.com/products/cepillo-plastico-hueso-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,cepillo,perro,Cepillo Soft Brush,1,unidad,11911.5,15882,11911.5,https://ammascotas.com/products/cepillo-soft-brush-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,cepillo,perro,Guante Cepillo (Pelo Corto),1,unidad,11167.5,14890,11167.5,https://ammascotas.com/products/guante-cepillo-pelo-corto-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,cepillo,perro,Guante Cepillo Pet Gloves,1,unidad,12656.25,16875,12656.25,https://ammascotas.com/products/guante-cepillo-pet-glove-mascotas
+2026-12-02T13:02:12-05:00,Supermascotas,higiene,colonia,ambos,Perfume 150 ML Mon Ami,150,ml,16300,,108.67,https://supermascotas.com.co/products/perfume-150-ml-mon-ami
+2026-12-02T13:02:12-05:00,Puppis,higiene,eliminador,gato,Eliminador de olores Go Fresh para gato AFP Único,,,59900,59900,,https://www.puppis.com.co/eliminador-de-olores-go-fresh-para-gato-afp/p
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,limpieza dental,ambos,Cepillo Dental x 4 Unidades,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/cepillo-dental-dedal-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,limpieza dental,perro,Limpiador Dental - Grande,1,unidad,11763,15684,11763,https://ammascotas.com/products/limpiador-dental-aro
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,limpieza dental,perro,Limpiador Dental - Mediano,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/limpiador-dental-aro
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,limpieza dental,perro,Limpiador Dental - Pequeño,1,unidad,4222.5,5630,4222.5,https://ammascotas.com/products/limpiador-dental-aro
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,limpieza dental,perro,Limpiador Dental Lazo - Hembra,1,unidad,10554.75,14073,10554.75,https://ammascotas.com/products/limpiador-dental-lazo
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,limpieza dental,perro,Limpiador Dental Lazo - Macho,1,unidad,10554.75,14073,10554.75,https://ammascotas.com/products/limpiador-dental-lazo
+2026-12-02T13:02:12-05:00,Supermascotas,higiene,shampoo,ambos,Shampoo Con Acondicionador 250 Ml Mon Ami,250,ml,18900,,75.6,https://supermascotas.com.co/products/shampoo-con-acondicionador-250-ml-mon-ami
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,tapete,gato,Tapete Gato - Hembra,,,18612,24816,,https://ammascotas.com/products/tapete-arenera-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,higiene,tapete,gato,Tapete Gato - Macho,,,18612,24816,,https://ammascotas.com/products/tapete-arenera-gatos
+2026-12-02T13:02:12-05:00,Puppis,higiene,tapete,perro,Tapete de forrajeo con forma de ardilla Dig It para perro AFP Único,,,55900,55900,,https://www.puppis.com.co/tapete-de-forrajeo-con-forma-de-ardilla-dig-it-para-perro-afp/p
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,catnip,gato,Catnip Spray,,,16378.5,21838,,https://ammascotas.com/products/catnip-spray-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,gato,Bolsa Corazón Cascabel,1,unidad,9678,12904,9678,https://ammascotas.com/products/bola-corazon-cascabel-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,gato,Carita Resorte,1,unidad,6103.5,8138,6103.5,https://ammascotas.com/products/cara-resorte-juguete-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,gato,Cat Toys Pluma - Azul rey,1,unidad,3624,4832,3624,https://ammascotas.com/products/cat-toys-pluma-varita-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,gato,Cat Toys Pluma - Blanco,1,unidad,3624,4832,3624,https://ammascotas.com/products/cat-toys-pluma-varita-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,gato,Cat Toys Pluma - Fucsia,1,unidad,3624,4832,3624,https://ammascotas.com/products/cat-toys-pluma-varita-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,gato,Cat Toys Ratón - Azul rey,1,unidad,3624,4832,3624,https://ammascotas.com/products/cat-toys-raton-varita-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,gato,Cat Toys Ratón - Blanco,1,unidad,3624,4832,3624,https://ammascotas.com/products/cat-toys-raton-varita-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,gato,Cat Toys Ratón - Fucsia,1,unidad,3624,4832,3624,https://ammascotas.com/products/cat-toys-raton-varita-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,gato,Raton Resorte,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/raton-resorte-juguete-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,gato,Resorte Gato x 3 Unidades,1,unidad,2679.75,3573,2679.75,https://ammascotas.com/products/resortes-juguete-para-gato-x3
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,gato,Vara Cascabel,1,unidad,3604.5,4806,3604.5,https://ammascotas.com/products/vara-cascabel-juguete-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,perro,Boomerang - Hembra,1,unidad,14889.75,19853,14889.75,https://ammascotas.com/products/boomerang-juguete-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,perro,Boomerang - Macho,1,unidad,14889.75,19853,14889.75,https://ammascotas.com/products/boomerang-juguete-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,perro,Frisbee Dog L - Hembra,1,unidad,15448.5,20598,15448.5,https://ammascotas.com/products/frisbee-dog-l-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,perro,Frisbee Dog L - Macho,1,unidad,15448.5,20598,15448.5,https://ammascotas.com/products/frisbee-dog-l-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,perro,Frisbee Dog M - Hembra,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/frisbee-dog-m-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,perro,Frisbee Dog M - Macho,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/frisbee-dog-m-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,perro,Frisbee Hueso Goma - Grande / Hembra,1,unidad,13940.25,18587,13940.25,https://ammascotas.com/products/frisbee-hueso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,perro,Frisbee Hueso Goma - Grande / Macho,1,unidad,13940.25,18587,13940.25,https://ammascotas.com/products/frisbee-hueso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,perro,Frisbee Hueso Goma - Pequeño / Hembra,1,unidad,11550,15400,11550,https://ammascotas.com/products/frisbee-hueso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,perro,Frisbee Hueso Goma - Pequeño / Macho,1,unidad,11550,15400,11550,https://ammascotas.com/products/frisbee-hueso-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,perro,Frisbee Profesional - Hembra,1,unidad,6372,8496,6372,https://ammascotas.com/products/frisbee-profesional-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,interactivo,perro,Frisbee Profesional - Macho,1,unidad,6372,8496,6372,https://ammascotas.com/products/frisbee-profesional-perros
+2026-12-02T13:02:12-05:00,Puppis,juguetes,interactivo,perro,Juguete interactivo de niveles para perro AFP Único,1,unidad,89900,89900,89900,https://www.puppis.com.co/juguete-interactivo-de-niveles-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,juguetes,juguete,ambos,Pescados Con Catnip S,1,unidad,8401,10501,8401,https://www.animalsveterinaria.com/juguete-gato-pescados-con-catnip-/p
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,gato,Juguete 3 Aros,1,unidad,7819.5,10426,7819.5,https://ammascotas.com/products/juguete-3-aros-con-pluma-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,gato,Juguete Gato 3 Aros,1,unidad,7819.5,10426,7819.5,https://ammascotas.com/products/juguete-3-aros-interactivo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguete Donna,1,unidad,15135.75,20181,15135.75,https://ammascotas.com/products/donna-donut-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguete Gallina,1,unidad,27082.5,36110,27082.5,https://ammascotas.com/products/gallina-juguete-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguete Punk,1,unidad,17832.75,23777,17832.75,https://ammascotas.com/products/juguete-punk
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguete Tronco Super,1,unidad,15135,20180,15135,https://ammascotas.com/products/tronco-super
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Jumbo - CEBRA,1,unidad,17421,23228,17421,https://ammascotas.com/products/juguetes-jumbo-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Jumbo - COCODRILO,1,unidad,17421,23228,17421,https://ammascotas.com/products/juguetes-jumbo-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Jumbo - ELEFANTE,1,unidad,17421,23228,17421,https://ammascotas.com/products/juguetes-jumbo-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Jumbo - ERIZO,1,unidad,17421,23228,17421,https://ammascotas.com/products/juguetes-jumbo-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Jumbo - LEON,1,unidad,17421,23228,17421,https://ammascotas.com/products/juguetes-jumbo-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Jumbo - PALETA,1,unidad,17421,23228,17421,https://ammascotas.com/products/juguetes-jumbo-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Jumbo - PIE,1,unidad,17421,23228,17421,https://ammascotas.com/products/juguetes-jumbo-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Large - PERRO SALCHICHA,1,unidad,10869,14492,10869,https://ammascotas.com/products/juguetes-large-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Medianos - CROISSANT,1,unidad,8636.25,11515,8636.25,https://ammascotas.com/products/juguetes-medianos-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Medianos - ERIZO,1,unidad,8636.25,11515,8636.25,https://ammascotas.com/products/juguetes-medianos-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Medianos - HAMBURGUESA,1,unidad,8636.25,11515,8636.25,https://ammascotas.com/products/juguetes-medianos-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Medianos - PANTUFLA,1,unidad,8636.25,11515,8636.25,https://ammascotas.com/products/juguetes-medianos-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Medianos - PERNIL,1,unidad,8636.25,11515,8636.25,https://ammascotas.com/products/juguetes-medianos-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Medianos - PERRO CALIENTE,1,unidad,8636.25,11515,8636.25,https://ammascotas.com/products/juguetes-medianos-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Medianos - ZAPATO,1,unidad,8636.25,11515,8636.25,https://ammascotas.com/products/juguetes-medianos-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Pequeños - BALLENA,1,unidad,6551.25,8735,6551.25,https://ammascotas.com/products/juguetes-pequenos-figuras-animales
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Pequeños - COCODRILO,1,unidad,6551.25,8735,6551.25,https://ammascotas.com/products/juguetes-pequenos-figuras-animales
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Pequeños - DRAGON MARINO,1,unidad,6551.25,8735,6551.25,https://ammascotas.com/products/juguetes-pequenos-figuras-animales
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Pequeños - LANGOSTA,1,unidad,6551.25,8735,6551.25,https://ammascotas.com/products/juguetes-pequenos-figuras-animales
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Pequeños - PATO,1,unidad,6551.25,8735,6551.25,https://ammascotas.com/products/juguetes-pequenos-figuras-animales
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Pequeños - PELICANO,1,unidad,6551.25,8735,6551.25,https://ammascotas.com/products/juguetes-pequenos-figuras-animales
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Pequeños - PIRAÑA,1,unidad,6551.25,8735,6551.25,https://ammascotas.com/products/juguetes-pequenos-figuras-animales
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Pequeños - SAPO,1,unidad,6551.25,8735,6551.25,https://ammascotas.com/products/juguetes-pequenos-figuras-animales
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Pequeños - TIBURON,1,unidad,6551.25,8735,6551.25,https://ammascotas.com/products/juguetes-pequenos-figuras-animales
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes Pequeños - TORTUGA,1,unidad,6551.25,8735,6551.25,https://ammascotas.com/products/juguetes-pequenos-figuras-animales
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes XL - BOTA VAQUERA,1,unidad,13102.5,17470,13102.5,https://ammascotas.com/products/juguetes-xl-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,juguete,perro,Juguetes XL - TENNIS,1,unidad,13102.5,17470,13102.5,https://ammascotas.com/products/juguetes-xl-figuras-latex
+2026-12-02T13:02:12-05:00,Puppis,juguetes,juguete,perro,Juguete de inteligencia nivel 2 Fun Plus para perro Pawise Único,1,unidad,44900,44900,44900,https://www.puppis.com.co/juguete-de-inteligencia-nivel-2-fun-plus-para-perro-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,juguete,perro,Juguete de inteligencia nivel 3 Fun Plus para perro Pawise Único,1,unidad,44900,44900,44900,https://www.puppis.com.co/juguete-de-inteligencia-nivel-3-fun-plus-para-perro-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,juguete,perro,Multipack de juguetes masticables Pups para perro AFP Único,1,unidad,24900,24900,24900,https://www.puppis.com.co/multipack-de-juguetes-masticables-pups-para-perro-afp/p
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,lanzador,perro,Lanzador Bang,1,unidad,15135.75,20181,15135.75,https://ammascotas.com/products/lanzador-bang
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,lanzador,perro,Lanzador Doble Potencia con Pelota Maciza - Azul rey,1,unidad,19644.75,26193,19644.75,https://ammascotas.com/products/lanzador-doble-potencia-pelota-maciza
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,lanzador,perro,Lanzador Doble Potencia con Pelota Maciza - Lila,1,unidad,19644.75,26193,19644.75,https://ammascotas.com/products/lanzador-doble-potencia-pelota-maciza
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,lanzador,perro,Lanzador Doble Potencia con Pelota Maciza - Rojo,1,unidad,19644.75,26193,19644.75,https://ammascotas.com/products/lanzador-doble-potencia-pelota-maciza
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,mordedor,perro,Jalador Squy - Hembra,1,unidad,14737.5,19650,14737.5,https://ammascotas.com/products/jalador-squy-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,mordedor,perro,Jalador Squy - Macho,1,unidad,14737.5,19650,14737.5,https://ammascotas.com/products/jalador-squy-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,mordedor,perro,Jalador Squy Colombia,1,unidad,14737.5,19650,14737.5,https://ammascotas.com/products/jalador-squy-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,mordedor,perro,Jalador Trenza - Grande,1,unidad,13400.25,17867,13400.25,https://ammascotas.com/products/jalador-trenza-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,mordedor,perro,Jalador Trenza - Mediano,1,unidad,10422.75,13897,10422.75,https://ammascotas.com/products/jalador-trenza-perros
+2026-12-02T13:02:12-05:00,Puppis,juguetes,mordedor,perro,Hueso masticable Funny Chew para perro Pawise S,1,unidad,9900,9900,9900,https://www.puppis.com.co/hueso-masticable-funny-chew-para-perro-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,mordedor,perro,Mordedor Cachorro Afp Verde Para Perro S,1,unidad,13900,13900,13900,https://www.puppis.com.co/afp-mordedor-cachorro-verde-para-perro/p
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,gato,Bola Caucho Cascabel,1,unidad,4467,5956,4467,https://ammascotas.com/products/bola-caucho-cascabel-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,gato,Galaxy Ball,1,unidad,15448.5,20598,15448.5,https://ammascotas.com/products/galaxy-ball-juguete-interactivo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,gato,Pelota Aros Cascabel x 3 Unidades,1,unidad,5531.25,7375,5531.25,https://ammascotas.com/products/pelota-aros-cascabel-x3-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,gato,Pelota Aros Cascabel x3,1,unidad,5530.5,7374,5530.5,https://ammascotas.com/products/pelota-aros-cascabel-gato-x3
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,gato,Pelota Astro Cascabel,1,unidad,3624,4832,3624,https://ammascotas.com/products/pelota-astro-cascabel-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,gato,Pelota Astro Luminosa,1,unidad,8189.25,10919,8189.25,https://ammascotas.com/products/pelota-astro-cascabel-luminosa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,gato,Pelota Marine,1,unidad,8443.5,11258,8443.5,https://ammascotas.com/products/pelota-marine-de-cuerda-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,gato,Pelota Nudo Multicolor Cascabel,1,unidad,5955.75,7941,5955.75,https://ammascotas.com/products/pelota-nudo-multicolor-cascabel-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,gato,Pelota Nudo Multicolor M Luminosa,1,unidad,14889.75,19853,14889.75,https://ammascotas.com/products/pelota-nudo-multicolor-luminosa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,gato,Pelota Nudo Multicolor S,1,unidad,5955.75,7941,5955.75,https://ammascotas.com/products/pelota-nudo-multicolor-s-gato
+2026-12-02T13:02:12-05:00,Puppis,juguetes,pelota,gato,Pelota de lana con cordón Knotty Habit para gato AFP Único,1,unidad,6900,6900,6900,https://www.puppis.com.co/pelota-de-lana-con-cordon-knotty-habit-para-gato-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,pelota,gato,Pelota de lana crujiente Knotty Habit para gato AFP Único,1,unidad,6900,6900,6900,https://www.puppis.com.co/pelota-de-lana-crujiente-knotty-habit-para-gato-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,pelota,gato,Pelotas de colores para gato Pawise 2 u,1,unidad,13900,13900,13900,https://www.puppis.com.co/pelotas-de-colores-para-gato-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,pelota,gato,Pelotas de felpa Modern Cat para gato AFP 5 u,1,unidad,22900,22900,22900,https://www.puppis.com.co/pelotas-de-felpa-modern-cat-para-gato-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,pelota,gato,Pelotas de lana de repuesto Knotty Habit para gato AFP Único,1,unidad,10900,10900,10900,https://www.puppis.com.co/pelotas-de-lana-de-repuesto-knotty-habit-para-gato-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,pelota,gato,Pez con pelota de lana Knotty Habit para gato AFP Único,1,unidad,10900,10900,10900,https://www.puppis.com.co/pez-con-pelota-de-lana-knotty-habit-para-gato-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,pelota,gato,Set de pelotas de lana para gato Pawise 2 u,1,unidad,23900,23900,23900,https://www.puppis.com.co/set-de-pelotas-de-lana-para-gato-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,pelota,gato,Varita con pelota de lana Knotty Habit para gato AFP Único,1,unidad,10900,10900,10900,https://www.puppis.com.co/varita-con-pelota-de-lana-knotty-habit-para-gato-afp/p
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Juguetes Jumbo - PELOTA FUTBOLL AMERICANO,1,unidad,17421,23228,17421,https://ammascotas.com/products/juguetes-jumbo-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Juguetes Jumbo - PELOTA HUESOS,1,unidad,17421,23228,17421,https://ammascotas.com/products/juguetes-jumbo-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Juguetes Jumbo - PELOTAS HUELLAS,1,unidad,17421,23228,17421,https://ammascotas.com/products/juguetes-jumbo-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Juguetes Large - PELOTA TRIANGULO,1,unidad,10869,14492,10869,https://ammascotas.com/products/juguetes-large-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Juguetes Large - PELOTAWOOF,1,unidad,10869,14492,10869,https://ammascotas.com/products/juguetes-large-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Juguetes Medianos - PELOTA BASKETBOLL,1,unidad,8636.25,11515,8636.25,https://ammascotas.com/products/juguetes-medianos-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Juguetes Medianos - PELOTA COSMICA,1,unidad,8636.25,11515,8636.25,https://ammascotas.com/products/juguetes-medianos-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Juguetes Medianos - PELOTA FUTBOLL,1,unidad,8636.25,11515,8636.25,https://ammascotas.com/products/juguetes-medianos-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Juguetes Medianos - PELOTA FUTBOLL AMERICANO,1,unidad,8636.25,11515,8636.25,https://ammascotas.com/products/juguetes-medianos-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Juguetes Medianos - PELOTA HUELLA HUESO,1,unidad,8636.25,11515,8636.25,https://ammascotas.com/products/juguetes-medianos-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Juguetes XL - PELOTA HUELLA,1,unidad,13102.5,17470,13102.5,https://ammascotas.com/products/juguetes-xl-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Juguetes XL - PELOTA PERRO,1,unidad,13102.5,17470,13102.5,https://ammascotas.com/products/juguetes-xl-figuras-latex
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Jumbo Lazo - Hembra,1,unidad,25291.5,33722,25291.5,https://ammascotas.com/products/pelota-jumbo-lazo-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Jumbo Lazo - Macho,1,unidad,25291.5,33722,25291.5,https://ammascotas.com/products/pelota-jumbo-lazo-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Loca,1,unidad,12969,17292,12969,https://ammascotas.com/products/pelota-loca-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Loca Lazo - Hembra,1,unidad,18480.75,24641,18480.75,https://ammascotas.com/products/pelota-loca-lazo
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Loca Lazo - Macho,1,unidad,18480.75,24641,18480.75,https://ammascotas.com/products/pelota-loca-lazo
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Acanalada - Grande,1,unidad,18193.5,24258,18193.5,https://ammascotas.com/products/pelota-acanalada-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Acanalada - Mediano,1,unidad,11679.75,15573,11679.75,https://ammascotas.com/products/pelota-acanalada-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Acanalada - Pequeño,1,unidad,7579.5,10106,7579.5,https://ammascotas.com/products/pelota-acanalada-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Lazo - Grande / Hembra,1,unidad,18816.75,25089,18816.75,https://ammascotas.com/products/pelota-maciza-lazo-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Lazo - Grande / Macho,1,unidad,18816.75,25089,18816.75,https://ammascotas.com/products/pelota-maciza-lazo-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Lazo - Mediano / Hembra,1,unidad,13787.25,18383,13787.25,https://ammascotas.com/products/pelota-maciza-lazo-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Lazo - Mediano / Macho,1,unidad,13787.25,18383,13787.25,https://ammascotas.com/products/pelota-maciza-lazo-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Lazo - Pequeño / Hembra,1,unidad,10705.5,14274,10705.5,https://ammascotas.com/products/pelota-maciza-lazo-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Lazo - Pequeño / Macho,1,unidad,10705.5,14274,10705.5,https://ammascotas.com/products/pelota-maciza-lazo-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Masajeadora - Grande / Hembra,1,unidad,18192,24256,18192,https://ammascotas.com/products/pelota-maciza-masajeadora
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Masajeadora - Grande / Macho,1,unidad,18192,24256,18192,https://ammascotas.com/products/pelota-maciza-masajeadora
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Masajeadora - Mediano / Hembra,1,unidad,11679.75,15573,11679.75,https://ammascotas.com/products/pelota-maciza-masajeadora
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Masajeadora - Mediano / Macho,1,unidad,11679.75,15573,11679.75,https://ammascotas.com/products/pelota-maciza-masajeadora
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Masajeadora - Pequeño / Hembra,1,unidad,7580.25,10107,7580.25,https://ammascotas.com/products/pelota-maciza-masajeadora
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Masajeadora - Pequeño / Macho,1,unidad,7580.25,10107,7580.25,https://ammascotas.com/products/pelota-maciza-masajeadora
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Tenis - Grande,1,unidad,18193.5,24258,18193.5,https://ammascotas.com/products/pelotas-macizas-tenis-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Tenis - Mediano,1,unidad,11679.75,15573,11679.75,https://ammascotas.com/products/pelotas-macizas-tenis-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,pelota,perro,Pelota Maciza Tenis - Pequeño,1,unidad,7579.5,10106,7579.5,https://ammascotas.com/products/pelotas-macizas-tenis-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,peluche,ambos,Igloo de Peluche - Grande / beige,1,unidad,95541,127388,95541,https://ammascotas.com/products/igloo-de-peluche-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,peluche,ambos,Igloo de Peluche - Grande / negro,1,unidad,95541,127388,95541,https://ammascotas.com/products/igloo-de-peluche-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,peluche,ambos,Igloo de Peluche - Pequeño / beige,1,unidad,67747.5,90330,67747.5,https://ammascotas.com/products/igloo-de-peluche-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,peluche,ambos,Igloo de Peluche - Pequeño / negro,1,unidad,67747.5,90330,67747.5,https://ammascotas.com/products/igloo-de-peluche-para-perros-y-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,juguetes,peluche,gato,Ratones de Peluche x 3 Unidades,1,unidad,6700.5,8934,6700.5,https://ammascotas.com/products/raton-de-peluche-juguete-para-gato-x3
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche Para Perro Jirafa Con Mordelón L.A Único,1,unidad,59900,59900,59900,https://www.puppis.com.co/peluche-para-perro-jirafa-con-mordelon-la/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de ardilla Classic para perro AFP S,1,unidad,29900,29900,29900,https://www.puppis.com.co/peluche-de-ardilla-classic-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de ardilla rayada Classic para perro AFP L,1,unidad,34900,34900,34900,https://www.puppis.com.co/peluche-de-ardilla-rayada-classic-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de ardilla rayada Classic para perro AFP S,1,unidad,29900,29900,29900,https://www.puppis.com.co/peluche-de-ardilla-rayada-classic-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de castor Woodland para perro AFP Único,1,unidad,34900,34900,34900,https://www.puppis.com.co/peluche-de-castor-woodland-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de conejo Orel Woodland para perro AFP Único,1,unidad,34900,34900,34900,https://www.puppis.com.co/peluche-de-conejo-orel-woodland-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de conejo café Classic para perro AFP L,1,unidad,34900,34900,34900,https://www.puppis.com.co/peluche-de-conejo-cafe-classic-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de erizo Classic para perro AFP L,1,unidad,34900,34900,34900,https://www.puppis.com.co/peluche-de-erizo-classic-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de erizo Classic para perro AFP S,1,unidad,29900,29900,29900,https://www.puppis.com.co/peluche-de-erizo-classic-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de erizo Omer Woodland para perro AFP Único,1,unidad,34900,34900,34900,https://www.puppis.com.co/peluche-de-erizo-omer-woodland-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de faisán Classic para perro AFP L,1,unidad,34900,34900,34900,https://www.puppis.com.co/peluche-de-faisan-classic-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de pato Classic para perro AFP L,1,unidad,34900,34900,34900,https://www.puppis.com.co/peluche-de-pato-classic-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de zarigüeya Woodland para perro AFP Único,1,unidad,34900,34900,34900,https://www.puppis.com.co/peluche-de-zarigueya-woodland-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de zorro Classic para perro AFP L,1,unidad,34900,34900,34900,https://www.puppis.com.co/peluche-de-zorro-classic-para-perro-afp/p
+2026-12-02T13:02:12-05:00,Puppis,juguetes,peluche,perro,Peluche de zorro Classic para perro AFP S,1,unidad,29900,29900,29900,https://www.puppis.com.co/peluche-de-zorro-classic-para-perro-afp/p
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,ambos,Pechera - L,1,unidad,26652,35536,26652,https://ammascotas.com/products/pechera-estampada-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,ambos,Pechera - M,1,unidad,20744.25,27659,20744.25,https://ammascotas.com/products/pechera-estampada-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,ambos,Pechera - S,1,unidad,16884.75,22513,16884.75,https://ammascotas.com/products/pechera-estampada-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,ambos,Pechera - XL,1,unidad,35674.5,47566,35674.5,https://ammascotas.com/products/pechera-estampada-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,ambos,Pechera - XS,1,unidad,15276.75,20369,15276.75,https://ammascotas.com/products/pechera-estampada-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,ambos,Pechera - XXL,1,unidad,37629,50172,37629,https://ammascotas.com/products/pechera-estampada-ajustable
+2026-12-02T13:02:12-05:00,Animals Veterinaria,paseo,arnés,ambos,Zeedog Galaxy Flyharness Size 5 Unidad,1,unidad,226269,266199,226269,https://www.animalsveterinaria.com/galaxy-flyharness-size-5/p
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,gato,Pechera Gato - Azul rey,1,unidad,13186.5,17582,13186.5,https://ammascotas.com/products/pechera-con-correa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,gato,Pechera Gato - Fucsia,1,unidad,13186.5,17582,13186.5,https://ammascotas.com/products/pechera-con-correa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,gato,Pechera Gato - Mostaza,1,unidad,13186.5,17582,13186.5,https://ammascotas.com/products/pechera-con-correa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,gato,Pechera Gato - Negro,1,unidad,13186.5,17582,13186.5,https://ammascotas.com/products/pechera-con-correa-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,gato,Pechera Gato - Rojo,1,unidad,13186.5,17582,13186.5,https://ammascotas.com/products/pechera-con-correa-para-gato
+2026-12-02T13:02:12-05:00,Puppis,paseo,arnés,gato,Kits paseo Para Gato Zeecat Set Arnés + Correa Selva Único,1,unidad,87900,87900,87900,https://www.puppis.com.co/kits-paseo-para-gato-zeecat-set-arnes-correa-selva/p
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Arnes Pechera,1,unidad,40201.5,53602,40201.5,https://ammascotas.com/products/arnes-pechera-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Arnes Peluche - Hembra,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/arnes-peluche-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Arnes Peluche - M / Hembra,1,unidad,22334.25,29779,22334.25,https://ammascotas.com/products/arnes-peluche-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Arnes Peluche - M / Macho,1,unidad,22334.25,29779,22334.25,https://ammascotas.com/products/arnes-peluche-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Arnes Peluche - Macho,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/arnes-peluche-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Pechera Loft - Hembra,1,unidad,20904.75,27873,20904.75,https://ammascotas.com/products/pechera-loft-acolchada-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Pechera Loft - M / Hembra,1,unidad,17688.75,23585,17688.75,https://ammascotas.com/products/pechera-loft-acolchada-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Pechera Loft - M / Macho,1,unidad,17688.75,23585,17688.75,https://ammascotas.com/products/pechera-loft-acolchada-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Pechera Loft - Macho,1,unidad,20904.75,27873,20904.75,https://ammascotas.com/products/pechera-loft-acolchada-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Pechera y Correa Bordada - L / Hembra,1,unidad,32423.25,43231,32423.25,https://ammascotas.com/products/pechera-y-correa-bordada-para-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Pechera y Correa Bordada - L / Macho,1,unidad,32423.25,43231,32423.25,https://ammascotas.com/products/pechera-y-correa-bordada-para-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Pechera y Correa Bordada - M / Hembra,1,unidad,29181,38908,29181,https://ammascotas.com/products/pechera-y-correa-bordada-para-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Pechera y Correa Bordada - M / Macho,1,unidad,29181,38908,29181,https://ammascotas.com/products/pechera-y-correa-bordada-para-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Pechera y Correa Bordada - S / Hembra,1,unidad,25938.75,34585,25938.75,https://ammascotas.com/products/pechera-y-correa-bordada-para-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,arnés,perro,Pechera y Correa Bordada - S / Macho,1,unidad,25938.75,34585,25938.75,https://ammascotas.com/products/pechera-y-correa-bordada-para-perro
+2026-12-02T13:02:12-05:00,Puppis,paseo,arnés,perro,Arnés Para Perro Nylon Negro Puppis M,1,unidad,26900,26900,26900,https://www.puppis.com.co/arnes-para-perro-nylon-negro-puppis/p
+2026-12-02T13:02:12-05:00,Puppis,paseo,arnés,perro,Arnés Para Perro Puppis Basic Nylon Azul L,1,unidad,31900,31900,31900,https://www.puppis.com.co/arnes-para-perro-puppis-basic-nylon-azul-1/p
+2026-12-02T13:02:12-05:00,Puppis,paseo,arnés,perro,Arnés Para Perro Urban Style Jazz M-PETS XS,1,unidad,37900,37900,37900,https://www.puppis.com.co/arnes-para-perro-urban-style-jazz-mpets/p
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Canastilla Plastico - Mediano / Azul rey,1,unidad,19072.5,25430,19072.5,https://ammascotas.com/products/bozal-canastilla-plastico
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Canastilla Plastico - Mediano / Negro,1,unidad,19072.5,25430,19072.5,https://ammascotas.com/products/bozal-canastilla-plastico
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Canastilla Plastico - Mediano / beige,1,unidad,19072.5,25430,19072.5,https://ammascotas.com/products/bozal-canastilla-plastico
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Canastilla Plastico - Pequeño / Azul rey,1,unidad,13350.75,17801,13350.75,https://ammascotas.com/products/bozal-canastilla-plastico
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Canastilla Plastico - Pequeño / Negro,1,unidad,13350.75,17801,13350.75,https://ammascotas.com/products/bozal-canastilla-plastico
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Canastilla Plastico - Pequeño / beige,1,unidad,13350.75,17801,13350.75,https://ammascotas.com/products/bozal-canastilla-plastico
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Pato - Grande / Azul rey,1,unidad,19453.5,25938,19453.5,https://ammascotas.com/products/bozal-pato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Pato - Grande / Lila,1,unidad,19453.5,25938,19453.5,https://ammascotas.com/products/bozal-pato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Pato - Grande / Rojo,1,unidad,19453.5,25938,19453.5,https://ammascotas.com/products/bozal-pato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Pato - Mediano / Azul rey,1,unidad,17546.25,23395,17546.25,https://ammascotas.com/products/bozal-pato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Pato - Mediano / Lila,1,unidad,17546.25,23395,17546.25,https://ammascotas.com/products/bozal-pato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Pato - Mediano / Rojo,1,unidad,17546.25,23395,17546.25,https://ammascotas.com/products/bozal-pato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Pato - Pequeño / Azul rey,1,unidad,16683.75,22245,16683.75,https://ammascotas.com/products/bozal-pato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Pato - Pequeño / Lila,1,unidad,16683.75,22245,16683.75,https://ammascotas.com/products/bozal-pato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Bozal Pato - Pequeño / Rojo,1,unidad,16683.75,22245,16683.75,https://ammascotas.com/products/bozal-pato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Super Bozal Siliconado - Grande,1,unidad,44825.25,59767,44825.25,https://ammascotas.com/products/super-bozal-siliconado
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,bozal,perro,Super Bozal Siliconado - Mediano,1,unidad,30151.5,40202,30151.5,https://ammascotas.com/products/super-bozal-siliconado
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,ambos,Collar Gato y Perro Raza Pequeña,1,unidad,6110.25,8147,6110.25,https://ammascotas.com/products/collar-gato-perro-raza-pequena
+2026-12-02T13:02:12-05:00,Animals Veterinaria,paseo,collar,ambos,Zeedog Mahalo Collar Large Unidad,1,unidad,74610,82900,74610,https://www.animalsveterinaria.com/mahalo-collar-large/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,paseo,collar,ambos,Zeedog Pink Led Collar Large Unidad,1,unidad,74610,82900,74610,https://www.animalsveterinaria.com/pink-led-collar-large/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,paseo,collar,ambos,Zeedog Prisma Collar Small Unidad,1,unidad,56951,67001,56951,https://www.animalsveterinaria.com/prisma-colla-small/p
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,gato,Collar Corbatín Gato,1,unidad,6432,8576,6432,https://ammascotas.com/products/collar-corbatin-antiahogo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,gato,Kitty Collar Gato,1,unidad,6432,8576,6432,https://ammascotas.com/products/kitty-collar-antiahogo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Bordado,1,unidad,19940.25,26587,19940.25,https://ammascotas.com/products/collar-bordado-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Bordado - M,1,unidad,17022,22696,17022,https://ammascotas.com/products/collar-bordado-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Bordado - S,1,unidad,14914.5,19886,14914.5,https://ammascotas.com/products/collar-bordado-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Met. Italiano - Grande,1,unidad,17596.5,23462,17596.5,https://ammascotas.com/products/collar-metalico-italiano
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Met. Italiano - Mediano,1,unidad,14754,19672,14754,https://ammascotas.com/products/collar-metalico-italiano
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Met. Italiano - Pequeño,1,unidad,12182.25,16243,12182.25,https://ammascotas.com/products/collar-metalico-italiano
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Met. Italiano - Súper,1,unidad,23010.75,30681,23010.75,https://ammascotas.com/products/collar-metalico-italiano
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Perro - Grande,1,unidad,9969.75,13293,9969.75,https://ammascotas.com/products/collar-perro-estampado
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Perro - Mediano,1,unidad,7557.75,10077,7557.75,https://ammascotas.com/products/collar-perro-estampado
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Perro - Pequeño,1,unidad,6111,8148,6111,https://ammascotas.com/products/collar-perro-estampado
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Perro - Súper,1,unidad,11577.75,15437,11577.75,https://ammascotas.com/products/collar-perro-estampado
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Perro Talla M-L,1,unidad,9969.75,13293,9969.75,https://ammascotas.com/products/botella-peluche-chirriante-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Plastico - Hembra,1,unidad,4053,5404,4053,https://ammascotas.com/products/collar-plastico-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Plastico - M / Hembra,1,unidad,5673.75,7565,5673.75,https://ammascotas.com/products/collar-plastico-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Plastico - M / Macho,1,unidad,5673.75,7565,5673.75,https://ammascotas.com/products/collar-plastico-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Plastico - Macho,1,unidad,4053,5404,4053,https://ammascotas.com/products/collar-plastico-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Plastico - XL / Hembra,1,unidad,12159,16212,12159,https://ammascotas.com/products/collar-plastico-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar Plastico - XL / Macho,1,unidad,12159,16212,12159,https://ammascotas.com/products/collar-plastico-ajustable
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar de Cuero Mediano - Hembra,1,unidad,12159,16212,12159,https://ammascotas.com/products/collar-cuero-mediano-para-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar de Cuero Mediano - Macho,1,unidad,12159,16212,12159,https://ammascotas.com/products/collar-cuero-mediano-para-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar y Correa Bordado - Grande,1,unidad,38097,50796,38097,https://ammascotas.com/products/collar-correa-bordado
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar y Correa Bordado - Mediano,1,unidad,34854.75,46473,34854.75,https://ammascotas.com/products/collar-correa-bordado
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Collar y Correa Bordado - Pequeño,1,unidad,31612.5,42150,31612.5,https://ammascotas.com/products/collar-correa-bordado
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Correa y Collar Cuero,1,unidad,38097,50796,38097,https://ammascotas.com/products/collar-y-correa-de-cuero-para-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Correa y Collar Cuero - M,1,unidad,34854.75,46473,34854.75,https://ammascotas.com/products/collar-y-correa-de-cuero-para-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,collar,perro,Correa y Collar Cuero - S,1,unidad,31612.5,42150,31612.5,https://ammascotas.com/products/collar-y-correa-de-cuero-para-perro
+2026-12-02T13:02:12-05:00,Puppis,paseo,collar,perro,Collar Para Perro M-PETS Jolly Eco Azul S,1,unidad,12900,12900,12900,https://www.puppis.com.co/collar-para-perro-m-pets-jolly-eco-azul/p
+2026-12-02T13:02:12-05:00,Puppis,paseo,collar,perro,Collar Para Perro M-PETS Jolly Eco Negro S,1,unidad,12900,12900,12900,https://www.puppis.com.co/collar-para-perro-m-pets-jolly-eco-negro/p
+2026-12-02T13:02:12-05:00,Puppis,paseo,collar,perro,Collar Para Perro Nylon Negro Puppis M,1,unidad,16900,16900,16900,https://www.puppis.com.co/collar-para-perro-nylon-negro-puppis/p
+2026-12-02T13:02:12-05:00,Puppis,paseo,collar,perro,Collar Para Perro Urban Style Jazz M-PETS XS,1,unidad,19900,19900,19900,https://www.puppis.com.co/collar-para-perro-urban-style-jazz-mpets/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,paseo,correa,ambos,Zeedog Prisma Leash Extra Small Unidad,1,unidad,65250,72500,65250,https://www.animalsveterinaria.com/prisma-leash-extra-small/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,paseo,correa,ambos,Zeedog Sand Leash Extra Small Unidad,1,unidad,61625,72500,61625,https://www.animalsveterinaria.com/sand-leash-extra-small/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,paseo,correa,ambos,Zeedog Sand Leash Large Unidad,1,unidad,108810,120900,108810,https://www.animalsveterinaria.com/sand-leash-large/p
+2026-12-02T13:02:12-05:00,Animals Veterinaria,paseo,correa,ambos,Zeedog Ultimate Blue Leash Extra Small Unidad,1,unidad,61625,72500,61625,https://www.animalsveterinaria.com/ultimate-blue-leash-extra-small/p
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,correa,perro,Correa Manos Libres,1,unidad,28141.5,37522,28141.5,https://ammascotas.com/products/correa-manos-libres-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,correa,perro,Correa Resorte - Calibre 21,1,unidad,40201.5,53602,40201.5,https://ammascotas.com/products/correa-resorte-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,correa,perro,Correa Resorte - Calibre 25,1,unidad,41809.5,55746,41809.5,https://ammascotas.com/products/correa-resorte-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,correa,perro,Correa Resorte Metálico,1,unidad,20033.25,26711,20033.25,https://ammascotas.com/products/correa-resorte-metalica-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,correa,perro,Pet Amortiguador / Correa Anti-tirones,1,unidad,16242.75,21657,16242.75,https://ammascotas.com/products/pet-amortiguador-correa-antitirones
+2026-12-02T13:02:12-05:00,Puppis,paseo,correa,perro,Correa Para Perro  Coastal Pet Sty Hueso Azul XS,1,unidad,36900,36900,36900,https://www.puppis.com.co/correa-para-perro-coastal-pet-sty-hueso-azul/p
+2026-12-02T13:02:12-05:00,Puppis,paseo,correa,perro,Correa Para Perro Wild Jungle M-PETS S/M,1,unidad,33900,33900,33900,https://www.puppis.com.co/correa-para-perro-wild-jungle-m-pets/p
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Porta Bolsas Hueso,1,unidad,7443.75,9925,7443.75,https://ammascotas.com/products/porta-bolsas-hueso-perro
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Porta Bolsas Hueso - Azul grisáceo,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/portabolsas-hueso
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Porta Bolsas Hueso - Curuba,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/portabolsas-hueso
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Porta Bolsas Hueso - Rosa Chicle,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/portabolsas-hueso
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Porta Bolsas Hueso - Verde oliva,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/portabolsas-hueso
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Porta Bolsas Hueso - Violeta,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/portabolsas-hueso
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Cactus,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/portabolsas-cactus
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Cactus x 5 Unidad Bolsa,1,unidad,14590.5,19454,14590.5,https://ammascotas.com/products/portabolsas-cactus-x-5-unidades
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Caneca - Azul rey,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/portabolsas-caneca
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Caneca - Fucsia,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/portabolsas-caneca
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Caneca - Lila,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/portabolsas-caneca
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Caneca - Rojo,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/portabolsas-caneca
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Caneca - Turquesa,1,unidad,7444.5,9926,7444.5,https://ammascotas.com/products/portabolsas-caneca
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Caneca x 5 Unidades de Bolsas - Azul rey,1,unidad,14590.5,19454,14590.5,https://ammascotas.com/products/portabolsas-caneca-x-5-unidades
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Caneca x 5 Unidades de Bolsas - Fucsia,1,unidad,14590.5,19454,14590.5,https://ammascotas.com/products/portabolsas-caneca-x-5-unidades
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Caneca x 5 Unidades de Bolsas - Lila,1,unidad,14590.5,19454,14590.5,https://ammascotas.com/products/portabolsas-caneca-x-5-unidades
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Caneca x 5 Unidades de Bolsas - Rojo,1,unidad,14590.5,19454,14590.5,https://ammascotas.com/products/portabolsas-caneca-x-5-unidades
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Caneca x 5 Unidades de Bolsas - Turquesa,1,unidad,14590.5,19454,14590.5,https://ammascotas.com/products/portabolsas-caneca-x-5-unidades
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Hueso x 5 Unidades Bolsa respuesto - Azul grisáceo,1,unidad,14590.5,19454,14590.5,https://ammascotas.com/products/portabolsas-hueso-x-5-unidades
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Hueso x 5 Unidades Bolsa respuesto - Curuba,1,unidad,14590.5,19454,14590.5,https://ammascotas.com/products/portabolsas-hueso-x-5-unidades
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Hueso x 5 Unidades Bolsa respuesto - Rosa Chicle,1,unidad,14590.5,19454,14590.5,https://ammascotas.com/products/portabolsas-hueso-x-5-unidades
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Hueso x 5 Unidades Bolsa respuesto - Verde oliva,1,unidad,14590.5,19454,14590.5,https://ammascotas.com/products/portabolsas-hueso-x-5-unidades
+2026-12-02T13:02:12-05:00,AM Mascotas,paseo,dispensador de bolsas,perro,Portabolsas Hueso x 5 Unidades Bolsa respuesto - Violeta,1,unidad,14590.5,19454,14590.5,https://ammascotas.com/products/portabolsas-hueso-x-5-unidades
+2026-12-02T13:02:12-05:00,Puppis,paseo,recogedor,perro,Recogedor de desechos para perro Pawise 12 x 13 x 63 cm,1,unidad,29900,29900,29900,https://www.puppis.com.co/recogedor-de-desechos-para-perro-pawise/p
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Cat Tower,1,unidad,31267.5,41690,31267.5,https://ammascotas.com/products/cat-tower-juguete-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Cat Tower - Azul grisáceo,1,unidad,31268.25,41691,31268.25,https://ammascotas.com/products/cat-tower
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Cat Tower - Rojo,1,unidad,31268.25,41691,31268.25,https://ammascotas.com/products/cat-tower
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Cat Tower - Turquesa,1,unidad,31268.25,41691,31268.25,https://ammascotas.com/products/cat-tower
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Cat Tower - Violeta,1,unidad,31268.25,41691,31268.25,https://ammascotas.com/products/cat-tower
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,GYM Rascador Dos Pisos con Cat Tower - Beige,1,unidad,273105,364140,273105,https://ammascotas.com/products/gym-rascador-doble-cat-tower
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,GYM Rascador Dos Pisos con Cat Tower - Gris,1,unidad,273105,364140,273105,https://ammascotas.com/products/gym-rascador-doble-cat-tower
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,GYM Rascador Sencillo - Beige,1,unidad,61047,81396,61047,https://ammascotas.com/products/gym-rascador-sencillo
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,GYM Rascador Sencillo - Gris,1,unidad,61047,81396,61047,https://ammascotas.com/products/gym-rascador-sencillo
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,GYM Rascador Sencillo - Negro,1,unidad,61047,81396,61047,https://ammascotas.com/products/gym-rascador-sencillo
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,GYM Rascador con Cat Tower - Beige,1,unidad,72292.5,96390,72292.5,https://ammascotas.com/products/gym-rascador-con-cat-tower
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,GYM Rascador con Cat Tower - Gris,1,unidad,72292.5,96390,72292.5,https://ammascotas.com/products/gym-rascador-con-cat-tower
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,GYM Rascador con Cat Tower - Negro,1,unidad,72292.5,96390,72292.5,https://ammascotas.com/products/gym-rascador-con-cat-tower
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,GYM Rascador con Juguete Play Scratch - Beige,1,unidad,112455,149940,112455,https://ammascotas.com/products/gym-rascador-play-scratch
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,GYM Rascador con Juguete Play Scratch - Gris,1,unidad,112455,149940,112455,https://ammascotas.com/products/gym-rascador-play-scratch
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,GYM Rascador con Juguete Play Scratch - Negro,1,unidad,112455,149940,112455,https://ammascotas.com/products/gym-rascador-play-scratch
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Germany GYM Duo,1,unidad,201008.25,268011,201008.25,https://ammascotas.com/products/gemany-gym-duo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Germany GYM Tre,1,unidad,297790.5,397054,297790.5,https://ammascotas.com/products/gemany-gym-tre-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Gimnasio Casa Hongo,1,unidad,120487.5,160650,120487.5,https://ammascotas.com/products/casa-hongo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Gimnasio Escalera,1,unidad,311661,415548,311661,https://ammascotas.com/products/gym-gato-escalera-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Gimnasio Jungla,1,unidad,495097.5,660130,495097.5,https://ammascotas.com/products/gym-jungla-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Gimnasio Puff Victoria,1,unidad,184747.5,246330,184747.5,https://ammascotas.com/products/puff-victoria-peludo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Gimnasio Repisa Ventana Gato,1,unidad,77481.75,103309,77481.75,https://ammascotas.com/products/repisa-ventana-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Gimnasio Tunel,1,unidad,80325,107100,80325,https://ammascotas.com/products/gym-tunel-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Gimnasio Una Torre,1,unidad,115668,154224,115668,https://ammascotas.com/products/gym-una-torre-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Gimnasio Una Torre Flor,1,unidad,97368.75,129825,97368.75,https://ammascotas.com/products/gimnasio-una-torre-flor-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,gimnasio,gato,Kasa GYM,1,unidad,96782.25,129043,96782.25,https://ammascotas.com/products/kasa-gym-modulo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Kasa Rascador,1,unidad,96782.25,129043,96782.25,https://ammascotas.com/products/kasa-rascador-modulo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Cat Mouse - Azul grisáceo,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/rascador-cat-mouse
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Cat Mouse - Rojo,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/rascador-cat-mouse
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Cat Mouse - Turquesa,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/rascador-cat-mouse
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Cat Mouse - Violeta,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/rascador-cat-mouse
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Circular Nido,1,unidad,52083.75,69445,52083.75,https://ammascotas.com/products/rascador-nido-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Cola de Gato,1,unidad,43403.25,57871,43403.25,https://ammascotas.com/products/rascador-cola-de-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Coquet,1,unidad,40946.25,54595,40946.25,https://ammascotas.com/products/rascador-coquet-redondo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Gota,1,unidad,26041.5,34722,26041.5,https://ammascotas.com/products/rascador-gota-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Media Luna,1,unidad,43403.25,57871,43403.25,https://ammascotas.com/products/rascador-media-luna-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Ocho,1,unidad,144585,192780,144585,https://ammascotas.com/products/rascador-8-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Platillo Pom Pom - Azul grisáceo,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/rascador-platillo-pom-pom
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Platillo Pom Pom - Rojo,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/rascador-platillo-pom-pom
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Platillo Pom Pom - Turquesa,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/rascador-platillo-pom-pom
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Platillo Pom Pom - Violeta,1,unidad,17867.25,23823,17867.25,https://ammascotas.com/products/rascador-platillo-pom-pom
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Play Scratch - Hembra,1,unidad,38161.5,50882,38161.5,https://ammascotas.com/products/play-scratch-rascador-interactivo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Play Scratch - Macho,1,unidad,38161.5,50882,38161.5,https://ammascotas.com/products/play-scratch-rascador-interactivo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Puente,1,unidad,128520,171360,128520,https://ammascotas.com/products/rascador-puente-gatos
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Rectangulo,1,unidad,26041.5,34722,26041.5,https://ammascotas.com/products/rascador-rectangulo-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador Rodillo,1,unidad,43713,58284,43713,https://ammascotas.com/products/rascador-rodillo-de-sisal-para-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,rascadores,rascador,gato,Rascador X,1,unidad,114172.5,152230,114172.5,https://ammascotas.com/products/rascador-x-para-gato
+2026-12-02T13:02:12-05:00,Puppis,rascadores,rascador,gato,Poste Rascador Gato Pawise Cat Corner 28 x 14 x 42 cm,1,unidad,49900,49900,49900,https://www.puppis.com.co/poste-rascador-gato-pawise-cat-corner/p
+2026-12-02T13:02:12-05:00,Puppis,rascadores,rascador,gato,Rascador Simple Play para gato Pawise Único,1,unidad,59900,59900,59900,https://www.puppis.com.co/rascador-simple-play-para-gato-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,rascadores,rascador,gato,Rascador con forma de estadio Fun Plus para gato Pawise Único,1,unidad,114900,114900,114900,https://www.puppis.com.co/rascador-con-forma-de-estadio-fun-plus-para-gato-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,rascadores,rascador,gato,Rascador con forma de sofá Royla para gato Pawise Único,1,unidad,79900,79900,79900,https://www.puppis.com.co/rascador-con-forma-de-sofa-royla-para-gato-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,rascadores,rascador,gato,Rascador con marco de bambú para gato Pawise Único,1,unidad,79900,79900,79900,https://www.puppis.com.co/rascador-con-marco-de-bambu-para-gato-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,rascadores,rascador,gato,Rascador de juego Fun Plus para gato Pawise Único,1,unidad,69900,69900,69900,https://www.puppis.com.co/rascador-de-juego-fun-plus-para-gato-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,rascadores,rascador,gato,Rascador plegable con forma de ganso y juguete de pez para gato Pawise 70 x 24 cm,1,unidad,51900,51900,51900,https://www.puppis.com.co/rascador-plegable-con-forma-de-ganso-y-juguete-de-pez-para-gato-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,rascadores,rascador,gato,Set de rascadores cueva Modern Cat para gato AFP 3 u,1,unidad,79900,79900,79900,https://www.puppis.com.co/set-de-rascadores-cueva-modern-cat-para-gato-afp/p
+2026-12-02T13:02:12-05:00,Puppis,rascadores,rascador,gato,Tapete rascador para gato Pawise Único,1,unidad,30900,30900,30900,https://www.puppis.com.co/tapete-rascador-para-gato-pawise/p
+2026-12-02T13:02:12-05:00,Puppis,rascadores,rascador,gato,Árbol rascador Rome II para gato Pawise 40 x 40 x 108 cm,1,unidad,299900,299900,299900,https://www.puppis.com.co/arbol-rascador-rome-ii-para-gato-pawise/p
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,camiseta,perro,Camiseta Deportiva,1,unidad,18268.5,24358,18268.5,https://ammascotas.com/products/camiseta-deporte-baseball-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,camiseta,perro,Camiseta Deportiva - L,1,unidad,24472.5,32630,24472.5,https://ammascotas.com/products/camiseta-deporte-baseball-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,camiseta,perro,Camiseta Deportiva - XS,1,unidad,15942,21256,15942,https://ammascotas.com/products/camiseta-deporte-baseball-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,chaqueta,perro,Chaleco Acolchado - Azul,1,unidad,48639,64852,48639,https://ammascotas.com/products/chaleco-acolchado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,chaqueta,perro,Chaleco Acolchado - Café,1,unidad,48639,64852,48639,https://ammascotas.com/products/chaleco-acolchado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,chaqueta,perro,Chaleco Acolchado - M / Azul,1,unidad,39953.25,53271,39953.25,https://ammascotas.com/products/chaleco-acolchado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,chaqueta,perro,Chaleco Acolchado - M / Café,1,unidad,39953.25,53271,39953.25,https://ammascotas.com/products/chaleco-acolchado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,chaqueta,perro,Chaleco Acolchado - M / Rojo,1,unidad,39953.25,53271,39953.25,https://ammascotas.com/products/chaleco-acolchado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,chaqueta,perro,Chaleco Acolchado - Rojo,1,unidad,48639,64852,48639,https://ammascotas.com/products/chaleco-acolchado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,chaqueta,perro,Chaleco Acolchado - S / Azul,1,unidad,29531.25,39375,29531.25,https://ammascotas.com/products/chaleco-acolchado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,chaqueta,perro,Chaleco Acolchado - S / Café,1,unidad,29531.25,39375,29531.25,https://ammascotas.com/products/chaleco-acolchado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,chaqueta,perro,Chaleco Acolchado - S / Rojo,1,unidad,29531.25,39375,29531.25,https://ammascotas.com/products/chaleco-acolchado-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,chaqueta,perro,Chaleco Pesas - Hembra,1,unidad,46157.25,61543,46157.25,https://ammascotas.com/products/chaleco-pesas-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,chaqueta,perro,Chaleco Pesas - Macho,1,unidad,46157.25,61543,46157.25,https://ammascotas.com/products/chaleco-pesas-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,impermeable,perro,Capa Impermeable - Amarillo,1,unidad,26056.5,34742,26056.5,https://ammascotas.com/products/capa-impermeable-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,impermeable,perro,Capa Impermeable - Azul,1,unidad,26056.5,34742,26056.5,https://ammascotas.com/products/capa-impermeable-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,impermeable,perro,Capa Impermeable - Rosado,1,unidad,26056.5,34742,26056.5,https://ammascotas.com/products/capa-impermeable-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,impermeable,perro,Capa Impermeable - S / Amarillo,1,unidad,21714,28952,21714,https://ammascotas.com/products/capa-impermeable-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,impermeable,perro,Capa Impermeable - S / Azul,1,unidad,21714,28952,21714,https://ammascotas.com/products/capa-impermeable-perros
+2026-12-02T13:02:12-05:00,AM Mascotas,ropa,impermeable,perro,Capa Impermeable - S / Rosado,1,unidad,21714,28952,21714,https://ammascotas.com/products/capa-impermeable-perros
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro Teckel en tela antifluidos - Azul,1,unidad,41230,58900,41230,https://guamba.com/products/impermeables-para-perro-teckel
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro Teckel en tela antifluidos - Azul / XL,1,unidad,41230,58900,41230,https://guamba.com/products/impermeables-para-perro-teckel
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro Teckel en tela antifluidos - Azul / XS,1,unidad,32830,46900,32830,https://guamba.com/products/impermeables-para-perro-teckel
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro Teckel en tela antifluidos - Beige / XL,1,unidad,41230,58900,41230,https://guamba.com/products/impermeables-para-perro-teckel
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro Teckel en tela antifluidos - Beige / XS,1,unidad,32830,46900,32830,https://guamba.com/products/impermeables-para-perro-teckel
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro Teckel en tela antifluidos - Gris,1,unidad,32830,46900,32830,https://guamba.com/products/impermeables-para-perro-teckel
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro Teckel en tela antifluidos - Gris / XS,1,unidad,32830,46900,32830,https://guamba.com/products/impermeables-para-perro-teckel
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro en poliéster antifluidos - Corazones Beige,1,unidad,41230,58900,41230,https://guamba.com/products/impermeable-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro en poliéster antifluidos - Dots Rojo,1,unidad,32830,46900,32830,https://guamba.com/products/impermeable-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro en poliéster antifluidos - Teckel Gris,1,unidad,32830,46900,32830,https://guamba.com/products/impermeable-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro en poliéster antifluidos - XL / Corazones Beige,1,unidad,41230,58900,41230,https://guamba.com/products/impermeable-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro en poliéster antifluidos - XL / Corazones Rojo,1,unidad,41230,58900,41230,https://guamba.com/products/impermeable-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro en poliéster antifluidos - XL / Teckel Beige,1,unidad,41230,58900,41230,https://guamba.com/products/impermeable-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro en poliéster antifluidos - XS / Dots Rojo,1,unidad,32830,46900,32830,https://guamba.com/products/impermeable-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro en poliéster antifluidos - XS / Ramses,1,unidad,32830,46900,32830,https://guamba.com/products/impermeable-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro en poliéster antifluidos - XS / Teckel Azul,1,unidad,32830,46900,32830,https://guamba.com/products/impermeable-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro en poliéster antifluidos - XS / Teckel Beige,1,unidad,32830,46900,32830,https://guamba.com/products/impermeable-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,impermeable,perro,Impermeable para perro en poliéster antifluidos - XS / Teckel Gris,1,unidad,32830,46900,32830,https://guamba.com/products/impermeable-mascota
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Alegría - Fucsia con azul,1,unidad,70900,,70900,https://guamba.com/products/saco-mascota-alegria-fucsia
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Azul,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Azul / L,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Azul / M,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Azul / XS,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Azul-Celeste / M,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Azul-Celeste / XS,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Rosa-Naranja,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Rosa-Naranja / M,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Rosa-Naranja / XS,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Verde-Naranja,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Verde-Naranja / L,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Verde-Naranja / M,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Kubik - Verde-Naranja / XS,1,unidad,84900,,84900,https://guamba.com/products/saco-kubik-para-perro
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Preppy - Azul,1,unidad,70900,,70900,https://guamba.com/products/saco-mascota-preppy
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Preppy - L / Amarillo,1,unidad,70900,,70900,https://guamba.com/products/saco-mascota-preppy
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Preppy - M / Amarillo,1,unidad,70900,,70900,https://guamba.com/products/saco-mascota-preppy
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Preppy - M / Azul,1,unidad,70900,,70900,https://guamba.com/products/saco-mascota-preppy
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Preppy - M / fucsia,1,unidad,70900,,70900,https://guamba.com/products/saco-mascota-preppy
+2026-12-02T13:02:12-05:00,Guamba Pets,ropa,saco,perro,Saco tejido para perro Preppy - XS / Azul,1,unidad,70900,,70900,https://guamba.com/products/saco-mascota-preppy
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,bolso,ambos,Tula/ Bolso para Mascotas - Fondo azul oscuro,1,unidad,22108.5,29478,22108.5,https://ammascotas.com/products/tula-bolso-para-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,bolso,ambos,Tula/ Bolso para Mascotas - Fondo beige mascotas,1,unidad,22108.5,29478,22108.5,https://ammascotas.com/products/tula-bolso-para-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,bolso,ambos,Tula/ Bolso para Mascotas - Fondo blanco animales,1,unidad,22108.5,29478,22108.5,https://ammascotas.com/products/tula-bolso-para-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,bolso,ambos,Tula/ Bolso para Mascotas - Fondo negro neón,1,unidad,22108.5,29478,22108.5,https://ammascotas.com/products/tula-bolso-para-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,bolso,gato,Tula/ Bolso para Mascotas - Fondo negro siluetas gatos,1,unidad,22108.5,29478,22108.5,https://ammascotas.com/products/tula-bolso-para-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,cinturón,perro,Cinturon Seguridad Carro - Cinturón Retráctil,1,unidad,26801.25,35735,26801.25,https://ammascotas.com/products/cinturon-seguridad-carro-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,cinturón,perro,Cinturon Seguridad Carro - Cinturón de Seguridad,1,unidad,19356.75,25809,19356.75,https://ammascotas.com/products/cinturon-seguridad-carro-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,guacal,ambos,Guacal Mini Hamster,1,unidad,25461,33948,25461,https://ammascotas.com/products/guacal-mini-hamster
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,guacal,ambos,Guacal para Viajes # 1,1,unidad,104226.75,138969,104226.75,https://ammascotas.com/products/guacal-pequeno-para-viajes-linea-profesional-perro-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,guacal,ambos,Guacal para Viajes # 2 Mediano,1,unidad,169199.25,225599,169199.25,https://ammascotas.com/products/guacal-mediano-para-viajes-linea-profesional-perro-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,guacal,perro,Guacal Doble Puerta - Grande,1,unidad,142127.25,189503,142127.25,https://ammascotas.com/products/guacal-doble-puerta
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,guacal,perro,Guacal Doble Puerta - Pequeño,1,unidad,108287.25,144383,108287.25,https://ammascotas.com/products/guacal-doble-puerta
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,guacal,perro,Guacal para Viaje # 7,1,unidad,744092.25,992123,744092.25,https://ammascotas.com/products/guacal-7-2
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,guacal,perro,Guacal para Viajes # 3 - Con ruedas,1,unidad,324462.75,432617,324462.75,https://ammascotas.com/products/guacal-3-para-viajes-linea-profesional-perro-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,guacal,perro,Guacal para Viajes # 3 - Sin ruedas,1,unidad,300172.5,400230,300172.5,https://ammascotas.com/products/guacal-3-para-viajes-linea-profesional-perro-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,guacal,perro,Guacal para Viajes # 4-5,1,unidad,400230.75,533641,400230.75,https://ammascotas.com/products/guacal-4-5-para-viajes-linea-profesional-perro-gato
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,guacal,perro,Guacal para Viajes # 6 - Con ruedas,1,unidad,541254.75,721673,541254.75,https://ammascotas.com/products/guacal-6-grande-perros-am-mascotas
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,guacal,perro,Guacal para Viajes # 6 - Sin ruedas,1,unidad,516964.5,689286,516964.5,https://ammascotas.com/products/guacal-6-grande-perros-am-mascotas
+2026-12-02T13:02:12-05:00,Guamba Pets,transporte,protector,ambos,Protector Premium para asiento de carro con puertas laterales,1,unidad,224900,,224900,https://guamba.com/products/protector-acolchado-de-carro-premium
+2026-12-02T13:02:12-05:00,AM Mascotas,transporte,reja,gato,"Guacal 2 en 1, Reja y Puerta",1,unidad,108941.25,145255,108941.25,https://ammascotas.com/products/guacal-bano-2-en-1-para-gato
