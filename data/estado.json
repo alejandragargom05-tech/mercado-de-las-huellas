@@ -1,10 +1,15 @@
 {
-  "actualizado": "2026-12-26T21:18:32-05:00",
-  "tiendas_consultadas": 20,
-  "tiendas_aprobadas": 21,
-  "productos_actualizados": 8772,
-  "productos_sin_actualizar": 588,
-  "tiendas_con_problemas": [],
+  "actualizado": "2026-12-27T12:11:14-05:00",
+  "tiendas_consultadas": 21,
+  "tiendas_aprobadas": 27,
+  "productos_actualizados": 8748,
+  "productos_sin_actualizar": 604,
+  "tiendas_con_problemas": [
+    "Dog Station",
+    "Happy Pets Colombia",
+    "Mascotas Pet Shop",
+    "Pet Outlet"
+  ],
   "tiendas_saltadas": [
     "Mercado Libre Colombia"
   ]
