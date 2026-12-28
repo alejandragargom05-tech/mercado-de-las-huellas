@@ -44857,3 +44857,536 @@ fecha_hora,tienda,categoria,subcategoria,especie,producto,cantidad,unidad,precio
 2026-12-27T12:11:14-05:00,Petcol,concentrado,,perro,ALIMENTO PARA PERRO TASTE OF THE WILD SOUTH WET CANYON - 12.7 KG,12.7,kg,409800,409800,32267.72,https://petcol.co/products/comida-para-perro-taste-of-the-wild-south-west-canyon-canine-x-28-lb
 2026-12-27T12:11:14-05:00,Petcol,concentrado,,perro,"ALIMENTO PARA PERRO TASTE OF THE WILD WETLANDS - 12,7 Kg",12.7,kg,409800,409800,32267.72,https://petcol.co/products/taste-of-the-wild-wetlands-aves-silvestres
 2026-12-27T12:11:14-05:00,Petcol,concentrado,,perro,ALIMENTO PARA PERRO TASTE OF THE WILD WETLANDS - 6.35 Kg,6.35,kg,247800,247800,39023.62,https://petcol.co/products/taste-of-the-wild-wetlands-aves-silvestres
+2026-12-27T21:42:04-05:00,Animals Veterinaria,arena,arena,gato,Fofi Cat Arena Sanitaria Morada Aroma Lavanda 25 KG,25,kg,84320,105400,3372.8,https://www.animalsveterinaria.com/arena-fofi-cat-arena-sanitaria-morada-aroma-lavanda/p
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,arena,arena,gato,Fofi Cat – Arena Sanitaria para Gatos Jazmín x 5 kg,5,kg,22000,22000,4400,https://mascotaspetshop.com.co/producto/fofi-cat-arena-sanitaria-para-gatos-jazmin-x-5-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,arena,arena,gato,Fofi Cat – Arena Sanitaria para Gatos Rosas x 5 kg,5,kg,22000,22000,4400,https://mascotaspetshop.com.co/producto/fofi-cat-arena-sanitaria-para-gatos-rosas-x-5-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,arena,arena,gato,Free Miau – Arena Sanitaria para Gatos Explosión Cítrica x 4 kg,4,kg,19500,19500,4875,https://mascotaspetshop.com.co/producto/free-miau-arena-sanitaria-para-gatos-explosion-citrica-x-4-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,arena,arena,gato,King Cat – Arena Sanitaria para Gatos Cefé x 25 kg,25,kg,68000,68000,2720,https://mascotaspetshop.com.co/producto/king-cat-arena-sanitaria-para-gatos-cefe-x-25-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,arena,arena,gato,King Cat – Arena Sanitaria para Gatos Manzana x 25 kg,25,kg,68000,68000,2720,https://mascotaspetshop.com.co/producto/king-cat-arena-sanitaria-para-gatos-limon-x-25-kg/
+2026-12-27T21:42:04-05:00,Pet Outlet,arena,arena,gato,ARENA NATURE PETS 4.5,,,10329,10329,,https://petoutlet.com.co/product/arena-nature-pets-4-5/
+2026-12-27T21:42:04-05:00,Gioatope,arena,arenera,gato,Arenera de gato bico 12 +1,1,unidad,198000,198000,198000,https://gioatope.com/producto/arenera-de-gato-bico-12-1
+2026-12-27T21:42:04-05:00,Gioatope,arena,arenera,gato,Arenera para gatos,1,unidad,32000,32000,32000,https://gioatope.com/producto/arenera-para-gatos
+2026-12-27T21:42:04-05:00,Gioatope,arena,arenera,gato,Arenera para gatos abatible por mayor,1,unidad,75000,75000,75000,https://gioatope.com/producto/arenera-para-gatos-abatible-por-mayor
+2026-12-27T21:42:04-05:00,Gioatope,arena,arenera,gato,Arenera para gatos nacional,1,unidad,65000,65000,65000,https://gioatope.com/producto/arenera-para-gatos-nacional
+2026-12-27T21:42:04-05:00,Gioatope,arena,arenera,gato,Arenero de gato importado,1,unidad,52000,52000,52000,https://gioatope.com/producto/arenero-de-gato-importado
+2026-12-27T21:42:04-05:00,Gioatope,arena,arenera,gato,Arenero para gatos tapado redondo,1,unidad,52000,52000,52000,https://gioatope.com/producto/arenero-para-gatos-tapado-redondo
+2026-12-27T21:42:04-05:00,Gioatope,arena,arenera,gato,Tapete en goma para arenero,1,unidad,7500,7500,7500,https://gioatope.com/producto/tapete-en-goma-para-arenero
+2026-12-27T21:42:04-05:00,Gioatope,arena,arenera,gato,arenera para gato economico nacional,1,unidad,17000,17000,17000,https://gioatope.com/producto/arenera-para-gato-economico-nacional
+2026-12-27T21:42:04-05:00,Gioatope,arena,arenera,gato,arenero basico,1,unidad,23000,23000,23000,https://gioatope.com/producto/arenero-basico
+2026-12-27T21:42:04-05:00,Gioatope,arena,arenera,gato,arenero para gatos de colores,1,unidad,16500,16500,16500,https://gioatope.com/producto/arenero-para-gatos-de-colores
+2026-12-27T21:42:04-05:00,Gioatope,arena,arenera,gato,arenero para gatos indu,1,unidad,47800,47800,47800,https://gioatope.com/producto/arenero-para-gatos-indu
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,arena,arenera,gato,Calabaza Pets – Arenera Cubierta,1,unidad,88000,88000,88000,https://mascotaspetshop.com.co/producto/calabaza-pets-arenera-cubierta/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,arena,arenera,gato,Calabaza Pets – Filtro de Carbón para Arenera,1,unidad,4500,4500,4500,https://mascotaspetshop.com.co/producto/calabaza-pets-filtro-de-carbon-para-arenera/
+2026-12-27T21:42:04-05:00,Pet Outlet,arena,arenera,gato,Baño Igloo Arenera Para Gatos Mayoristas PetOutlet,1,unidad,58014,58014,58014,https://petoutlet.com.co/product/bano-igloo-arenera-para-gatos-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Gioatope,arena,pala,gato,Palas para arena cara de gato,1,unidad,1700,1700,1700,https://gioatope.com/producto/palas-para-arena-cara-de-gato
+2026-12-27T21:42:04-05:00,Gioatope,arena,pala,gato,Palas para arena de los gatos,1,unidad,1600,1600,1600,https://gioatope.com/producto/palas-para-arena-de-los-gatos
+2026-12-27T21:42:04-05:00,Gioatope,arena,pala,gato,pala recojedora escoba,1,unidad,3400,3400,3400,https://gioatope.com/producto/pala-recojedora-escoba
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,arena,pala,gato,Calabaza Pets – Pala Cara de Gato,1,unidad,6200,6200,6200,https://mascotaspetshop.com.co/producto/calabaza-pets-pala-cara-de-gato/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,arena,tapete atrapa arena,gato,Tapete Recolector De Arena Rectangular,1,unidad,60000,60000,60000,https://happypetsco.com/tienda/tapete-recolector-de-arena-rectangular/
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,ambos,Camas cubo para mascotas,1,unidad,34000,34000,34000,https://gioatope.com/producto/camas-cubo-para-mascotas
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,ambos,Camas de peluche para mascotas,1,unidad,45500,45500,45500,https://gioatope.com/producto/camas-de-peluche-para-mascotas
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,ambos,cama de peluche grande,1,unidad,40000,40000,40000,https://gioatope.com/producto/cama-de-peluche-grande
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,ambos,cama peluche melena grande,1,unidad,47000,47000,47000,https://gioatope.com/producto/cama-peluche-melena-grande
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,ambos,juego de camas donas,1,unidad,210000,210000,210000,https://gioatope.com/producto/juego-de-camas-donas
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,camas,cama,ambos,Cama Square Soft,1,unidad,130000,170000,130000,https://happypetsco.com/tienda/cama-cuadrada-s/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,camas,cama,gato,Cama Flotante o Hamaca Para Gatos,1,unidad,98000,98000,98000,https://happypetsco.com/tienda/cama-flotante-hamacas-para-gatos/
+2026-12-27T21:42:04-05:00,Pet Outlet,camas,cama,gato,Cama Asoleadora Para Gatos Mayoristas PetOutlet,1,unidad,37700,37700,37700,https://petoutlet.com.co/product/cama-asoleadora-para-gatos-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,camas,cama,gato,Cama Rectangular Para Gatos Mayoristas PetOutlet,1,unidad,29380,29380,29380,https://petoutlet.com.co/product/cama-rectangular-para-gatos-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,Cama de perro extragrande piel de durazno,1,unidad,23500,23500,23500,https://gioatope.com/producto/cama-de-perro-extragrande-piel-de-durazno
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,Cama para perro grande piel de durazno,1,unidad,18200,18200,18200,https://gioatope.com/producto/cama-perro-piel-de-durazno
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,Camas de perro pequeña,1,unidad,5050,5050,5050,https://gioatope.com/producto/camas-de-perro-pequena
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,Camas para perros antipitbull,1,unidad,50000,50000,50000,https://gioatope.com/producto/camas-para-perros-antipitbull
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,Camas para perros estampadas extra grande,1,unidad,33000,33000,33000,https://gioatope.com/producto/camas-para-perros-estampadas-extra-grande
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,Camas para perros grandes estampadas,1,unidad,24000,24000,24000,https://gioatope.com/producto/camas-para-perros-grandes-estampadas
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,Camas para perros medianas estampadas,1,unidad,17400,17400,17400,https://gioatope.com/producto/camas-para-perros-medianas-estampadas
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,cama para perro mediana,1,unidad,8400,8400,8400,https://gioatope.com/producto/cama-para-perro-mediana
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,cama para perros con ranura mediana,1,unidad,35000,35000,35000,https://gioatope.com/producto/cama-para-perros-con-ranura-mediana
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,cama para perros piel de durazno 3,1,unidad,14000,14000,14000,https://gioatope.com/producto/cama-para-perros-piel-de-durazno-3
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,cama para perros ranura extragrande,1,unidad,45000,45000,45000,https://gioatope.com/producto/cama-para-perros-ranura-extragrande
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,camas para perros ranura grandes,1,unidad,40000,40000,40000,https://gioatope.com/producto/camas-para-perros-ranura-grandes
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,camas para perros ranura pequeña,1,unidad,30000,30000,30000,https://gioatope.com/producto/camas-para-perros-ranura-pequena
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,juego de camas para perros lavables,1,unidad,128000,128000,128000,https://gioatope.com/producto/juego-de-camas-para-perros
+2026-12-27T21:42:04-05:00,Gioatope,camas,cama,perro,juego de camas para perros ranura por cuatro,1,unidad,135000,135000,135000,https://gioatope.com/producto/juego-de-camas-para-perros-ranura-por-cuatro
+2026-12-27T21:42:04-05:00,Pet Outlet,camas,cama,perro,Cama Premium Para Perros Mayoristas PetOutlet – Gigante,1,unidad,123800,123800,123800,https://petoutlet.com.co/product/cama-puff-en-lona-para-perros-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Gioatope,camas,casa,ambos,camas de peluche iglu pequeña,1,unidad,30000,30000,30000,https://gioatope.com/producto/camas-de-peluche-iglu-pequena
+2026-12-27T21:42:04-05:00,Gioatope,camas,casa,ambos,camas de peluche iglú media,1,unidad,35000,35000,35000,https://gioatope.com/producto/camas-de-peluche-iglu-media
+2026-12-27T21:42:04-05:00,Gioatope,camas,casa,ambos,camas iglu medianas por mayor,1,unidad,30000,30000,30000,https://gioatope.com/producto/camas-iglu-medianas-por-mayor
+2026-12-27T21:42:04-05:00,Gioatope,camas,casa,ambos,camas iglu pequeñas por mayor,1,unidad,22000,22000,22000,https://gioatope.com/producto/camas-iglu-pequenas-por-mayor
+2026-12-27T21:42:04-05:00,Gioatope,camas,casa,ambos,camas iglú grandes por mayor,1,unidad,35000,35000,35000,https://gioatope.com/producto/camas-iglu-grandes-por-mayor
+2026-12-27T21:42:04-05:00,Gioatope,camas,casa,ambos,juego de cama iglu peluche,1,unidad,100000,100000,100000,https://gioatope.com/producto/juego-de-cama-iglu-peluche
+2026-12-27T21:42:04-05:00,Pet Outlet,camas,casa,ambos,Casa Tela Raza Pequeña Mayoristas PetOutlet,1,unidad,45154,45154,45154,https://petoutlet.com.co/product/casa-plegable-para-mascotas-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,camas,casa,gato,Cama Iglú Acolchada Para Gatos Mayoristas PetOutlet,1,unidad,54900,54900,54900,https://petoutlet.com.co/product/cama-iglu-acolchada-para-gatos-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,camas,casa,gato,Cama Iglú De Cordón Para Gatos Mayoristas PetOutlet,1,unidad,29880,29880,29880,https://petoutlet.com.co/product/cama-iglu-de-cordon-para-gatos-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Gioatope,camas,casa,perro,Juego de camas para perro iglu,1,unidad,75000,75000,75000,https://gioatope.com/producto/juego-de-camas-para-perro-iglu
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,camas,colchoneta,ambos,Colchoneta Flex,1,unidad,75000,75000,75000,https://happypetsco.com/tienda/colchoneta-flex/
+2026-12-27T21:42:04-05:00,Gioatope,camas,colchoneta,perro,colchonetas lavables para perros por mayor,1,unidad,39600,39600,39600,https://gioatope.com/producto/colchonetas-lavables-para-perros-por-mayor
+2026-12-27T21:42:04-05:00,Gioatope,camas,manta,ambos,cobijas para mascotas grandes,1,unidad,10600,10600,10600,https://gioatope.com/producto/cobijas-para-mascotas-grandes
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,camas,manta,ambos,Cobija / Tapete Doble Faz,1,unidad,49900,49900,49900,https://happypetsco.com/tienda/tapete-cobija-doble-faz/
+2026-12-27T21:42:04-05:00,Pet Outlet,camas,manta,ambos,Cobija Térmica Para Mascotas Mayoristas PetOutlet,1,unidad,10761,10761,10761,https://petoutlet.com.co/product/cobija-termica-para-mascotas-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Gioatope,camas,sofá,perro,Sofa cama para perros,1,unidad,85000,85000,85000,https://gioatope.com/producto/sofa-cama-para-perros
+2026-12-27T21:42:04-05:00,Gioatope,camas,sofá,perro,camas para perros sofá grandes,1,unidad,65000,65000,65000,https://gioatope.com/producto/camas-para-perros-sofa-grandes
+2026-12-27T21:42:04-05:00,Gioatope,camas,sofá,perro,camas para perros sofá medianas,1,unidad,55000,55000,55000,https://gioatope.com/producto/camas-para-perros-sofa-medianas
+2026-12-27T21:42:04-05:00,Gioatope,camas,sofá,perro,camas para perros sofá pequeñas,1,unidad,45000,45000,45000,https://gioatope.com/producto/camas-para-perros-sofa-pequenas
+2026-12-27T21:42:04-05:00,Gioatope,camas,sofá,perro,juego de camas para perros sofa lavable,1,unidad,156000,156000,156000,https://gioatope.com/producto/juego-de-camas-para-perros-sofa-lavable
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,automático,ambos,Praga Pet – Comedero Automático Inteligente,1,unidad,329900,329900,329900,https://mascotaspetshop.com.co/producto/praga-pet-comedero-automatico-inteligente/
+2026-12-27T21:42:04-05:00,Gioatope,comederos,bebedero,ambos,Bebedero comedero para mascotas por mayor gio,1,unidad,8300,8300,8300,https://gioatope.com/producto/bebedero-comedero-para-mascotas-por-mayor-gio
+2026-12-27T21:42:04-05:00,Gioatope,comederos,bebedero,ambos,Bebedero para mascotas colors,1,unidad,28800,28800,28800,https://gioatope.com/producto/bebedero-para-mascotas-colors
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,bebedero,ambos,AM Mascotas – Bebedero para Colibrí,1,unidad,36500,36500,36500,https://mascotaspetshop.com.co/producto/am-mascotas-bebedero-para-colibri/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,bebedero,ambos,Calabaza Pets – Dispensador de Agua Aguacate,1,unidad,40500,40500,40500,https://mascotaspetshop.com.co/producto/calabaza-pets-dispensador-de-agua-aguacate/
+2026-12-27T21:42:04-05:00,Pet Outlet,comederos,bebedero,ambos,Bebedero Dosificador Agua Botella Mayoristas PetOutlet,1,unidad,7620,7620,7620,https://petoutlet.com.co/product/bebedero-dosificador-agua-botella-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Gioatope,comederos,bebedero,perro,Bebedero para perro portatil,1,unidad,8500,8500,8500,https://gioatope.com/producto/bebedero-para-perro-portatil
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,comederos,bebedero,perro,Botilito Aqua Dog Con Plato Dispensador De Agua,1,unidad,19000,22000,19000,https://happypetsco.com/tienda/botilito-aqua-dog-con-plato-plastico/
+2026-12-27T21:42:04-05:00,Gioatope,comederos,comedero doble,ambos,comedero doble base metalico pequeño,1,unidad,10800,10800,10800,https://gioatope.com/producto/comedero-doble-base-metalico-pequeno
+2026-12-27T21:42:04-05:00,Gioatope,comederos,comedero doble,ambos,comedero para mascotas base metalica doble medio,1,unidad,12450,12450,12450,https://gioatope.com/producto/comedero-para-mascotas-base-metalica-doble-medio
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,comederos,comedero doble,ambos,Comedero Doble,1,unidad,40000,40000,40000,https://happypetsco.com/tienda/comedero-doble/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,comederos,comedero doble,ambos,Comedero Doble plato plegable,1,unidad,38000,38000,38000,https://happypetsco.com/tienda/comedero-doble-plato-plegable/
+2026-12-27T21:42:04-05:00,Gioatope,comederos,comedero doble,gato,comedero cara de gato doble economico,1,unidad,2500,2500,2500,https://gioatope.com/producto/comedero-cara-de-gato-doble-economico
+2026-12-27T21:42:04-05:00,Gioatope,comederos,comedero doble,perro,comedero para perros doble con base grande,1,unidad,14800,14800,14800,https://gioatope.com/producto/comedero-para-perros-doble-con-base-grande
+2026-12-27T21:42:04-05:00,Pet Outlet,comederos,comedero doble,perro,COMEDERO DOBLE DISEÑO PEQUEÑO,1,unidad,6474,6474,6474,https://petoutlet.com.co/product/comedero-doble-diseno-pequeno/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,contenedor,ambos,Calabaza Pets – Contenedor Portable 2 en 1 (Agua Y Comida),1,unidad,24500,24500,24500,https://mascotaspetshop.com.co/producto/calabaza-pets-contenedor-portable-2-en-1-agua-y-comida/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,contenedor,ambos,Calabaza Pets – Dispensador de Comida Aguacate,1,unidad,39500,39500,39500,https://mascotaspetshop.com.co/producto/calabaza-pets-dispensador-de-comida-aguacate/
+2026-12-27T21:42:04-05:00,Gioatope,comederos,contenedor,perro,Comedero para perros barril,1,unidad,28800,28800,28800,https://gioatope.com/producto/comedero-para-perros-barril
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,elevado,ambos,Calabaza Pets – Comedero Dona Cuatro Soportes,1,unidad,16000,16000,16000,https://mascotaspetshop.com.co/producto/calabaza-pets-comedero-dona-cuatro-soportes/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,comederos,fuente,ambos,Fuente De Agua Piramide,1,unidad,140000,160000,140000,https://happypetsco.com/tienda/fuente-de-agua-para-mascotas/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,fuente,ambos,Calabaza Pets – Fuente para Mascotas Cuadrada x 2.5 lt,1,unidad,120000,120000,120000,https://mascotaspetshop.com.co/producto/calabaza-pets-fuente-para-mascotas-cuadrada-x-2-5-lt/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,fuente,ambos,Calabaza Pets – Fuente para Mascotas Inteligente ELS PET x 1.5 lt,1,unidad,230000,230000,230000,https://mascotaspetshop.com.co/producto/calabaza-pets-fuente-para-mascotas-inteligente-els-pet-x-1-5-lt/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,fuente,ambos,Calabaza Pets – Fuente para Mascotas Redonda x 2.5 lt,1,unidad,120000,120000,120000,https://mascotaspetshop.com.co/producto/calabaza-pets-fuente-para-mascotas-redonda-x-2-5-lt/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,fuente,ambos,Calabaza Pets – Fuente para Mascotas True Colors LED Cuadrada x 2 lt,1,unidad,95000,95000,95000,https://mascotaspetshop.com.co/producto/calabaza-pets-fuente-para-mascotas-true-colors-led-cuadrada-x-2-lt/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,fuente,ambos,Pagra Pet – Fuente para Mascotas Redonda Acero Inoxidable x 2.5 lt,1,unidad,152500,152500,152500,https://mascotaspetshop.com.co/producto/calabaza-pets-fuente-para-mascotas-redonda-acero-inoxidable-x-2-5-lt/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,fuente,gato,Praga Pet – Fuente Acero Inoxidable con sensor 3.2 L,1,unidad,199900,199900,199900,https://mascotaspetshop.com.co/producto/praga-pet-fuente-de-agua-con-sensor-de-movimiento-3-2-l/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,comederos,lento,ambos,Comedero Pez Lick Pad,1,unidad,20000,20000,20000,https://happypetsco.com/tienda/comedero-pez-lick-pad/
+2026-12-27T21:42:04-05:00,Dog Station,comederos,plato,ambos,Comederos En Pino Mediano,1,unidad,95000,95000,95000,https://dogstation.co/shop/comederos/comederos-en-pino-mediano-2/
+2026-12-27T21:42:04-05:00,Dog Station,comederos,plato,ambos,Comederos En Pino Mediano,1,unidad,110000,110000,110000,https://dogstation.co/shop/comederos/comederos-en-pino-mediano/
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,ambos,Comedero alto estampado con nariz de payaso,1,unidad,14300,14300,14300,https://gioatope.com/producto/comedero-alto-estampado-con-nariz-de-payaso
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,ambos,comedero para mascotas flawers,1,unidad,11400,11400,11400,https://gioatope.com/producto/comedero-para-mascotas-flawers
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,comederos,plato,ambos,Comedero Roll On,1,unidad,45000,45000,45000,https://happypetsco.com/tienda/comedero-roll-on/
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,gato,comedero para gato base lujo,1,unidad,9000,9000,9000,https://gioatope.com/producto/comedero-para-gato-base-lujo
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,gato,comedero para gatos mariposa,1,unidad,8500,8500,8500,https://gioatope.com/producto/comedero-para-gatos-mariposa
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,comederos,plato,gato,Comedero Cerámico Cara De Gato Redondo,1,unidad,28000,28000,28000,https://happypetsco.com/tienda/comedero-ceramica-cara-de-gato/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,comederos,plato,gato,Comedero DELUXE,1,unidad,40000,40000,40000,https://happypetsco.com/tienda/comedero-deluxe/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,plato,gato,Calabaza Pets – Comedero Anti-Reflujo Cara de Gato,1,unidad,14500,14500,14500,https://mascotaspetshop.com.co/producto/calabaza-pets-comedero-anti-reflujo-cara-de-gato/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,plato,gato,Calabaza Pets – Comedero The Cat,1,unidad,9500,9500,9500,https://mascotaspetshop.com.co/producto/calabaza-pets-comedero-the-cat/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,comederos,plato,gato,Praga Pet – Comedero Anti-Reflujo Cerámica Flor,1,unidad,24900,24900,24900,https://mascotaspetshop.com.co/producto/praga-pet-comedero-anti-reflujo-ceramica-flor/
+2026-12-27T21:42:04-05:00,Pet Outlet,comederos,plato,gato,Comedero Cara De Gato Antideslizante Mayoristas PetOutlet,1,unidad,5050,5050,5050,https://petoutlet.com.co/product/comedero-cara-de-gato-antideslizante-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,comederos,plato,gato,Comedero Figura Cara De Gato Mayoristas PetOutlet,1,unidad,3350,3350,3350,https://petoutlet.com.co/product/comedero-figura-cara-de-gato-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,perro,Comederos metalicos para perros por mayor,1,unidad,3700,3700,3700,https://gioatope.com/producto/comederos-metalicos-para-perros-por-mayor
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,perro,Comederos para perros pequeños,1,unidad,2650,2650,2650,https://gioatope.com/producto/comederos-para-perros-pequenos
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,perro,Plato para perro metalico mediano,1,unidad,7000,7000,7000,https://gioatope.com/producto/plato-para-perro-metalico-mediano
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,perro,Plato para perros metalicos Extragrande,1,unidad,10000,10000,10000,https://gioatope.com/producto/plato-para-perros-metalicos-extragrande
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,perro,Platos para perros metalico pequeño,1,unidad,6200,6200,6200,https://gioatope.com/producto/platos-para-perros-metalico-pequeno
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,perro,Platos para perros metalicos grandes,1,unidad,7800,7800,7800,https://gioatope.com/producto/platos-para-perros-metalicos-grandes
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,perro,Platos para perros por mayor con figura,1,unidad,4000,4000,4000,https://gioatope.com/producto/platos-para-perros-con-figura-grande
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,perro,comedero para perro hueso eco,1,unidad,2500,2500,2500,https://gioatope.com/producto/comedero-para-perro-hueso-eco
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,perro,comedero para perro hueso pequeño,1,unidad,2000,2000,2000,https://gioatope.com/producto/comedero-para-perro-hueso-pequeno
+2026-12-27T21:42:04-05:00,Gioatope,comederos,plato,perro,comederos para perros grandes,1,unidad,3250,3250,3250,https://gioatope.com/producto/comederos-para-perros-grandes
+2026-12-27T21:42:04-05:00,Pet Outlet,comederos,plato,perro,Comedero Cara De Perro Antideslizante Mayoristas PetOutlet,1,unidad,5700,5700,5700,https://petoutlet.com.co/product/comedero-cara-de-perro-antideslizante-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,comederos,plato,perro,Comedero Corazón Para Perros Mayoristas PetOutlet,1,unidad,2810,2810,2810,https://petoutlet.com.co/product/comedero-corazon-para-perros-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,comederos,plato,perro,Comedero Huella Pequeño Para Perros Mayoristas PetOutlet,1,unidad,3470,3470,3470,https://petoutlet.com.co/product/comedero-huella-para-perros-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,comederos,plato,perro,Comedero Redondo Para Mascotas Mayoristas PetOutlet,1,unidad,5910,5910,5910,https://petoutlet.com.co/product/comedero-redondo-para-mascotas-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Animals Veterinaria,concentrado,,gato,Hill's Science Diet Adult 7+ concentrado para gato senior 7 LB,3.17,kg,209700,209700,66044.19,https://www.animalsveterinaria.com/nutricion-avanzada-gato-feline-mature-7-active-longevity/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,concentrado,,gato,MIRRINGO X 15 KL,15,kg,123300,137000,8220,https://www.animalsveterinaria.com/conmig008-mirringo-x-15-kl-mirringo/p
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,gato,Cat Chow – Adulto Delimix Prebióticos x 10 kg,10,kg,172900,172900,17290,https://mascotaspetshop.com.co/producto/cat-chow-adulto-delimix-x-10-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,gato,Chunky – Gatos Adultos Pollo y Salmón x 18 kg,18,kg,172000,172000,9555.56,https://mascotaspetshop.com.co/producto/chunky-gatos-adultos-pollo-y-salmon-x-18-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,gato,Excellent – Sterilized Gatos Adultos x 1 kg,1,kg,33900,33900,33900,https://mascotaspetshop.com.co/producto/excellent-sterilized-gatos-adultos-x-1-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,gato,Grand Vita Equilibrio – Adult Cat Indoor x 1.5 kg,1.5,kg,60000,60000,40000,https://mascotaspetshop.com.co/producto/equilibrio-gatos-adultos-indoor-x-8-25-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,gato,Grand Vita Equilibrio – Kittens Indoor x 1.5 kg,1.5,kg,71500,71500,47666.67,https://mascotaspetshop.com.co/producto/equilibrio-gatitos-indoor-x-1-5-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,gato,Max – Adulto Vita Selection Carne & Pollo x 3 kg,3,kg,52500,52500,17500,https://mascotaspetshop.com.co/producto/max-adulto-vita-selection-carne-pollo-x-3-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,gato,Max – Cat Gatito Pollo x 1 kg,1,kg,30900,30900,30900,https://mascotaspetshop.com.co/producto/max-cat-gatito-pollo-x-1-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,gato,Pro Plan – Adult Cat 7+ Optiage x 3 kg,3,kg,191900,191900,63966.67,https://mascotaspetshop.com.co/producto/pro-plan-adult-cat-7-optiage-x-3-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,gato,Royal Canin – Gatito Persa x 2 kg,2,kg,179600,179600,89800,https://mascotaspetshop.com.co/producto/royal-canin-gatito-persa-x-2-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,gato,Royal Canin – Gato Persa Adulto x 2 kg,2,kg,163000,163000,81500,https://mascotaspetshop.com.co/producto/royal-canin-gato-persa-adulto-x-2-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,gato,Taste Of The Wild – Lowland Creek Codorniz Y Pato x 5 lb,2.27,kg,95000,95000,41887.83,https://mascotaspetshop.com.co/producto/taste-of-the-wild-lowland-creek-codorniz-y-pato-x-5-lb/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,gato,Whiskas – Alimento para Gato Adulto sabor a Carne x 9 kg,9,kg,145000,145000,16111.11,https://mascotaspetshop.com.co/producto/whiskas-alimento-para-gato-adulto-sabor-a-carne-x-9-kg/
+2026-12-27T21:42:04-05:00,Puppis,concentrado,,gato,Alimento Para Gato Royal Canin Feline Health Nutrition Kitten Sterilised 2 kg,2,kg,156000,156000,78000,https://www.puppis.com.co/alimento-para-gato-royal-canin-fhn-kitten-sterilised/p
+2026-12-27T21:42:04-05:00,Puppis,concentrado,,gato,Alimento Para Gato Royal Canin Feline Health Nutrition Mother Babycat 2 kg,2,kg,156000,156000,78000,https://www.puppis.com.co/alimento-para-gato-royal-canin-fhn-mother-babycat/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,concentrado,,perro,Hill's Science Diet Adult Large Breed para perro razas grandes sabor cordero 33 lb,14.97,kg,537700,537700,35921.99,https://www.animalsveterinaria.com/nutricion-avanzada-perro-canine-adulto-l-r-large-breed/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,concentrado,,perro,Nutra Nuggets  Puppy 3 kg,3,kg,92300,92300,30766.67,https://www.animalsveterinaria.com/nutricion-avanzada-perro-nutra-nuggets-puppy/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,concentrado,,perro,Proplan Puppy Complete Optistar 1 kg,1,kg,48620,57200,48620,https://www.animalsveterinaria.com/nutricion-avanzada-perro-proplan-puppy-complete-optistar/p
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Agility Gold – Cachorros Primera Fase x 1.5 kg,1.5,kg,43500,43500,29000,https://mascotaspetshop.com.co/producto/agility-gold-cachorros-primera-fase-x-1-5-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Chunky – Adulto Cordero Arroz Y Salmón x 12 kg,12,kg,165000,165000,13750,https://mascotaspetshop.com.co/producto/chunky-adulto-cordero-arroz-y-salmon-x-12-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Chunky – Adulto Raza Pequeña Pollo x 8 kg,8,kg,74900,74900,9362.5,https://mascotaspetshop.com.co/producto/chunky-adulto-raza-pequena-pollo-x-8-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,"Chunky – Cachorro Cordero, Arroz Y Salmón x 8 kg",8,kg,125000,125000,15625,https://mascotaspetshop.com.co/producto/chunky-cachorro-cordero-arroz-y-salmon-x-8-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Dog Chow – Adultos Triple Proteina x 22.7 kg,22.7,kg,248500,248500,10947.14,https://mascotaspetshop.com.co/producto/dog-chow-adultos-triple-proteina-x-22-7-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Excellent – Adult Skin Care Salmón x 3kg,3,kg,71900,71900,23966.67,https://mascotaspetshop.com.co/producto/excellent-adult-skin-care-salmon-x-3kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Excellent – Adulto Razas Pequeñas Pollo Y Arroz x 3 kg,3,kg,63900,63900,21300,https://mascotaspetshop.com.co/producto/excellent-adulto-razas-pequenas-pollo-y-arroz-x-3-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Excellent – Cachorros Razas Pequeñas Pollo Y Arroz x 3 kg,3,kg,72900,72900,24300,https://mascotaspetshop.com.co/producto/excellent-cachorros-razas-pequenas-pollo-y-arroz-x-3-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Hill’S SD – Small & Mini Perro Adulto Raza Pequeña Pollo x 4.5 lb,2.04,kg,99500,99500,48746.66,https://mascotaspetshop.com.co/producto/hills-sd-small-mini-perro-adulto-raza-pequena-pollo-x-4-5-lb/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Hill’s SD – Small & Mini Cachorro Raza Pequeña Pollo x 4.5 lb,2.04,kg,106000,106000,51931.11,https://mascotaspetshop.com.co/producto/hills-sd-small-mini-cachorro-raza-pequena-pollo-x-4-5-lb/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Nutre Can – Cachorros Razas Medianas y Grandes x 2 kg,2,kg,26500,26500,13250,https://mascotaspetshop.com.co/producto/nutre-can-cachorros-razas-medianas-y-grandes-x-2-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Nutre Can – Croquetas Cachorros Carne Y Pollo x 2 kg,2,kg,19200,19200,9600,https://mascotaspetshop.com.co/producto/nutre-can-croquetas-cachorros-carne-y-pollo-x-2-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Pedigree – Adulto Raza Grande Res Y Vegetales x 20 kg,20,kg,255000,255000,12750,https://mascotaspetshop.com.co/producto/pedigree-adulto-raza-grande-res-y-vegetales-x-20-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Pedigree – Adulto Raza Pequeña Res Y Vegetales x 20 kg,20,kg,276000,276000,13800,https://mascotaspetshop.com.co/producto/pedigree-adulto-raza-pequena-res-y-vegetales-x-20-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Pro Plan – Adulto Razas Medianas Optihealth x 3 kg,3,kg,146900,146900,48966.67,https://mascotaspetshop.com.co/producto/prop-plan-adulto-razas-medianas-optihealth-x-3-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Pro Plan – Puppy Razas Pequeñas Optistart x 3 kg,3,kg,160900,160900,53633.33,https://mascotaspetshop.com.co/producto/prop-plan-puppy-razas-pequenas-optistart-x-3-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Pro plan – Adulto Active Mind Raza Medianas y Grandes 7+ Optiage x 3 kg,3,kg,158900,158900,52966.67,https://mascotaspetshop.com.co/producto/pro-plan-adulto-active-mind-raza-medianas-y-grandes-7-optiage-x-3-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Pro plan – Adulto Active Mind Razas Pequeñas 7+ Optiage x 3 kg,3,kg,157900,157900,52633.33,https://mascotaspetshop.com.co/producto/pro-plan-adulto-active-mind-razas-pequenas-7-optiage-x-3-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Prop Plan – Puppy Razas Medianas Optistart x 3 kg,3,kg,154900,154900,51633.33,https://mascotaspetshop.com.co/producto/prop-plan-puppy-razas-medianas-optistart-x-3-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Ringo – Cachorros Original x 30 kg,30,kg,169900,169900,5663.33,https://mascotaspetshop.com.co/producto/ringo-cachorros-original/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Royal Canin – Bulldog Frances Adulto x 3 kg,3,kg,158500,158500,52833.33,https://mascotaspetshop.com.co/producto/royal-canin-bulldog-frances-adulto-x-3-kg/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,concentrado,,perro,Royal Canin – Shih Tzu Puppy X 1.5 kg,1.5,kg,105000,105000,70000,https://mascotaspetshop.com.co/producto/royal-canin-shih-tzu-puppy-x-1-5-kg/
+2026-12-27T21:42:04-05:00,Petcol,concentrado,,perro,ALIMENTO PARA PERRO ACANA FRESH WATER FISH - 11.3kg,11.3,kg,473700,,41920.35,https://petcol.co/products/acana-fresh-water-fish
+2026-12-27T21:42:04-05:00,Petcol,concentrado,,perro,ALIMENTO PARA PERRO ACANA FRESH WATER FISH - 2.04 kg,2.04,kg,118600,,58137.25,https://petcol.co/products/acana-fresh-water-fish
+2026-12-27T21:42:04-05:00,Petcol,concentrado,,perro,ALIMENTO PARA PERRO ACANA FRESH WATER FISH - 5.90 kg,5.9,kg,278300,,47169.49,https://petcol.co/products/acana-fresh-water-fish
+2026-12-27T21:42:04-05:00,Petcol,concentrado,,perro,ALIMENTO PARA PERRO ROYAL CANIN HYDROLYZED PROTEIN - 3.5 kg,3.5,kg,254900,,72828.57,https://petcol.co/products/royal-canin-veterinary-diet-canine-hidrolyzed-protein
+2026-12-27T21:42:04-05:00,Petcol,concentrado,,perro,ALIMENTO PARA PERRO ROYAL CANIN HYDROLYZED PROTEIN - 8 kg,8,kg,508000,,63500,https://petcol.co/products/royal-canin-veterinary-diet-canine-hidrolyzed-protein
+2026-12-27T21:42:04-05:00,Puppis,concentrado,,perro,Alimento Para Perro Royal Canin Breed Health Nutrition Cocker Adulto 3 kg,3,kg,168000,168000,56000,https://www.puppis.com.co/alimento-para-perro-royal-canin-breed-health-nutrition-cocker/p
+2026-12-27T21:42:04-05:00,Puppis,concentrado,,perro,"Alimento Para Perro Royal Canin Breed Health Nutrition Dachshund Puppy 1,13 kg",1.13,kg,86300,86300,76371.68,https://www.puppis.com.co/alimento-para-perro-royal-canin-breed-health-nutrition-dachshund-puppy/p
+2026-12-27T21:42:04-05:00,Puppis,concentrado,,perro,Alimento Para Perro Royal Canin Breed Health Nutrition Pug Adulto 3 kg,3,kg,171000,171000,57000,https://www.puppis.com.co/alimento-para-perro-royal-canin-bhn-pug-adulto/p
+2026-12-27T21:42:04-05:00,Puppis,concentrado,,perro,Alimento Para Perro Royal Canin Size Health Nutrition Giant Puppy 15 kg,15,kg,562700,562700,37513.33,https://www.puppis.com.co/alimento-para-perro-royal-canin-shn-giant-puppy/p
+2026-12-27T21:42:04-05:00,Gioatope,higiene,cepillo,ambos,Cepillo dispensador de jabón y masajeador,1,unidad,8800,8800,8800,https://gioatope.com/producto/cepillo-dispensador-de-jabon-y-masajeador
+2026-12-27T21:42:04-05:00,Gioatope,higiene,cepillo,ambos,Cepillo doble cara para grooming,1,unidad,7500,7500,7500,https://gioatope.com/producto/cepillo-doble-cara-para-grooming
+2026-12-27T21:42:04-05:00,Gioatope,higiene,cepillo,ambos,Cepillos de dedo para mascotas x2,1,unidad,2500,2500,2500,https://gioatope.com/producto/cepillos-de-dedo-para-mascotas-x2
+2026-12-27T21:42:04-05:00,Gioatope,higiene,cepillo,ambos,cepillo blister pequeño,1,unidad,5500,5500,5500,https://gioatope.com/producto/cepillo-blister-pequeno
+2026-12-27T21:42:04-05:00,Gioatope,higiene,cepillo,ambos,cepillo colors madera,1,unidad,8200,8200,8200,https://gioatope.com/producto/cepillo-colors-madera
+2026-12-27T21:42:04-05:00,Gioatope,higiene,cepillo,ambos,cepillo colors ovalado,1,unidad,8500,8500,8500,https://gioatope.com/producto/cepillo-colors-ovalado
+2026-12-27T21:42:04-05:00,Gioatope,higiene,cepillo,ambos,cepillo con dedal nubell,1,unidad,4800,4800,4800,https://gioatope.com/producto/cepillo-con-dedal-nubell
+2026-12-27T21:42:04-05:00,Gioatope,higiene,cepillo,ambos,cepillo deslanador pequeño,1,unidad,11000,11000,11000,https://gioatope.com/producto/cepillo-deslanador-pequeno
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,higiene,cepillo,ambos,Cepillo / Carda Cerda Metálica doble,1,unidad,14000,14000,14000,https://happypetsco.com/tienda/cepillo-carda-cerda-metalica-doble/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,higiene,cepillo,ambos,Cepillo / Carda Cerda Metálica doble de color,1,unidad,10000,10000,10000,https://happypetsco.com/tienda/cepillo-carda-cerda-metalica-doble-de-color/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,higiene,cepillo,ambos,Cepillo Cerdas metalicas Botón Limpieza Automática Animales,1,unidad,18000,18000,18000,https://happypetsco.com/tienda/cepillo-cerdas-delgadas-de-limpieza-automatica-animales/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,higiene,cepillo,ambos,Cepillo Quita Nudos y deslanador,1,unidad,18000,18000,18000,https://happypetsco.com/tienda/cepillo-quita-nudos-y-deslanador/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,higiene,cepillo,ambos,Guantes Cepillo Quita Pelos x 2,1,unidad,47000,47000,47000,https://happypetsco.com/tienda/guante-cepillo-quita-pelos-negro/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,cepillo,ambos,Binner – Hogar Sin Pelos Y Sin Alergias Cepillo Atrapa Pelos,1,unidad,16500,16500,16500,https://mascotaspetshop.com.co/producto/binner-hogar-sin-pelos-y-sin-alergias-cepillo-atrapa-pelos/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,cepillo,ambos,Calabaza Pets – Cepillo Deslanador Cute Pets x 1 und,1,unidad,22500,22500,22500,https://mascotaspetshop.com.co/producto/calabaza-pets-cepillo-deslanador-cute-pets-x-1-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,cepillo,ambos,Calabaza Pets – Cepillo Dispensador de Jabón Y Masajeador x 1 und,1,unidad,15000,15000,15000,https://mascotaspetshop.com.co/producto/calabaza-pets-cepillo-dispensador-de-jabon-y-masajeador-x-1-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,cepillo,ambos,Calabaza Pets – Cepillo Doble Uso x 1 und,1,unidad,28500,28500,28500,https://mascotaspetshop.com.co/producto/calabaza-pets-cepillo-doble-uso-x-1-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,cepillo,ambos,Calabaza Pets – Cepillo Quita Nudos,1,unidad,21500,21500,21500,https://mascotaspetshop.com.co/producto/calabaza-pets-quita-nudos/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,cepillo,ambos,Calabaza Pets – Cepillo con botón de limpieza,1,unidad,22500,22500,22500,https://mascotaspetshop.com.co/producto/calabaza-pets-cepillo-con-boton-de-limpieza-x-1-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,cepillo,ambos,Calabaza Pets – Cepillo de Baño Spray Masaje,1,unidad,19500,19500,19500,https://mascotaspetshop.com.co/producto/calabaza-pets-cepillo-de-bano-spray-masaje/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,cepillo,ambos,Calabaza Pets – Cepillo de Madera Rectangular,1,unidad,27500,27500,27500,https://mascotaspetshop.com.co/producto/calabaza-pets-cepillo-de-madera-rectangular/
+2026-12-27T21:42:04-05:00,Pet Outlet,higiene,cepillo,ambos,Cepillo De Lujo Grande Mayoristas – PetOutlet,1,unidad,7500,7500,7500,https://petoutlet.com.co/product/cepillo-de-lujo-para-perros-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,higiene,cepillo,gato,Cepillo Deslanador FURminator L Gato Pelo largo,1,unidad,52000,52000,52000,https://happypetsco.com/tienda/cepillo-deslanador-furminator-pelo-largo/
+2026-12-27T21:42:04-05:00,Gioatope,higiene,cepillo,perro,Cepillo para perros retractil,1,unidad,7500,7500,7500,https://gioatope.com/producto/cepillo-para-perros-retractil
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,colonia,gato,CanAmor – Perfume para Gatos Aroma Bebé x 120 ml,120,ml,26500,26500,220.83,https://mascotaspetshop.com.co/producto/canamor-perfume-para-gatos-aroma-bebe-x-120-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,colonia,perro,CanAmor – Jabón Desodorante x 90 gr,,,13500,13500,,https://mascotaspetshop.com.co/producto/canamor-jabon-desodorante-x-90-gr/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,colonia,perro,CanAmor – Perfume para Perros Aroma Bebé x 120 ml,120,ml,26500,26500,220.83,https://mascotaspetshop.com.co/producto/canamor-perfume-para-perros-aroma-bebe-x-120-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,colonia,perro,Dinky – Loción Canina para Hembras x 120 ml,120,ml,24800,24800,206.67,https://mascotaspetshop.com.co/producto/dinky-locion-canina-para-hembras-x-120-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,colonia,perro,Dinky – Loción Canina para Machos x 120 ml,120,ml,24800,24800,206.67,https://mascotaspetshop.com.co/producto/dinky-locion-canina-para-machos-x-120-ml/
+2026-12-27T21:42:04-05:00,Gioatope,higiene,cortaúñas,ambos,corta uñas grande eco,1,unidad,8000,8000,8000,https://gioatope.com/producto/corta-unas-grande-eco
+2026-12-27T21:42:04-05:00,Gioatope,higiene,cortaúñas,ambos,cortauñas para mascotas huella,1,unidad,6500,6500,6500,https://gioatope.com/producto/cortaunas-para-mascotas-huella
+2026-12-27T21:42:04-05:00,Pet Outlet,higiene,cortaúñas,gato,Corta Uñas Inoxidable Para Gatos Mayoristas PetOutlet,1,unidad,3750,3750,3750,https://petoutlet.com.co/product/corta-unas-inoxidable-para-gatos-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Gioatope,higiene,eliminador,ambos,Cepillos removedor de pelo muerto por mayor,,,21500,21500,,https://gioatope.com/producto/cepillos-furminaitor-por-mayor
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,eliminador,ambos,Binner – Fin Orín Destructor de Olores Caja de Arena x 700 ml,700,ml,24500,24500,35,https://mascotaspetshop.com.co/producto/binner-fin-orin-destructor-de-olores-caja-de-arena-x-700-ml/
+2026-12-27T21:42:04-05:00,Gioatope,higiene,limpieza dental,ambos,Cepillo dental para mascotas CEP42,1,unidad,12500,12500,12500,https://gioatope.com/producto/cepillo-dental-para-mascotas-cep42
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,higiene,limpieza dental,ambos,Crema Dental Sabor A Carne,1,unidad,15000,15000,15000,https://happypetsco.com/tienda/crema-dental-para-mascotas/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,limpieza dental,perro,Basic Fresh – Enjuague Bucal para Mascotas x 120 ml,1,unidad,24500,24500,24500,https://mascotaspetshop.com.co/producto/basic-fresh-enjuague-bucal-para-mascotas-x-120-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,limpieza dental,perro,Denty Farm – Crema Dental para Mascotas + Cepillo x 30 gr,1,unidad,22000,22000,22000,https://mascotaspetshop.com.co/producto/denty-farm-crema-dental-para-mascotas-cepillo-x-30-gr/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,limpieza dental,perro,Pet Tootypaste – Crema Dental para Mascotas con Cepillos x 70 gr,1,unidad,15000,15000,15000,https://mascotaspetshop.com.co/producto/pet-tootypaste-crema-dental-para-mascotas-con-cepillos-x-70-gr/
+2026-12-27T21:42:04-05:00,Gioatope,higiene,pañal,ambos,pañales para hembra L,,,13150,13150,,https://gioatope.com/producto/panales-para-hembra-l
+2026-12-27T21:42:04-05:00,Gioatope,higiene,pañal,ambos,pañales para hembra s,,,10400,10400,,https://gioatope.com/producto/panales-para-hembra-s
+2026-12-27T21:42:04-05:00,Gioatope,higiene,pañal,ambos,pañales para hembra xs,,,9900,9900,,https://gioatope.com/producto/panales-para-hembra-xs
+2026-12-27T21:42:04-05:00,Gioatope,higiene,pañal,ambos,pañaless hembra m,,,11900,11900,,https://gioatope.com/producto/panaless-hembra-m
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,paño,ambos,Misty Pet – Pañitos Húmedos para Mascotas Flor de Cerezo x 50 und,50,unidad,13500,13500,270,https://mascotaspetshop.com.co/producto/misty-pet-panitos-humedos-para-mascotas-flor-de-cerezo-x-50-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,paño,ambos,Petys – Pañitos Húmedos Aroma Lavanda x 50 und,50,unidad,12500,12500,250,https://mascotaspetshop.com.co/producto/petys-panitos-humedos-aroma-lavanda-x-50-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,paño,perro,Tommy – Pañitos Húmedos para Mascotas x 10 und,10,unidad,2000,2000,200,https://mascotaspetshop.com.co/producto/tommy-panitos-humedos-para-mascotas-x-10-und/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,higiene,peine,ambos,Peinilla Metálica,1,unidad,11000,11000,11000,https://happypetsco.com/tienda/peinilla/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,peine,ambos,Calabaza Pets – Peinilla Metálica,1,unidad,7500,7500,7500,https://mascotaspetshop.com.co/producto/calabaza-pets-peinilla-metalica/
+2026-12-27T21:42:04-05:00,Animals Veterinaria,higiene,shampoo,ambos,Shampoo para mascotas Hydra Extra Soft Facial 1000 ML,1000,ml,136100,136100,136.1,https://www.animalsveterinaria.com/hydra-extra-soft-facial-shampoo-x-1000-ml-33-8-oz--sin-diluc-holtra006/p
+2026-12-27T21:42:04-05:00,Eco Vet,higiene,shampoo,ambos,PetLife Shampoo Dermohidratante de Avena,,,31800,31800,,https://www.ecovet.com.co/petlife-shampoo-dermohidratante-avena/
+2026-12-27T21:42:04-05:00,Eco Vet,higiene,shampoo,ambos,PetLife Shampoo Purificante de Árbol de Té,,,31800,31800,,https://www.ecovet.com.co/petlife-shampoo-purificante-arbol-de-te/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,ambos,Cutamycon – Champú Antimicótico x 250 ml,250,ml,39000,39000,156,https://mascotaspetshop.com.co/producto/cutamycon-champu-antimicotico-x-250-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,gato,CanAmor – Shampoo Arbol de Té Aloe Vera Gato x 230 ml,230,ml,27500,27500,119.57,https://mascotaspetshop.com.co/producto/canamor-shampoo-arbol-de-te-aloe-vera-gato-x-230-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,gato,Dinky – Shampoo para Gatos + Acondicionador 2 en 1 x 30 ml,30,ml,4000,4000,133.33,https://mascotaspetshop.com.co/producto/dinky-shampoo-para-gatos-acondicionador-2-en-1-x-30-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,gato,Dinky – Shampoo para Gatos + Acondicionador 2 en 1 x 300 ml,300,ml,24500,24500,81.67,https://mascotaspetshop.com.co/producto/dinky-shampoo-para-gatos-acondicionador-2-en-1-x-300-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,perro,CanAmor – Shampoo Arbol de Té Aloe Vera Perro x 230 ml,230,ml,24500,24500,106.52,https://mascotaspetshop.com.co/producto/canamor-shampoo-arbol-de-te-aloe-vera-perro-x-230-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,perro,CanAmor – Shampoo Arbol de Té Aloe Vera Perro x 30 ml,30,ml,5500,5500,183.33,https://mascotaspetshop.com.co/producto/canamor-shampoo-arbol-de-te-aloe-vera-perro-x-30-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,perro,CanAmor – Shampoo Pelo Claro x 230 ml,230,ml,29500,29500,128.26,https://mascotaspetshop.com.co/producto/canamor-shampoo-pelo-claro-x-230-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,perro,CanAmor – Shampoo Pelo Oscuro x 230 ml,230,ml,29500,29500,128.26,https://mascotaspetshop.com.co/producto/canamor-shampoo-pelo-oscuro-x-230-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,perro,CanAmor – Shampoo Piel Sensible x 230 ml,230,ml,28500,28500,123.91,https://mascotaspetshop.com.co/producto/canamor-shampoo-piel-sensible-x-230-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,perro,CanAmor – Shampoo Piel Sensible x 30 ml,30,ml,4800,4800,160,https://mascotaspetshop.com.co/producto/canamor-shampoo-piel-sensible-x-30-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,perro,CanAmor – Shampoo Rinse Pelo Largo x 230 ml,230,ml,28500,28500,123.91,https://mascotaspetshop.com.co/producto/canamor-shampoo-rinse-pelo-largo-x-230-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,perro,CanAmor – Shampoo Rinse Pelo Largo x 30 ml,30,ml,4500,4500,150,https://mascotaspetshop.com.co/producto/canamor-shampoo-rinse-pelo-largo-x-30-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,perro,Dinky – Shampoo para Perros Pelo Claro + Acondicionador 2 en 1 x 30 ml,30,ml,5000,5000,166.67,https://mascotaspetshop.com.co/producto/dinky-shampoo-para-perros-pelo-claro-acondicionador-2-en-1-x-30-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,perro,Dinky – Shampoo para Perros Pelo Claro + Acondicionador 2 en 1 x 300 ml,300,ml,24500,24500,81.67,https://mascotaspetshop.com.co/producto/dinky-shampoo-para-perros-pelo-claro-acondicionador-2-en-1-x-300-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,perro,Dinky – Shampoo para Perros Pelo Oscuro + Acondicionador 2 en 1 x 30 ml,30,ml,5000,5000,166.67,https://mascotaspetshop.com.co/producto/dinky-shampoo-para-perros-pelo-oscuro-acondicionador-2-en-1-x-30-ml/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,shampoo,perro,Dinky – Shampoo para Perros Pelo Oscuro + Acondicionador 2 en 1 x 300 ml,300,ml,24500,24500,81.67,https://mascotaspetshop.com.co/producto/dinky-shampoo-para-perros-pelo-oscuro-acondicionador-2-en-1-x-300-ml/
+2026-12-27T21:42:04-05:00,Gioatope,higiene,tapete,ambos,Tapete sanitario por 14,,,16800,16800,,https://gioatope.com/producto/tapete-sanitario-por-14
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,tapete,ambos,Pet Spa – Training Pads Tapetes Higiénicos (60 x 58 cm) x 7 und,7,unidad,17000,17000,2428.57,https://mascotaspetshop.com.co/producto/pet-spa-training-pads-tapetes-higienicos-60-x-58-cm-x-7-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,tapete,ambos,Pet Spa – Training Pads Tapetes de Adiestramiento (60 x 58 cm) x 14 und,14,unidad,23000,23000,1642.86,https://mascotaspetshop.com.co/producto/pet-spa-training-pads-tapetes-de-adiestramiento-60-x-58-cm-x-14-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,tapete,ambos,Pet Spa – Training Pads Tapetes de Adiestramiento (60 x 58 cm) x 30 und,30,unidad,56000,56000,1866.67,https://mascotaspetshop.com.co/producto/pet-spa-training-pads-tapetes-de-adiestramiento-60-x-58-cm-x-30-und/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,higiene,tapete,gato,Tapete Huella,,,18000,22000,,https://happypetsco.com/tienda/tapete-huella/
+2026-12-27T21:42:04-05:00,Gioatope,higiene,tapete,perro,Tapete sanitario para perros,,,65000,65000,,https://gioatope.com/producto/tapete-sanitario-para-perros
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,higiene,tapete,perro,Tapete De Entrenamiento,,,110000,138000,,https://happypetsco.com/tienda/tapete-de-entrenamiento-pequeno/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,higiene,tapete,perro,Tapete Hueso De Entrenamiento,,,130000,150000,,https://happypetsco.com/tienda/tapete-grama-artificial-de-hueso/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,tapete,perro,Lopets – Tapete Absorbente (56 x 58 cm) x 12 und,12,unidad,20500,20500,1708.33,https://mascotaspetshop.com.co/producto/lopets-tapete-absorbente-56-x-58-cm-x-12-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,tapete,perro,Petys – Tapete Absorbente Extra Grande (60 x 80 cm) x 12 und,12,unidad,36000,36000,3000,https://mascotaspetshop.com.co/producto/petys-tapete-absorbente-extra-grande-60-x-80-cm-x-12-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,higiene,tapete,perro,Petys – Tapete Absorbente Ultra Absorción (56 x 58 cm) x 12 und,12,unidad,23000,23000,1916.67,https://mascotaspetshop.com.co/producto/petys-tapete-absorbente-ultra-absorcion-56-x-58-cm-x-12-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,catnip,gato,Happy Gatnip – Catnip para Gatos x 28 gr,28,g,10500,10500,375,https://mascotaspetshop.com.co/producto/happy-gatnip-catnip-para-gatos-x-28-gr/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,interactivo,gato,Calabaza Pets – Láser Huellita con Figuras x 1 und,1,unidad,14800,14800,14800,https://mascotaspetshop.com.co/producto/calabaza-pets-laser-huellita-con-figuras-x-1-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,interactivo,gato,Calabaza Pets – Vara Natura en Madera Gato,1,unidad,5500,5500,5500,https://mascotaspetshop.com.co/producto/calabaza-pets-vara-natura-en-madera-gato/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,interactivo,gato,Calabaza Pets – Vara de Alambre con Plumas,1,unidad,4800,4800,4800,https://mascotaspetshop.com.co/producto/calabaza-pets-vara-de-alambre-con-plumas/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,interactivo,gato,VARA GATO ALAMBRE,1,unidad,5750,5750,5750,https://petoutlet.com.co/product/vara-gato-alambre/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,interactivo,gato,Vara Pluma Gato Mayoristas PetOutlet,1,unidad,7200,7200,7200,https://petoutlet.com.co/product/vara-pluma-gato-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,interactivo,perro,Boomerang con texturas,1,unidad,16000,16000,16000,https://happypetsco.com/tienda/boomerang-con-texturas/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,interactivo,perro,Flyer Frisbee,1,unidad,29900,29900,29900,https://happypetsco.com/tienda/flyer-frisbee/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,interactivo,perro,Frisbee Huesos,1,unidad,26000,26000,26000,https://happypetsco.com/tienda/juguete-frisbee/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,interactivo,perro,Calabaza Pets – Juguete Pequeño con Resorte,1,unidad,15000,15000,15000,https://mascotaspetshop.com.co/producto/calabaza-pets-juguete-pequeno-con-resorte/
+2026-12-27T21:42:04-05:00,Animals Veterinaria,juguetes,juguete,ambos,Catnip Para Pescados - Pj03Catnip Unidad,1,unidad,1440,1800,1440,https://www.animalsveterinaria.com/juguete-gato-catnip-para-pescados-/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,juguetes,juguete,ambos,Pescados Con Catnip M,1,unidad,13840,17300,13840,https://www.animalsveterinaria.com/juguete-gato-pescados-con-catnip-/p
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,juguete,ambos,Juguete Fresa Dispensador,1,unidad,22000,22000,22000,https://happypetsco.com/tienda/juguete-fresa-dispensador/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,juguete,ambos,Juguete Fresa Dispensador (copia),1,unidad,22000,22000,22000,https://happypetsco.com/tienda/juguete-fresa-dispensador-copia/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,juguete,ambos,Mini Serpiente Con CatNip,1,unidad,12900,12900,12900,https://happypetsco.com/tienda/mini-serpiente-maciza/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,juguete,ambos,JUGUETE ZANAHORIA,1,unidad,5433,5433,5433,https://petoutlet.com.co/product/juguete-zanahoria/
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,juguete,gato,hierba gatera catnip,1,unidad,3900,3900,3900,https://gioatope.com/producto/hierba-gatera-catnip
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,juguete,gato,juguete para gato malla tpr,1,unidad,3400,3400,3400,https://gioatope.com/producto/juguete-para-gato-malla-tpr
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,juguete,gato,juguete para gatos bolas,1,unidad,3700,3700,3700,https://gioatope.com/producto/juguete-para-gatos-bolas
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,juguete,gato,juguete para gatos varita economica,1,unidad,3000,3000,3000,https://gioatope.com/producto/juguete-para-gatos-varita-economica
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,juguete,gato,libelula juguete para gato,1,unidad,3000,3000,3000,https://gioatope.com/producto/libelula-juguete-para-gato
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,juguete,perro,Juguete para perro por mayor mico chillon,1,unidad,7000,7000,7000,https://gioatope.com/producto/juguete-para-perro-por-mayor-mico-chillon
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,juguete,perro,Juguete tipo T pequeño,1,unidad,5500,5500,5500,https://gioatope.com/producto/juguete-tipo-t-pequeno
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,juguete,perro,juguete chillon para perros animales,1,unidad,7000,7000,7000,https://gioatope.com/producto/juguete-chillon-para-perros-animales
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,juguete,perro,juguete chillon por mayor grande animalitos,1,unidad,12500,12500,12500,https://gioatope.com/producto/juguete-chillon-por-mayor-grande-animalitos
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,juguete,perro,juguete para perro tpr berenjena chillona,1,unidad,6300,6300,6300,https://gioatope.com/producto/juguete-para-perro-tpr-berenjena-chillona
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,juguete,perro,Calabaza Pets – Juguete Erizo con Sonido,1,unidad,4800,4800,4800,https://mascotaspetshop.com.co/producto/calabaza-pets-juguete-erizo-con-sonido/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,juguete,perro,Calabaza Pets – Juguetes en Forma de Animales,1,unidad,13500,13500,13500,https://mascotaspetshop.com.co/producto/calabaza-pets-juguetes-en-forma-de-animales/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,juguete,perro,Calabaza Pets – Little Friends juguetes de felpa con sonido,1,unidad,16900,16900,16900,https://mascotaspetshop.com.co/producto/calabaza-pets-little-friends-juguetes-de-felpa-con-sonido/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,juguete,perro,MPS – Juguete Salchicha x 3 und,1,unidad,8000,8000,8000,https://mascotaspetshop.com.co/producto/mps-juguete-salchicha-x-3-und/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,juguete,perro,JUGUETE PERNIL,1,unidad,5433,5433,5433,https://petoutlet.com.co/product/juguete-pernil/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,juguete,perro,Juguete Gallina Gigante De Plástico Para Perros – Mayoristas PetOutlet,1,unidad,17513,17513,17513,https://petoutlet.com.co/product/juguete-plastico-gallina/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,juguete,perro,Juguete Tornillo Macizo Para Perros Mayoristas PetOutlet,1,unidad,6340,6340,6340,https://petoutlet.com.co/product/juguete-tornillo-macizo-para-perros-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,juguete,perro,Juguete Tug Doble Para Perros Mayoristas Pet Outlet,1,unidad,15650,15650,15650,https://petoutlet.com.co/product/juguete-tug-doble-para-perros-mayoristas-pet-outlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,juguete,perro,Juguete Tug Sencillo Para Perros Mayoristas Pet Outlet,1,unidad,11000,11000,11000,https://petoutlet.com.co/product/juguete-tug-sencillo-para-perros-mayoristas-pet-outlet/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,mordedor,ambos,Mordedor Aro Texturado,1,unidad,12000,12000,12000,https://happypetsco.com/tienda/aro-mordedor-mediano/
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,mordedor,gato,raton de cuerda,1,unidad,3500,3500,3500,https://gioatope.com/producto/raton-de-cuerda
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,mordedor,perro,Hueso Mini Mordedor Texturado,1,unidad,11000,11000,11000,https://happypetsco.com/tienda/hueso-mordedor-texturado/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,mordedor,perro,Llanta Grande Con Cuerda,1,unidad,49900,49900,49900,https://happypetsco.com/tienda/llanta/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,mordedor,perro,Mordedor infinito con texturas,1,unidad,12000,12000,12000,https://happypetsco.com/tienda/mordedor-trio-copia/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,mordedor,perro,periodico mordedor,1,unidad,8000,8000,8000,https://happypetsco.com/tienda/periodico-mordedor/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,mordedor,perro,Calabaza Pets – Juguete Mordedor Ardilla,1,unidad,12500,12500,12500,https://mascotaspetshop.com.co/producto/calabaza-pets-juguete-mordedor-ardilla/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,pasto,gato,Green Cat – Pasto Gatuno Kit para Siembra,,,12500,12500,,https://mascotaspetshop.com.co/producto/green-cat-pasto-gatuno-kit-para-siembra/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,pelota,ambos,Pelota Happy,1,unidad,23000,23000,23000,https://happypetsco.com/tienda/pelota-happy/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,pelota,ambos,Pelota Jumper,1,unidad,22900,22900,22900,https://happypetsco.com/tienda/pelota-jumper/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,pelota,ambos,Pelota Púas Con Luz,1,unidad,6000,10000,6000,https://happypetsco.com/tienda/juguete-pelota-pequena-con-luz/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,pelota,ambos,Pelota Sonrisa,1,unidad,10000,10000,10000,https://happypetsco.com/tienda/pelota-sonrisa/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,pelota,ambos,Pelota Taches Mediana,1,unidad,17000,17000,17000,https://happypetsco.com/tienda/pelota-taches-mediana/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,pelota,ambos,Pelotas Cascabel,1,unidad,21000,21000,21000,https://happypetsco.com/tienda/pelotas-cascabel/
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,gato,bola de tela para gatos,1,unidad,2000,2000,2000,https://gioatope.com/producto/bola-de-tela-para-gatos
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,gato,bola inteligente,1,unidad,11000,11000,11000,https://gioatope.com/producto/bola-inteligente
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,gato,juguete para gatos catnip bola,1,unidad,3200,3200,3200,https://gioatope.com/producto/juguete-para-gatos-catnip-bola
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,pelota,gato,Pelota Para Gatitos,1,unidad,12000,12000,12000,https://happypetsco.com/tienda/pelota-eco-2/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,pelota,gato,Calabaza Pets – Pelota 7 Colores con Cascabel x 1 und,1,unidad,7500,7500,7500,https://mascotaspetshop.com.co/producto/calabaza-pets-pelota-7-colores-con-cascabel-x-1-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,pelota,gato,Calabaza Pets – Pelota Espuma de Fútbol para Gatos x 1 und,1,unidad,3000,3000,3000,https://mascotaspetshop.com.co/producto/calabaza-pets-pelota-espuma-de-futbol-para-gatos-x-8-und/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,pelota,gato,Calabaza Pets – Pelota metálica con Ratón,1,unidad,5500,5500,5500,https://mascotaspetshop.com.co/producto/calabaza-pets-pelota-metalica-con-raton/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,pelota,gato,Monello – Cat Adultos Bola de Pelo,1,unidad,26500,26500,26500,https://mascotaspetshop.com.co/producto/monello-cat-adultos-bola-de-pelo/
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,Juguetes para perro pelota maciza grande,1,unidad,8500,8500,8500,https://gioatope.com/producto/pelota-maciza-grande
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,PELOTA LUNADA MACIZA,1,unidad,10000,10000,10000,https://gioatope.com/producto/9752
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,Pelota para perro grande lazo,1,unidad,9500,9500,9500,https://gioatope.com/producto/pelota-para-perro-grande-lazo
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,Pelota para perro metacha,1,unidad,7000,7000,7000,https://gioatope.com/producto/pelota-para-perro-metacha
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,Pelota puntos bicolor para perros por mayor,1,unidad,11900,11900,11900,https://gioatope.com/producto/pelota-puntos-bicolor-para-perros-por-mayor
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,Pelotas para perros asteroide Grande,1,unidad,7800,7800,7800,https://gioatope.com/producto/pelotas-para-perros-macizas-grande
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,juguete para perro pelota maciza dentada spin,1,unidad,5000,5000,5000,https://gioatope.com/producto/pelota-maciza-spin
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,juguete para perros pelota maciza media,1,unidad,5000,5000,5000,https://gioatope.com/producto/pelota-maciza-media
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,pelota chillona mostruo peluche,1,unidad,9000,9000,9000,https://gioatope.com/producto/pelota-chillona-mostruo-peluche
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,pelota lazo espin,1,unidad,7000,7000,7000,https://gioatope.com/producto/pelota-lazo-espin
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,pelota luz spin pequeña,1,unidad,2600,2600,2600,https://gioatope.com/producto/pelota-luz-spin-pequena
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,pelota neon para perros,1,unidad,7000,7000,7000,https://gioatope.com/producto/pelota-neon-para-perros
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,pelota para perro balon,1,unidad,2000,2000,2000,https://gioatope.com/producto/pelota-para-perro-balon
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,pelota para perro importada maciza grande colores,1,unidad,6900,6900,6900,https://gioatope.com/producto/pelota-para-perro-importada-maciza-grande-colores
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,pelota,perro,pelotas para perros de puas,1,unidad,2400,2400,2400,https://gioatope.com/producto/pelotas-para-perros-de-puas
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,pelota,perro,Pelota Futbol Americano,1,unidad,24900,24900,24900,https://happypetsco.com/tienda/juguete-pelota/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,pelota,perro,Calabaza Pets – Juguete Lazo con Pelota Maciza,1,unidad,11000,11000,11000,https://mascotaspetshop.com.co/producto/calabaza-pets-juguete-lazo-con-pelota-maciza/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,pelota,perro,Calabaza Pets – Juguete Lazo con Pelota Pet Friends,1,unidad,15200,15200,15200,https://mascotaspetshop.com.co/producto/calabaza-pets-juguete-lazo-con-pelota-pet-friends/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,juguetes,pelota,perro,Calabaza Pets – Juguete Lazo-Pelota,1,unidad,6400,6400,6400,https://mascotaspetshop.com.co/producto/calabaza-pets-juguete-lazo-pelota/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,pelota,perro,Juguete Pelota Maciza Mediana Lazo Mayoristas Pet Outlet,1,unidad,11150,11150,11150,https://petoutlet.com.co/product/juguete-pelota-maciza-mediana-lazo-mayoristas-pet-outlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,pelota,perro,Pelota Loca Maciza Grande Para Perros Mayoristas PetOutlet,1,unidad,10650,10650,10650,https://petoutlet.com.co/product/pelota-loca-maciza-para-perros-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,pelota,perro,Pelota Maciza Masajeadora Para Perro Mayoristas PetOutlet,1,unidad,9350,9350,9350,https://petoutlet.com.co/product/pelota-maciza-masajeadora-para-perro-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,peluche,ambos,Peluche Alargado De Animales,1,unidad,20000,20000,20000,https://happypetsco.com/tienda/peluche-alargados/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,peluche,ambos,Peluche Dinosaurio Grande,1,unidad,28800,28800,28800,https://happypetsco.com/tienda/juguete-peluche-dinosaurio/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,peluche,ambos,Peluche Osobuco,1,unidad,38000,38000,38000,https://happypetsco.com/tienda/juguete-peluche-osobuco/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,peluche,ambos,Peluche Papas Fritas,1,unidad,27000,27000,27000,https://happypetsco.com/tienda/peluche-papas-fritas/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,peluche,ambos,Peluche Perricola,1,unidad,30000,30000,30000,https://happypetsco.com/tienda/juguete-peluche-perricola/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,peluche,ambos,Peluche Ratón De Cuerda,1,unidad,9500,9500,9500,https://happypetsco.com/tienda/juguete-raton-de-cuerda-para-gatos/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,peluche,ambos,Peluche Soft Animalitos,1,unidad,28000,28000,28000,https://happypetsco.com/tienda/juguete-peluche-en-forma-de-perro-y-jirafa/
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,peluche,gato,jueguete para gatos caña de peluche,1,unidad,4200,4200,4200,https://gioatope.com/producto/jueguete-para-gatos-cana-de-peluche
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,peluche,gato,raton peluche de cuerda,1,unidad,4800,4800,4800,https://gioatope.com/producto/raton-peluche-de-cuerda
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,juguetes,peluche,gato,Caña Para Gatos edicion bolitas de peluche,1,unidad,14000,14000,14000,https://happypetsco.com/tienda/cana-para-gatos-edicion-bolitas-de-peluche/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,peluche,gato,IGLOO EN PELUCHE PARA GATOS,1,unidad,54122,54122,54122,https://petoutlet.com.co/product/igloo-en-peluche-para-gatos/
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,peluche,perro,animales peluches chillones,1,unidad,14500,14500,14500,https://gioatope.com/producto/animales-peluches-chillones
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,peluche,perro,cocodrilo peluche,1,unidad,20500,20500,20500,https://gioatope.com/producto/cocodrilo-peluche
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,peluche,perro,juguete peluche gym,1,unidad,21200,21200,21200,https://gioatope.com/producto/juguete-peluche-gym
+2026-12-27T21:42:04-05:00,Gioatope,juguetes,peluche,perro,juguete peluche para perros animales salvajes,1,unidad,18500,18500,18500,https://gioatope.com/producto/juguete-peluche-para-perros-animales-salvajes
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,peluche,perro,CAZA RAZA PELUCHE,1,unidad,41002,41002,41002,https://petoutlet.com.co/product/caza-raza-peluche/
+2026-12-27T21:42:04-05:00,Pet Outlet,juguetes,peluche,perro,JUGUETE PELUCHE PATO,1,unidad,9073,9073,9073,https://petoutlet.com.co/product/juguete-peluche-pato/
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,arnés,ambos,Zeecat Prisma Harness + Leash Set Unidad,1,unidad,70079,87599,70079,https://www.animalsveterinaria.com/prisma-harnes-leash-set/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,arnés,ambos,Zeedog Pink Led H-Harness Small Unidad,1,unidad,65601,82001,65601,https://www.animalsveterinaria.com/pink-led-h-harness-small/p
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,Pechera extra grande con resorte y lazo,1,unidad,24500,24500,24500,https://gioatope.com/producto/pechera-extra-grande-con-resorte-y-lazo
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera cocida pequeña,1,unidad,7800,7800,7800,https://gioatope.com/producto/pechera-cocida-pequena
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera cosida extragrande,1,unidad,18600,18600,18600,https://gioatope.com/producto/pechera-cosida-extragrande
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera cosida mediana,1,unidad,11500,11500,11500,https://gioatope.com/producto/pechera-cosida-mediana
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera cosido grande,1,unidad,14600,14600,14600,https://gioatope.com/producto/pechera-cosido-grande
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera de seguridad importa promo xs,1,unidad,16500,16500,16500,https://gioatope.com/producto/pechera-de-seguridad-importa-promo-xs
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera de seguridad importada promo L,1,unidad,18000,18000,18000,https://gioatope.com/producto/pechera-de-seguridad-importada-promo-l
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera de seguridad importada promo m,1,unidad,17500,17500,17500,https://gioatope.com/producto/pechera-de-seguridad-importada-promo-m
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera de seguridad improtada promo s,1,unidad,17000,17000,17000,https://gioatope.com/producto/pechera-de-seguridad-improtada-promo-s
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera midepets l,1,unidad,14000,14000,14000,https://gioatope.com/producto/pechera-midepets-l
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera midepets m,1,unidad,13000,13000,13000,https://gioatope.com/producto/pechera-midepets-m
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera midepets s,1,unidad,11500,11500,11500,https://gioatope.com/producto/pechera-midepets-s
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera vaca premium l,1,unidad,12350,12350,12350,https://gioatope.com/producto/pechera-vaca-premium-l
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pechera vaca premium s,1,unidad,11000,11000,11000,https://gioatope.com/producto/pechera-vaca-premium-s
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pecheras de seguridad importada promo xl,1,unidad,18500,18500,18500,https://gioatope.com/producto/pecheras-de-seguridad-importada-promo-xl
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pecheras multicolor mostru l,1,unidad,17700,17700,17700,https://gioatope.com/producto/pecheras-multicolor-mostru-l
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pecheras multicolor mostru s,1,unidad,17500,17500,17500,https://gioatope.com/producto/pechera-de-seguridad-importa-promo-s
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,ambos,pecheras multicolor mostru xl,1,unidad,18000,18000,18000,https://gioatope.com/producto/pecheras-multicolor-mostru-xl
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,arnés,ambos,Arnés Smoking pequeño,1,unidad,45000,45000,45000,https://happypetsco.com/tienda/arnes-smoking-pequeno/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,arnés,ambos,Arnés animals,1,unidad,58000,70000,58000,https://happypetsco.com/tienda/arnes-animals/
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,gato,Pechera para gato importada estampada,1,unidad,10500,10500,10500,https://gioatope.com/producto/pechera-para-gato-importada-estampada
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,gato,arnes para gato importado,1,unidad,4800,4800,4800,https://gioatope.com/producto/arnes-para-gato-importado-2
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,gato,pechera para gatos ositos,1,unidad,7500,7500,7500,https://gioatope.com/producto/pechera-para-gatos-ositos
+2026-12-27T21:42:04-05:00,Pet Outlet,paseo,arnés,gato,Correa Con Arnés Para Gatos Mayorista – PetOutlet,1,unidad,9250,9250,9250,https://petoutlet.com.co/product/correa-con-arnes-para-gatos-mayorista-petoutlet/
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,arnés,perro,Al Torno Arnes En Lona Talla M Para Perro Unidad,1,unidad,93670,110200,93670,https://www.animalsveterinaria.com/arnes-en-lona-talla-m/p
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,Arnes para perro extra grande con resorte,1,unidad,25000,25000,25000,https://gioatope.com/producto/arnes-para-perro-con-resorte
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,Arnes para perro lazo pechera cosido,1,unidad,13200,13200,13200,https://gioatope.com/producto/arnes-para-perro-lazo-pechera-cosido
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,Pechera para perro cinta china grande por mayor,1,unidad,22800,22800,22800,https://gioatope.com/producto/pechera-para-perro-cinta-china-grande-por-mayor
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,Pechera para perros reforzada grande,1,unidad,21500,21500,21500,https://gioatope.com/producto/pechera-para-perros-reforzada-grande
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera chaleco para perro xxl,1,unidad,37700,37700,37700,https://gioatope.com/producto/pechera-chaleco-para-perro-xxl
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera chaleco para perros l,1,unidad,32500,32500,32500,https://gioatope.com/producto/pechera-chaleco-para-perros-l
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera chaleco para perros m,1,unidad,28600,28600,28600,https://gioatope.com/producto/pechera-chaleco-para-perros-m
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera chaleco para perros s,1,unidad,26000,26000,26000,https://gioatope.com/producto/pechera-chaleco-para-perros-s
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera chaleco para perros xl,1,unidad,35100,35100,35100,https://gioatope.com/producto/pechera-chaleco-para-perros-xl
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera chaleco para perros xs,1,unidad,23400,23400,23400,https://gioatope.com/producto/pechera-chaleco-para-perros-xs
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera para perro alitas,1,unidad,4500,4500,4500,https://gioatope.com/producto/pechera-para-perro-alitas
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera para perro bicolor gio XL,1,unidad,10500,10500,10500,https://gioatope.com/producto/pechera-para-perro-bicolor-gio-s
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera para perro corbatin gio l,1,unidad,10000,10000,10000,https://gioatope.com/producto/pechera-para-perro-corbatin-gio-l
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera para perro corbatin gio m,1,unidad,9500,9500,9500,https://gioatope.com/producto/pechera-para-perro-corbatin-gio-m
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera para perro extra grande king,1,unidad,25350,25350,25350,https://gioatope.com/producto/pechera-para-perro-extra-grande-king
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera para perro extragrande cadena,1,unidad,24000,24000,24000,https://gioatope.com/producto/pechera-para-perro-extragrande-cadena
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera para perro importada gio m,1,unidad,14500,14500,14500,https://gioatope.com/producto/pechera-para-perro-importada-gio-m
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera para perros grandes tc,1,unidad,13200,13200,13200,https://gioatope.com/producto/pechera-para-perros-grandes-tc
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera para perros importada gio l,1,unidad,15500,15500,15500,https://gioatope.com/producto/pechera-para-perros-importada-gio-l
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera para perros importada gio xl,1,unidad,16500,16500,16500,https://gioatope.com/producto/pechera-para-perros-importada-gio-xl
+2026-12-27T21:42:04-05:00,Gioatope,paseo,arnés,perro,pechera para perros police s,1,unidad,7500,7500,7500,https://gioatope.com/producto/pechera-para-perros-police-s
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,arnés,perro,Arnés Maleta para Perros,1,unidad,48000,48000,48000,https://happypetsco.com/tienda/arnes-maleta-para-perros/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,arnés,perro,Arnés de elevación de cadera,1,unidad,72000,72000,72000,https://happypetsco.com/tienda/arnes-de-elevacion-de-cadera/
+2026-12-27T21:42:04-05:00,Pet Outlet,paseo,arnés,perro,Pecheras Reforzadas Para Perros Mayoristas PetOutlet,1,unidad,11725,11725,11725,https://petoutlet.com.co/product/pecheras-reforzadas-para-perros-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,bolsa recolectora,ambos,"Rollos De Bolsas grandes Para Popo x 200uni , Poopet",,,30000,30000,,https://happypetsco.com/tienda/rollos-de-bolsas-grandes-para-popo-x-200uni-poopet/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,paseo,bolsa recolectora,perro,Calabaza Pets – Bolsas biodegradables 8 rollos x 15 bolsas,120,unidad,11900,11900,99.17,https://mascotaspetshop.com.co/producto/calabaza-pets-bolsas-biodegradables-8-rollos-x-15-bolsas/
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal copa reforzado número 1,1,unidad,3650,3650,3650,https://gioatope.com/producto/bozal-copa-reforzado-numero-1
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal copa reforzado número 2,1,unidad,4550,4550,4550,https://gioatope.com/producto/bozal-copa-reforzado-numero-2
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal copa reforzado número 3,1,unidad,5850,5850,5850,https://gioatope.com/producto/bozal-copa-reforzado-numero-3
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal copa reforzado número 4,1,unidad,6250,6250,6250,https://gioatope.com/producto/bozal-copa-reforzado-numero-4
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal copa reforzado número 5,1,unidad,6900,6900,6900,https://gioatope.com/producto/bozal-copa-reforzado-numero-5
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal copa reforzado número 6,1,unidad,7550,7550,7550,https://gioatope.com/producto/bozal-copa-reforzado-numero-6
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal goma para perro tres,1,unidad,8900,8900,8900,https://gioatope.com/producto/bozal-goma-para-perro-tres
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal para perro con careta extra grande,1,unidad,9000,9000,9000,https://gioatope.com/producto/bozal-para-perro-con-careta-extra-grande
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal para perro copa Medio,1,unidad,5000,5000,5000,https://gioatope.com/producto/bozal-para-perro-copa-medio
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal para perro copa grande,1,unidad,5000,5000,5000,https://gioatope.com/producto/bozal-para-perro-copa-grande
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal para perro copa mini,1,unidad,4000,4000,4000,https://gioatope.com/producto/bozal-para-perro-copa-mini
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal para perro goma cinco,1,unidad,12350,12350,12350,https://gioatope.com/producto/bozal-para-perro-goma-cinco
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal para perro goma seis,1,unidad,13500,13500,13500,https://gioatope.com/producto/bozal-para-perro-goma-seis
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal para perro goma uno,1,unidad,6500,6500,6500,https://gioatope.com/producto/bozal-para-perro-goma-uno
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal para perro grande,1,unidad,8000,8000,8000,https://gioatope.com/producto/bozal-para-perro-careta-grande
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal para perro grande tipo bullterrier,1,unidad,5000,5000,5000,https://gioatope.com/producto/bozal-para-perro-grande-tipo-bullterrier
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal para perro pitbull,1,unidad,9000,9000,9000,https://gioatope.com/producto/bozal-para-perro-con-maya-extra-grande
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozal para perros con careta pequeño,1,unidad,6500,6500,6500,https://gioatope.com/producto/bozal-para-perros-con-careta-pequeno
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,Bozales para perros importados,1,unidad,7200,7200,7200,https://gioatope.com/producto/bozales-para-perros-importados
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,bozal para perro goma cuatro,1,unidad,11200,11200,11200,https://gioatope.com/producto/bozal-para-perro-goma-cuatro
+2026-12-27T21:42:04-05:00,Gioatope,paseo,bozal,perro,curva de bozales goma 1-6,1,unidad,49650,49650,49650,https://gioatope.com/producto/curva-de-bozales-goma-1-6
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,bozal,perro,Bozal En Malla,1,unidad,22000,22000,22000,https://happypetsco.com/tienda/bozal-en-malla/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,bozal,perro,Bozal Para Perros Chatos,1,unidad,50000,50000,50000,https://happypetsco.com/tienda/bozal-para-perros-chatos/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,coche,ambos,Coche mediano bajito,1,unidad,399000,420000,399000,https://happypetsco.com/tienda/coche-multifuncional/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,coche,perro,Coche Para Perros Medianos y Grandes,1,unidad,950000,950000,950000,https://happypetsco.com/tienda/coche-mediano-grande/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,paseo,coche,perro,Calabaza Pets – Coche para mascotas,1,unidad,329900,329900,329900,https://mascotaspetshop.com.co/producto/calabaza-pets-coche-para-mascotas/
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,collar,ambos,Al Torno Collar Piola Plana Cuero L Talla L,1,unidad,48365,56900,48365,https://www.animalsveterinaria.com/collar-piola-plana-cuero-l/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,collar,ambos,Zeedog Mahalo Collar Large Unidad,1,unidad,66320,82900,66320,https://www.animalsveterinaria.com/mahalo-collar-large/p
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,ambos,Collar ajustable para paseo,1,unidad,11250,13000,11250,https://gioatope.com/producto/collar-ajustable-para-paseo
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,ambos,Collar de 39 cm para perros y gatos,1,unidad,5850,5850,5850,https://gioatope.com/producto/collar-de-39-cm-para-perros-y-gatos
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,collar,ambos,Collar Corbatín,1,unidad,28000,28000,28000,https://happypetsco.com/tienda/collar-corbatin/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,collar,ambos,Collar con correa elastica,1,unidad,45000,52000,45000,https://happypetsco.com/tienda/collar-con-correa-elastica/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,collar,ambos,Collares Personalizados con Nombre y Teléfonos,1,unidad,52000,52000,52000,https://happypetsco.com/tienda/collares-personalizados-con-nombre-y-telefonos/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,collar,ambos,Collares para gatos o perros de raza pequeña,1,unidad,9000,9000,9000,https://happypetsco.com/tienda/collares-para-gatos-o-perros-de-raza-pequena/
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,gato,Collar de feromonas para gatos,1,unidad,8200,8200,8200,https://gioatope.com/producto/collar-de-feromonas-para-gatos
+2026-12-27T21:42:04-05:00,Pet Outlet,paseo,collar,gato,Collar Con Cascabel Para Gatos Mayorista PetOutlet,1,unidad,2920,2920,2920,https://petoutlet.com.co/product/collar-con-cascabel-para-gatos-mayorista-petoutlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,paseo,collar,gato,Correa Con Collar Para Gatos Mayorista PetOutlet,1,unidad,7050,7050,7050,https://petoutlet.com.co/product/correa-con-collar-para-gatos-mayorista-petoutlet/
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,collar,perro,Coastal Perro Styles Amor Paz Amarillo Collar X-Small 3/8 Pulg Unidad,1,unidad,21600,27000,21600,https://www.animalsveterinaria.com/accesorio-perro-coastal-coastal-perro-styles-amor-paz-amarillo-collar-x-small-3-8-/p
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,Collar cinta para perro grande,1,unidad,13000,13000,13000,https://gioatope.com/producto/collar-cinta-para-perro-grande
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,Collar de perro ajedresado,1,unidad,8500,8500,8500,https://gioatope.com/producto/collar-de-perro-ajedresado
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,Collar de perro metalico #12,1,unidad,7100,7100,7100,https://gioatope.com/producto/collar-de-perro-metalico-numero-doce
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,Collar para perro cinta china,1,unidad,11200,11200,11200,https://gioatope.com/producto/collar-para-perro-cinta-china
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,Collar para perro de hebilla,1,unidad,4500,4500,4500,https://gioatope.com/producto/collar-para-perro-de-hebilla
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,Collar para perro extra grande,1,unidad,19200,19200,19200,https://gioatope.com/producto/collar-para-perro-extra-grande
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,Collar para perro metalico # 10,1,unidad,8700,8700,8700,https://gioatope.com/producto/collar-para-perro-metalico-diez
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,Collar para perro metalico italiano # 6,1,unidad,14300,14300,14300,https://gioatope.com/producto/collar-para-perro-metalico-seis
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,Collar para perro pequeño metalico # 14,1,unidad,5750,5750,5750,https://gioatope.com/producto/collar-para-perro-metalico
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,Collar para perros metalicos mini metalico # 16,1,unidad,4400,4400,4400,https://gioatope.com/producto/collar-para-perros-metalicos-mini
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,Collar para perros pequeños punteado,1,unidad,4500,4500,4500,https://gioatope.com/producto/collar-punteado
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,Collares italianos para perros por mayor # 8,1,unidad,10000,10000,10000,https://gioatope.com/producto/collares-italianos-para-perros-por-mayor
+2026-12-27T21:42:04-05:00,Gioatope,paseo,collar,perro,collar de perro,1,unidad,5000,5000,5000,https://gioatope.com/producto/collar-de-perro
+2026-12-27T21:42:04-05:00,Pet Outlet,paseo,collar,perro,Collar Acolchado Reflectivo Mayoristas – PetOutlet,1,unidad,9653,9653,9653,https://petoutlet.com.co/product/collar-acolchado-reflectivo-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,correa,ambos,Zeedog Mahalo Leash Large Unidad,1,unidad,92080,115100,92080,https://www.animalsveterinaria.com/mahalo-leash-large/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,correa,ambos,Zeedog Mahalo Leash Small Unidad,1,unidad,81840,102300,81840,https://www.animalsveterinaria.com/mahalo-leash-small/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,correa,ambos,Zeedog Pink Led Leash Large Unidad,1,unidad,96720,120900,96720,https://www.animalsveterinaria.com/pink-led-leash-large/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,correa,ambos,Zeedog Pink Led Ruff Leash Large Unidad,1,unidad,120800,151000,120800,https://www.animalsveterinaria.com/pink-led-ruff-leash-large/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,correa,ambos,Zeedog Prisma Leash Small Unidad,1,unidad,86000,107500,86000,https://www.animalsveterinaria.com/prisma-leash-small/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,correa,ambos,Zeedog Sand Leash Extra Small Unidad,1,unidad,58000,72500,58000,https://www.animalsveterinaria.com/sand-leash-extra-small/p
+2026-12-27T21:42:04-05:00,Animals Veterinaria,paseo,correa,ambos,Zeedog Sand Leash Small Unidad,1,unidad,86000,107500,86000,https://www.animalsveterinaria.com/sand-leash-small/p
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,correa,ambos,Correa Doble,1,unidad,38000,38000,38000,https://happypetsco.com/tienda/correa-doble/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,correa,ambos,Correa Doble Doble estilo,1,unidad,28900,28900,28900,https://happypetsco.com/tienda/correa-doble-doble-estilo/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,correa,ambos,Correa Doble Reflectante,1,unidad,28900,28900,28900,https://happypetsco.com/tienda/correa-doble-reflectante/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,correa,ambos,Correa Doble Resortada,1,unidad,22000,22000,22000,https://happypetsco.com/tienda/correa-doble-resortada/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,correa,ambos,Correa Manos Libres Resortada Con Canguro,1,unidad,60000,60000,60000,https://happypetsco.com/tienda/correa-manos-libres/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,correa,ambos,Correa Redondeada Reflectiva Metalizada,1,unidad,38000,38000,38000,https://happypetsco.com/tienda/correa-redondeada-reflectiva-metalizada/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,correa,ambos,Correa Resortada Doble Función,1,unidad,59000,59000,59000,https://happypetsco.com/tienda/correa-resortada-doble-funcion/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,correa,ambos,Traílla de Entrenamiento Multiposición,1,unidad,69900,69900,69900,https://happypetsco.com/tienda/trailla-de-entrenamiento-multiposicion/
+2026-12-27T21:42:04-05:00,Gioatope,paseo,correa,perro,"Juego de siete bozales tipo canasta para perros, en beige rosado y con correas ajustables",1,unidad,40950,40950,40950,https://gioatope.com/producto/juego-de-siete-bozales-tipo-canasta-para-perros-en-beige-rosado-y-con-correas-ajustables
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,correa,perro,Correa Manos Libres,1,unidad,48000,60000,48000,https://happypetsco.com/tienda/correa-manos-libres-2/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,correa,perro,Correa Manos Libres Resortada Reflectiva,1,unidad,58000,58000,58000,https://happypetsco.com/tienda/correa-manos-libres-resortada-reflectiva/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,correa,perro,Correa Resortada Anti-Tirones,1,unidad,45000,45000,45000,https://happypetsco.com/tienda/correa-resortada-anti-tirones/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,correa,perro,Traílla Tejida Corta Perro Grande,1,unidad,35000,35000,35000,https://happypetsco.com/tienda/trailla-tejida/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,paseo,correa,perro,Calabaza Pets – Traílla Retráctil Huesitos x 3 m,1,unidad,14900,14900,14900,https://mascotaspetshop.com.co/producto/calabaza-pets-trailla-retractil-huesitos-x-3-m/
+2026-12-27T21:42:04-05:00,Pet Outlet,paseo,correa,perro,Cordón Trenzado Guía Para Perros Mayoristas PetOutlet,1,unidad,20256,20256,20256,https://petoutlet.com.co/product/cordon-trenzado-guia-para-perros-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Gioatope,paseo,dispensador de bolsas,perro,dispensador de bolsa hidrante,1,unidad,5200,5200,5200,https://gioatope.com/producto/dispensador-de-bolsa-hidrante
+2026-12-27T21:42:04-05:00,Gioatope,paseo,dispensador de bolsas,perro,hueso porta bolsa por 2,1,unidad,2750,2750,2750,https://gioatope.com/producto/hueso-porta-bolsa-por-2
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,dispensador de bolsas,perro,Dispensador De Bolsa Huesito,1,unidad,13000,13000,13000,https://happypetsco.com/tienda/dispensador-de-bolsa-huesito/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,dispensador de bolsas,perro,Dispensador De Bolsa Redondo,1,unidad,18000,18000,18000,https://happypetsco.com/tienda/dispensador-de-bolsas-en-diseno-redondo/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,dispensador de bolsas,perro,Dispensador De Bolsa cupcakes,1,unidad,18000,18000,18000,https://happypetsco.com/tienda/dispensador-de-bolsa-cupcakes/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,dispensador de bolsas,perro,Dispensador De Bolsas Huesito Tela Rígida,1,unidad,21000,21000,21000,https://happypetsco.com/tienda/dispensador-de-bolsas-en-forma-de-huesito/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,paseo,dispensador de bolsas,perro,Calabaza Pets – Dispensador de Bolsas POO,1,unidad,9500,9500,9500,https://mascotaspetshop.com.co/producto/calabaza-pets-dispensador-de-bolsas-poo/
+2026-12-27T21:42:04-05:00,Mascotas Pet Shop,paseo,dispensador de bolsas,perro,Calabaza Pets – Dispensador de bolsas,1,unidad,4500,4500,4500,https://mascotaspetshop.com.co/producto/calabaza-pets-dispensador-de-bolsas/
+2026-12-27T21:42:04-05:00,Pet Outlet,paseo,dispensador de bolsas,perro,Porta Bolsas Hueso Para Perros Mayoristas PetOutlet,1,unidad,4294,4294,4294,https://petoutlet.com.co/product/porta-bolsas-hueso-para-perros-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Pet Outlet,paseo,recogedor,gato,Pala Recogedora Para Gatos Mayoristas PetOutlet,1,unidad,2560,2560,2560,https://petoutlet.com.co/product/pala-recogedora-para-gatos-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,recogedor,perro,Recogedor De Popo Grande Para Perros,1,unidad,32000,40000,32000,https://happypetsco.com/tienda/recogedor-de-popo-grande-para-perros/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,paseo,recogedor,perro,Recogedor De Popo Mediano Para Perros,1,unidad,18000,18000,18000,https://happypetsco.com/tienda/recogedor-de-popo-mediano-para-perros/
+2026-12-27T21:42:04-05:00,Gioatope,rascadores,gimnasio,gato,gimnasio para gatos grandes persa,1,unidad,48000,48000,48000,https://gioatope.com/producto/gimnacio-para-gatos-grande-persa
+2026-12-27T21:42:04-05:00,Gioatope,rascadores,rascador,gato,Rascador para gatos de doble cara,1,unidad,11440,11440,11440,https://gioatope.com/producto/rascador-para-gatos-de-doble-cara
+2026-12-27T21:42:04-05:00,Gioatope,rascadores,rascador,gato,Rascadores para gatos,1,unidad,10000,10000,10000,https://gioatope.com/producto/rascadores-para-gatos
+2026-12-27T21:42:04-05:00,Gioatope,rascadores,rascador,gato,rascador de carton redondo pequeño,1,unidad,11500,11500,11500,https://gioatope.com/producto/rascador-de-carton-redondo-pequeno
+2026-12-27T21:42:04-05:00,Gioatope,rascadores,rascador,gato,rascador para gatos esquinero,1,unidad,4900,4900,4900,https://gioatope.com/producto/rascador-para-gatos-esquinero
+2026-12-27T21:42:04-05:00,Gioatope,rascadores,rascador,gato,rascador rodillo,1,unidad,42500,42500,42500,https://gioatope.com/producto/rascador-rodillo
+2026-12-27T21:42:04-05:00,Gioatope,rastreo,GPS,ambos,localizador para mascotas por mayor,1,unidad,2000,2000,2000,https://gioatope.com/producto/localizador-para-mascotas-por-mayor
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,ropa,camiseta,perro,Camisa en algodón,1,unidad,38000,38000,38000,https://happypetsco.com/tienda/camisa-en-algodon/
+2026-12-27T21:42:04-05:00,Dog Station,ropa,impermeable,ambos,Impermeable Black,1,unidad,85000,85000,85000,https://dogstation.co/shop/impermeables/raindog-black/
+2026-12-27T21:42:04-05:00,Dog Station,ropa,impermeable,ambos,Impermeable Red,1,unidad,85000,85000,85000,https://dogstation.co/shop/impermeables/raindog-red/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,ropa,impermeable,ambos,Cargador Canguro Térmico Impermeable con Gorrita,1,unidad,199900,199900,199900,https://happypetsco.com/tienda/cargador-canguro-termico-impermeable-con-gorrita/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,ropa,impermeable,perro,1.3 Gafas De Piloto Grandes,1,unidad,34000,58000,34000,https://happypetsco.com/tienda/1-3-gafas-de-piloto-medianas/
+2026-12-27T21:42:04-05:00,Pet Outlet,ropa,impermeable,perro,Capa Impermeable Doble Faz Para Mascotas Mayoristas PetOutlet,1,unidad,22720,22720,22720,https://petoutlet.com.co/product/capa-impermeable-doble-faz-para-mascotas-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,ropa,otra prenda,ambos,Botas – medias antideslizantes híbridas,1,unidad,46000,46000,46000,https://happypetsco.com/tienda/calsetines-antideslizantes/
+2026-12-27T21:42:04-05:00,Gioatope,ropa,otra prenda,perro,Ropa para perros pañoletas pequeñas,1,unidad,1100,1100,1100,https://gioatope.com/producto/ropa-para-perros-panoletas-pequenas
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,ropa,saco,perro,Saco tejido de rombos,1,unidad,48000,48000,48000,https://happypetsco.com/tienda/saco-tejido-de-rombos/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,ropa,saco,perro,Saco tejido premium,1,unidad,58000,58000,58000,https://happypetsco.com/tienda/saco-tejido-premium/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,transporte,bolso,ambos,Bolso tipo canguro,1,unidad,148000,168000,148000,https://happypetsco.com/tienda/bolso-tipo-canguro/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,transporte,bolso,ambos,Cargador tipo bolso,1,unidad,50000,95000,50000,https://happypetsco.com/tienda/cargador-tipo-bolso/
+2026-12-27T21:42:04-05:00,Pet Outlet,transporte,bolso,ambos,Maletin Cargador Cabina Malla Mayoristas – PetOutlet,1,unidad,34340,34340,34340,https://petoutlet.com.co/product/maletiin-cargador-cabina/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,transporte,cinturón,ambos,Cinturón De Seguridad Resortado,1,unidad,30000,30000,30000,https://happypetsco.com/tienda/cinturon-de-seguridad-resortado/
+2026-12-27T21:42:04-05:00,Gioatope,transporte,guacal,ambos,guacal para mascotas retractil importado,1,unidad,125000,125000,125000,https://gioatope.com/producto/guacal-para-mascotas-retractil-importado
+2026-12-27T21:42:04-05:00,Gioatope,transporte,guacal,ambos,juego de guacales malla,1,unidad,75000,75000,75000,https://gioatope.com/producto/juego-de-guacales-malla
+2026-12-27T21:42:04-05:00,Pet Outlet,transporte,guacal,ambos,Guacal Mediano Económico Importado.Para Mascotas Mayoristas PetOutlet,1,unidad,55600,55600,55600,https://petoutlet.com.co/product/guacal-economico-importado-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Gioatope,transporte,guacal,gato,Guacales para gato grande,1,unidad,20600,20600,20600,https://gioatope.com/producto/guacal-para-gato-grande
+2026-12-27T21:42:04-05:00,Gioatope,transporte,guacal,gato,Guacales para gato pequeño,1,unidad,17500,17500,17500,https://gioatope.com/producto/guacales-para-gato-pequeno
+2026-12-27T21:42:04-05:00,Gioatope,transporte,guacal,gato,juego de guacales para gatos,1,unidad,75000,75000,75000,https://gioatope.com/producto/juego-de-guacales-para-gatos
+2026-12-27T21:42:04-05:00,Gioatope,transporte,guacal,gato,juego de guacales para gatos en tela,1,unidad,61000,61000,61000,https://gioatope.com/producto/juego-de-guacales-para-gatos-en-tela
+2026-12-27T21:42:04-05:00,Gioatope,transporte,guacal,perro,Guacal para mascotas pequeño,1,unidad,22000,22000,22000,https://gioatope.com/producto/guacal-para-mascotas-pequeno
+2026-12-27T21:42:04-05:00,Gioatope,transporte,guacal,perro,guacal para mascotas extra grande,1,unidad,42000,42000,42000,https://gioatope.com/producto/guacal-para-mascotas-extra-grande
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,transporte,morral,ambos,Cargador Morral Cilíndrico Morado,1,unidad,185000,185000,185000,https://happypetsco.com/tienda/cargador-morral-cilindrico/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,transporte,morral,ambos,Cargador Morral Cube Mediano,1,unidad,220000,220000,220000,https://happypetsco.com/tienda/cargador-morral-cube-mediano/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,transporte,morral,ambos,Cargador Morral Cube Pequeño,1,unidad,190000,190000,190000,https://happypetsco.com/tienda/maleta-baul-sport/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,transporte,morral,ambos,Cargador Morral Flexible Panorámico,1,unidad,90000,120000,90000,https://happypetsco.com/tienda/cargador-morral-flexible/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,transporte,morral,ambos,Cargador Morral Mini Baúl,1,unidad,75000,75000,75000,https://happypetsco.com/tienda/cargador-morral-mini-baul/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,transporte,morral,ambos,Cargador Morral Panorámico Colores,1,unidad,85000,125000,85000,https://happypetsco.com/tienda/morral-capsula-completa/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,transporte,morral,ambos,Cargador morral mimicarry,1,unidad,90000,90000,90000,https://happypetsco.com/tienda/cargador-canguro-morral-mini/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,transporte,morral,ambos,Cargador tipo morral de malla (pequeño),1,unidad,50000,85000,50000,https://happypetsco.com/tienda/cargador-tipo-morral-de-malla-pequeno/
+2026-12-27T21:42:04-05:00,Pet Outlet,transporte,morral,ambos,Cargador Tipo Morral En Lona  Para Mascotas Mayoristas PetOutlet,1,unidad,71265,71265,71265,https://petoutlet.com.co/product/cargador-tipo-morral-en-lona/
+2026-12-27T21:42:04-05:00,Happy Pets Colombia,transporte,morral,gato,Cargador Morral Flexible Cara De Gato,1,unidad,90000,140000,90000,https://happypetsco.com/tienda/morral-cara-de-gato/
+2026-12-27T21:42:04-05:00,Gioatope,transporte,morral,perro,Morral riñonera de tela para mascotas talla L,1,unidad,23000,23000,23000,https://gioatope.com/producto/morral-canguro-de-tela-para-mascotas-talla-l
+2026-12-27T21:42:04-05:00,Gioatope,transporte,morral,perro,Morral riñonera de tela para mascotas talla S,1,unidad,19300,19300,19300,https://gioatope.com/producto/morral-canguro-de-tela-para-mascotas-talla-s
+2026-12-27T21:42:04-05:00,Pet Outlet,transporte,protector,ambos,Forro Protector Para Autos – Mayoristas – PetOutlet,1,unidad,50490,50490,50490,https://petoutlet.com.co/product/forro-protector-para-autos-mayoristas-petoutlet/
+2026-12-27T21:42:04-05:00,Gioatope,transporte,reja,ambos,comedero dispensador rejas,1,unidad,17500,17500,17500,https://gioatope.com/producto/comedero-dispensador-rejas
